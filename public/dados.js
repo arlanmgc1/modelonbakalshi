@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T19:23:11",
- "updated_label": "29 Dec 2026 · 19:23",
+ "updated": "2026-12-29T19:33:11",
+ "updated_label": "29 Dec 2026 · 19:33",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 79,
-  "stake": 39.5,
-  "ev_avg": 28.3,
-  "odd_avg": 9.77,
-  "ev_expected": 11.19,
+  "n": 80,
+  "stake": 40.0,
+  "ev_avg": 28.2,
+  "odd_avg": 9.75,
+  "ev_expected": 11.29,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 79,
+  "aguardando": 80,
   "data": "2026-12-29"
  },
  "games": [
@@ -63,9 +63,9 @@ window.DADOS = {
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 11,
-   "ev_avg": 29.1,
-   "odd_avg": 8.36,
+   "n": 12,
+   "ev_avg": 28.4,
+   "odd_avg": 8.32,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -5413,6 +5413,75 @@ window.DADOS = {
    "rank": 75
   },
   {
+   "id": 80,
+   "player": "Buddy Hield",
+   "game": "26DEC29CHIATL",
+   "odd": 7.91,
+   "ev": 20.6,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T19:33",
+   "resultado": null,
+   "pg": 3.46,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 76,
+     "ticker": "KXNBAPTS-26DEC29CHIATL-CHIBHIELD8-5",
+     "player": "Buddy Hield",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 71,
+     "ticker": "KXNBAREB-26DEC29CHIATL-CHIBHIELD8-2",
+     "player": "Buddy Hield",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 52,
+     "ticker": "KXNBAAST-26DEC29CHIATL-CHIBHIELD8-2",
+     "player": "Buddy Hield",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-26DEC29CHIATL-CHIBHIELD8-3",
+     "player": "Buddy Hield",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910211",
+   "player_id": "2990984",
+   "ok": 0,
+   "min": null,
+   "rank": 76
+  },
+  {
    "id": 60,
    "player": "Tyrese Maxey",
    "game": "26DEC29PHISAC",
@@ -5479,7 +5548,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 51,
@@ -5548,7 +5617,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 55,
@@ -5617,7 +5686,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 57,
@@ -5686,20 +5755,20 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 79
+   "rank": 80
   }
  ],
  "nosso": {
-  "n": 109,
+  "n": 110,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 79,
+  "abertos": 80,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
   "odd_avg": 8.27,
-  "ev_avg": 27.5,
+  "ev_avg": 27.4,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -5725,8 +5794,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.77,
-    "ev_avg": 28.3,
+    "odd_avg": 9.75,
+    "ev_avg": 28.2,
     "cum": 2.99
    }
   ],
@@ -6819,6 +6888,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 5.4,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Buddy Hield",
+    "odd": 7.91,
+    "ev": 20.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.46,
     "pl": null
    }
   ]
