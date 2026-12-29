@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T13:32:25",
- "updated_label": "29 Dec 2026 · 13:32",
+ "updated": "2026-12-29T13:42:26",
+ "updated_label": "29 Dec 2026 · 13:42",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 60,
-  "stake": 30.0,
-  "ev_avg": 29.5,
-  "odd_avg": 8.88,
-  "ev_expected": 8.84,
+  "n": 61,
+  "stake": 30.5,
+  "ev_avg": 29.3,
+  "odd_avg": 8.92,
+  "ev_expected": 8.95,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 60,
+  "aguardando": 61,
   "data": "2026-12-29"
  },
  "games": [
@@ -225,9 +225,9 @@ window.DADOS = {
    "home_color": "5a2d81",
    "tip": "",
    "date": "",
-   "n": 4,
-   "ev_avg": 26.9,
-   "odd_avg": 4.35,
+   "n": 5,
+   "ev_avg": 25.8,
+   "odd_avg": 5.69,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3984,6 +3984,75 @@ window.DADOS = {
    "rank": 54
   },
   {
+   "id": 61,
+   "player": "Jaylen Brown",
+   "game": "26DEC29PHISAC",
+   "odd": 11.03,
+   "ev": 21.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T13:42",
+   "resultado": null,
+   "pg": 5.01,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-26DEC29PHISAC-PHIJBROWN7-25",
+     "player": "Jaylen Brown",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 75,
+     "ticker": "KXNBAREB-26DEC29PHISAC-PHIJBROWN7-4",
+     "player": "Jaylen Brown",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 84,
+     "ticker": "KXNBAAST-26DEC29PHISAC-PHIJBROWN7-2",
+     "player": "Jaylen Brown",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 33,
+     "ticker": "KXNBASTL-26DEC29PHISAC-PHIJBROWN7-2",
+     "player": "Jaylen Brown",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910218",
+   "player_id": "3917376",
+   "ok": 0,
+   "min": null,
+   "rank": 55
+  },
+  {
    "id": 37,
    "player": "Kevin Durant",
    "game": "26DEC29HOULAL",
@@ -4040,7 +4109,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 38,
@@ -4099,7 +4168,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 60,
@@ -4168,7 +4237,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 51,
@@ -4237,7 +4306,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 55,
@@ -4306,7 +4375,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 57,
@@ -4375,19 +4444,19 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   }
  ],
  "nosso": {
-  "n": 90,
+  "n": 91,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 60,
+  "abertos": 61,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.37,
+  "odd_avg": 7.41,
   "ev_avg": 28.0,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
@@ -4414,8 +4483,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 8.88,
-    "ev_avg": 29.5,
+    "odd_avg": 8.92,
+    "ev_avg": 29.3,
     "cum": 2.99
    }
   ],
@@ -5318,6 +5387,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 0.84,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Jaylen Brown",
+    "odd": 11.03,
+    "ev": 21.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.01,
     "pl": null
    }
   ]
