@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T14:52:45",
- "updated_label": "29 Dec 2026 · 14:52",
+ "updated": "2026-12-29T15:02:44",
+ "updated_label": "29 Dec 2026 · 15:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 66,
-  "stake": 33.0,
-  "ev_avg": 29.0,
-  "odd_avg": 9.3,
-  "ev_expected": 9.58,
+  "n": 68,
+  "stake": 34.0,
+  "ev_avg": 28.8,
+  "odd_avg": 9.38,
+  "ev_expected": 9.8,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 66,
+  "aguardando": 68,
   "data": "2026-12-29"
  },
  "games": [
@@ -63,9 +63,9 @@ window.DADOS = {
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 9,
-   "ev_avg": 30.5,
-   "odd_avg": 7.81,
+   "n": 10,
+   "ev_avg": 29.6,
+   "odd_avg": 8.1,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -144,9 +144,9 @@ window.DADOS = {
    "home_color": "0064b1",
    "tip": "",
    "date": "",
-   "n": 10,
-   "ev_avg": 30.2,
-   "odd_avg": 7.81,
+   "n": 11,
+   "ev_avg": 29.6,
+   "odd_avg": 8.34,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3432,6 +3432,75 @@ window.DADOS = {
    "rank": 46
   },
   {
+   "id": 67,
+   "player": "Zaccharie Risacher",
+   "game": "26DEC29MIADAL",
+   "odd": 13.62,
+   "ev": 23.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T15:02",
+   "resultado": null,
+   "pg": 6.31,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-26DEC29MIADAL-DALZRISACHER10-15",
+     "player": "Zaccharie Risacher",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 63,
+     "ticker": "KXNBAREB-26DEC29MIADAL-DALZRISACHER10-4",
+     "player": "Zaccharie Risacher",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 37,
+     "ticker": "KXNBAAST-26DEC29MIADAL-DALZRISACHER10-2",
+     "player": "Zaccharie Risacher",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 61,
+     "ticker": "KXNBASTL-26DEC29MIADAL-DALZRISACHER10-1",
+     "player": "Zaccharie Risacher",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910214",
+   "player_id": "5211175",
+   "ok": 0,
+   "min": null,
+   "rank": 47
+  },
+  {
    "id": 30,
    "player": "Luka Dončić",
    "game": "26DEC29HOULAL",
@@ -3498,7 +3567,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 31,
@@ -3567,7 +3636,7 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 32,
@@ -3636,7 +3705,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 33,
@@ -3705,7 +3774,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 34,
@@ -3774,7 +3843,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 63,
@@ -3843,7 +3912,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 64,
@@ -3912,7 +3981,7 @@ window.DADOS = {
    "player_id": "3133603",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 54,
@@ -3981,7 +4050,7 @@ window.DADOS = {
    "player_id": "4066320",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 62,
@@ -4050,7 +4119,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 35,
@@ -4119,7 +4188,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 36,
@@ -4188,7 +4257,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 56,
@@ -4257,7 +4326,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 61,
@@ -4326,7 +4395,76 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
+  },
+  {
+   "id": 68,
+   "player": "Nickeil Alexander-Walker",
+   "game": "26DEC29CHIATL",
+   "odd": 10.65,
+   "ev": 21.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T15:02",
+   "resultado": null,
+   "pg": 4.83,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 62,
+     "ticker": "KXNBAPTS-26DEC29CHIATL-ATLNALEXANDERWALKER7-20",
+     "player": "Nickeil Alexander-Walker",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 85,
+     "ticker": "KXNBAREB-26DEC29CHIATL-ATLNALEXANDERWALKER7-2",
+     "player": "Nickeil Alexander-Walker",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 40,
+     "ticker": "KXNBAAST-26DEC29CHIATL-ATLNALEXANDERWALKER7-4",
+     "player": "Nickeil Alexander-Walker",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 30,
+     "ticker": "KXNBASTL-26DEC29CHIATL-ATLNALEXANDERWALKER7-2",
+     "player": "Nickeil Alexander-Walker",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910211",
+   "player_id": "4278039",
+   "ok": 0,
+   "min": null,
+   "rank": 61
   },
   {
    "id": 65,
@@ -4395,7 +4533,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 62
   },
   {
    "id": 37,
@@ -4454,7 +4592,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 63
   },
   {
    "id": 38,
@@ -4513,7 +4651,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 64
   },
   {
    "id": 60,
@@ -4582,7 +4720,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 65
   },
   {
    "id": 51,
@@ -4651,7 +4789,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 66
   },
   {
    "id": 55,
@@ -4720,7 +4858,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 67
   },
   {
    "id": 57,
@@ -4789,20 +4927,20 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 68
   }
  ],
  "nosso": {
-  "n": 96,
+  "n": 98,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 66,
+  "abertos": 68,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.75,
-  "ev_avg": 27.8,
+  "odd_avg": 7.84,
+  "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -4828,8 +4966,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.3,
-    "ev_avg": 29.0,
+    "odd_avg": 9.38,
+    "ev_avg": 28.8,
     "cum": 2.99
    }
   ],
@@ -5792,6 +5930,26 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.69,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Zaccharie Risacher",
+    "odd": 13.62,
+    "ev": 23.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.31,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Nickeil Alexander-Walker",
+    "odd": 10.65,
+    "ev": 21.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.83,
     "pl": null
    }
   ]
