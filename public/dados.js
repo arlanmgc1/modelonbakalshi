@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T15:52:53",
- "updated_label": "29 Dec 2026 · 15:52",
+ "updated": "2026-12-29T16:02:54",
+ "updated_label": "29 Dec 2026 · 16:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 70,
-  "stake": 35.0,
-  "ev_avg": 28.9,
-  "odd_avg": 9.42,
-  "ev_expected": 10.13,
+  "n": 71,
+  "stake": 35.5,
+  "ev_avg": 28.8,
+  "odd_avg": 9.56,
+  "ev_expected": 10.24,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 70,
+  "aguardando": 71,
   "data": "2026-12-29"
  },
  "games": [
@@ -252,9 +252,9 @@ window.DADOS = {
    "home_color": "5d76a9",
    "tip": "",
    "date": "",
-   "n": 4,
-   "ev_avg": 34.0,
-   "odd_avg": 9.81,
+   "n": 5,
+   "ev_avg": 31.4,
+   "odd_avg": 11.81,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4329,6 +4329,75 @@ window.DADOS = {
    "rank": 59
   },
   {
+   "id": 71,
+   "player": "Isaiah Stewart",
+   "game": "26DEC29SASMEM",
+   "odd": 19.81,
+   "ev": 21.3,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T16:02",
+   "resultado": null,
+   "pg": 9.4,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC29SASMEM-MEMISTEWART28-15",
+     "player": "Isaiah Stewart",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-26DEC29SASMEM-MEMISTEWART28-4",
+     "player": "Isaiah Stewart",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 38,
+     "ticker": "KXNBAAST-26DEC29SASMEM-MEMISTEWART28-2",
+     "player": "Isaiah Stewart",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "1+ blk",
+     "ask": 60,
+     "ticker": "KXNBABLK-26DEC29SASMEM-MEMISTEWART28-1",
+     "player": "Isaiah Stewart",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910215",
+   "player_id": "4432810",
+   "ok": 0,
+   "min": null,
+   "rank": 60
+  },
+  {
    "id": 36,
    "player": "Cedric Coward",
    "game": "26DEC29SASMEM",
@@ -4395,7 +4464,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 56,
@@ -4464,7 +4533,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 61,
@@ -4533,7 +4602,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 68,
@@ -4602,7 +4671,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 65,
@@ -4671,7 +4740,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 37,
@@ -4730,7 +4799,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 38,
@@ -4789,7 +4858,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 60,
@@ -4858,7 +4927,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 51,
@@ -4927,7 +4996,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 55,
@@ -4996,7 +5065,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 57,
@@ -5065,20 +5134,20 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   }
  ],
  "nosso": {
-  "n": 100,
+  "n": 101,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 70,
+  "abertos": 71,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.89,
-  "ev_avg": 27.8,
+  "odd_avg": 8.01,
+  "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -5104,8 +5173,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.42,
-    "ev_avg": 28.9,
+    "odd_avg": 9.56,
+    "ev_avg": 28.8,
     "cum": 2.99
    }
   ],
@@ -6108,6 +6177,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 3.5,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Isaiah Stewart",
+    "odd": 19.81,
+    "ev": 21.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 9.4,
     "pl": null
    }
   ]
