@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T14:12:34",
- "updated_label": "29 Dec 2026 · 14:12",
+ "updated": "2026-12-29T14:22:36",
+ "updated_label": "29 Dec 2026 · 14:22",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 63,
-  "stake": 31.5,
-  "ev_avg": 29.1,
-  "odd_avg": 9.24,
-  "ev_expected": 9.17,
+  "n": 65,
+  "stake": 32.5,
+  "ev_avg": 28.9,
+  "odd_avg": 9.37,
+  "ev_expected": 9.39,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 63,
+  "aguardando": 65,
   "data": "2026-12-29"
  },
  "games": [
@@ -117,9 +117,9 @@ window.DADOS = {
    "home_color": "0c2340",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 29.6,
-   "odd_avg": 8.24,
+   "n": 7,
+   "ev_avg": 27.3,
+   "odd_avg": 9.79,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3777,6 +3777,75 @@ window.DADOS = {
    "rank": 51
   },
   {
+   "id": 64,
+   "player": "Kelly Oubre Jr.",
+   "game": "26DEC29LACIND",
+   "odd": 17.65,
+   "ev": 22.4,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T14:22",
+   "resultado": null,
+   "pg": 8.33,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC29LACIND-INDKOUBRE10-20",
+     "player": "Kelly Oubre Jr.",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 64,
+     "ticker": "KXNBAREB-26DEC29LACIND-INDKOUBRE10-4",
+     "player": "Kelly Oubre Jr.",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 41,
+     "ticker": "KXNBAAST-26DEC29LACIND-INDKOUBRE10-2",
+     "player": "Kelly Oubre Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 63,
+     "ticker": "KXNBASTL-26DEC29LACIND-INDKOUBRE10-1",
+     "player": "Kelly Oubre Jr.",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910213",
+   "player_id": "3133603",
+   "ok": 0,
+   "min": null,
+   "rank": 52
+  },
+  {
    "id": 54,
    "player": "Desmond Bane",
    "game": "26DEC29ORLCHA",
@@ -3843,7 +3912,7 @@ window.DADOS = {
    "player_id": "4066320",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 62,
@@ -3912,7 +3981,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 35,
@@ -3981,7 +4050,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 36,
@@ -4050,7 +4119,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 56,
@@ -4119,7 +4188,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 61,
@@ -4188,7 +4257,76 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
+  },
+  {
+   "id": 65,
+   "player": "Obi Toppin",
+   "game": "26DEC29LACIND",
+   "odd": 9.67,
+   "ev": 20.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T14:22",
+   "resultado": null,
+   "pg": 4.33,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 67,
+     "ticker": "KXNBAPTS-26DEC29LACIND-INDOTOPPIN1-10",
+     "player": "Obi Toppin",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 61,
+     "ticker": "KXNBAREB-26DEC29LACIND-INDOTOPPIN1-4",
+     "player": "Obi Toppin",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 52,
+     "ticker": "KXNBAAST-26DEC29LACIND-INDOTOPPIN1-2",
+     "player": "Obi Toppin",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-26DEC29LACIND-INDOTOPPIN1-3",
+     "player": "Obi Toppin",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910213",
+   "player_id": "4278355",
+   "ok": 0,
+   "min": null,
+   "rank": 59
   },
   {
    "id": 37,
@@ -4247,7 +4385,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 60
   },
   {
    "id": 38,
@@ -4306,7 +4444,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 61
   },
   {
    "id": 60,
@@ -4375,7 +4513,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 62
   },
   {
    "id": 51,
@@ -4444,7 +4582,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 63
   },
   {
    "id": 55,
@@ -4513,7 +4651,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 64
   },
   {
    "id": 57,
@@ -4582,20 +4720,20 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 65
   }
  ],
  "nosso": {
-  "n": 93,
+  "n": 95,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 63,
+  "abertos": 65,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.66,
-  "ev_avg": 27.8,
+  "odd_avg": 7.78,
+  "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -4621,8 +4759,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.24,
-    "ev_avg": 29.1,
+    "odd_avg": 9.37,
+    "ev_avg": 28.9,
     "cum": 2.99
    }
   ],
@@ -5555,6 +5693,26 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 9.5,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Kelly Oubre Jr.",
+    "odd": 17.65,
+    "ev": 22.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 8.33,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Obi Toppin",
+    "odd": 9.67,
+    "ev": 20.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.33,
     "pl": null
    }
   ]
