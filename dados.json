@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T12:12:05",
- "updated_label": "29 Dec 2026 · 12:12",
+ "updated": "2026-12-29T12:22:21",
+ "updated_label": "29 Dec 2026 · 12:22",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 55,
-  "stake": 27.5,
-  "ev_avg": 29.9,
-  "odd_avg": 8.77,
-  "ev_expected": 8.23,
+  "n": 57,
+  "stake": 28.5,
+  "ev_avg": 29.6,
+  "odd_avg": 9.04,
+  "ev_expected": 8.44,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 55,
+  "aguardando": 57,
   "data": "2026-12-29"
  },
  "games": [
@@ -36,9 +36,9 @@
    "home_color": "e03a3e",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 33.0,
-   "odd_avg": 11.42,
+   "n": 7,
+   "ev_avg": 29.5,
+   "odd_avg": 12.86,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3777,6 +3777,75 @@
    "rank": 51
   },
   {
+   "id": 56,
+   "player": "Deni Avdija",
+   "game": "26DEC29BKNPOR",
+   "odd": 16.5,
+   "ev": 21.1,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T12:22",
+   "resultado": null,
+   "pg": 7.75,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "30+ pts",
+     "ask": 21,
+     "ticker": "KXNBAPTS-26DEC29BKNPOR-PORDAVDIJA8-30",
+     "player": "Deni Avdija",
+     "need": 30,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 74,
+     "ticker": "KXNBAREB-26DEC29BKNPOR-PORDAVDIJA8-6",
+     "player": "Deni Avdija",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 80,
+     "ticker": "KXNBAAST-26DEC29BKNPOR-PORDAVDIJA8-4",
+     "player": "Deni Avdija",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 31,
+     "ticker": "KXNBASTL-26DEC29BKNPOR-PORDAVDIJA8-2",
+     "player": "Deni Avdija",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910217",
+   "player_id": "4683021",
+   "ok": 0,
+   "min": null,
+   "rank": 52
+  },
+  {
    "id": 37,
    "player": "Kevin Durant",
    "game": "26DEC29HOULAL",
@@ -3833,7 +3902,7 @@
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 38,
@@ -3892,7 +3961,7 @@
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 51,
@@ -3961,7 +4030,7 @@
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 55,
@@ -4030,20 +4099,89 @@
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
+  },
+  {
+   "id": 57,
+   "player": "Day'Ron Sharpe",
+   "game": "26DEC29BKNPOR",
+   "odd": 16.37,
+   "ev": 20.2,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T12:22",
+   "resultado": null,
+   "pg": 7.68,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 83,
+     "ticker": "KXNBAPTS-26DEC29BKNPOR-BKNDSHARPE20-5",
+     "player": "Day'Ron Sharpe",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "12+ reb",
+     "ask": 20,
+     "ticker": "KXNBAREB-26DEC29BKNPOR-BKNDSHARPE20-12",
+     "player": "Day'Ron Sharpe",
+     "need": 12,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 81,
+     "ticker": "KXNBAAST-26DEC29BKNPOR-BKNDSHARPE20-2",
+     "player": "Day'Ron Sharpe",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 30,
+     "ticker": "KXNBA3PT-26DEC29BKNPOR-BKNDSHARPE20-1",
+     "player": "Day'Ron Sharpe",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910217",
+   "player_id": "4432194",
+   "ok": 0,
+   "min": null,
+   "rank": 57
   }
  ],
  "nosso": {
-  "n": 85,
+  "n": 87,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 55,
+  "abertos": 57,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.2,
-  "ev_avg": 28.2,
+  "odd_avg": 7.42,
+  "ev_avg": 28.1,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -4069,8 +4207,8 @@
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 8.77,
-    "ev_avg": 29.9,
+    "odd_avg": 9.04,
+    "ev_avg": 29.6,
     "cum": 2.99
    }
   ],
@@ -4923,6 +5061,26 @@
     "res": null,
     "unidade": 0.5,
     "pg": 1.01,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Deni Avdija",
+    "odd": 16.5,
+    "ev": 21.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 7.75,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Day'Ron Sharpe",
+    "odd": 16.37,
+    "ev": 20.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 7.68,
     "pl": null
    }
   ]
