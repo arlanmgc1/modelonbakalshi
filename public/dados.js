@@ -1,1285 +1,2195 @@
 window.DADOS = {
- "updated": "2026-12-28T13:35:00",
- "updated_label": "28 dez 2026 · 13:35",
+ "updated": "2026-12-29T01:14:48",
+ "updated_label": "29 Dec 2026 · 01:14",
+ "marcas": {
+  "nome": "Arlan",
+  "produto": "Arlan SGP"
+ },
  "today": {
   "n": 30,
   "stake": 15.0,
   "ev_avg": 32.7,
   "odd_avg": 4.34,
-  "ev_expected": 4.91
+  "ev_expected": 4.91,
+  "liquidados": 14,
+  "greens": 5,
+  "reds": 9,
+  "lucro": 0.56,
+  "stake_liq": 7.0,
+  "roi": 8.0,
+  "vivos": 16,
+  "aguardando": 0,
+  "data": "2026-12-28"
  },
  "games": [
   {
-   "key": "NOPTOR",
-   "slug": "nop-tor",
-   "away": "New Orleans Pelicans",
-   "home": "Toronto Raptors",
-   "short": "NOP @ TOR",
-   "tip": "21:30",
-   "date": "28/12",
-   "n": 7,
-   "ev_avg": 32.4,
-   "odd_avg": 4.07
-  },
-  {
-   "key": "CLEBOS",
-   "slug": "cle-bos",
-   "away": "Cleveland Cavaliers",
-   "home": "Boston Celtics",
-   "short": "CLE @ BOS",
-   "tip": "22:00",
-   "date": "28/12",
-   "n": 7,
-   "ev_avg": 29.0,
-   "odd_avg": 4.59
-  },
-  {
-   "key": "GSWPHX",
-   "slug": "gsw-phx",
+   "key": "26DEC28GSWPHX",
+   "slug": "",
+   "short": "GSW @ PHX",
    "away": "Golden State Warriors",
    "home": "Phoenix Suns",
-   "short": "GSW @ PHX",
-   "tip": "23:00",
-   "date": "28/12",
+   "away_abbr": "GSW",
+   "home_abbr": "PHX",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+   "away_color": "fdb927",
+   "home_color": "29127a",
+   "tip": "",
+   "date": "",
    "n": 8,
    "ev_avg": 34.2,
-   "odd_avg": 4.33
+   "odd_avg": 4.33,
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "period": 4,
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209"
   },
   {
-   "key": "MINDEN",
-   "slug": "min-den",
+   "key": "26DEC28MINDEN",
+   "slug": "",
+   "short": "MIN @ DEN",
    "away": "Minnesota Timberwolves",
    "home": "Denver Nuggets",
-   "short": "MIN @ DEN",
-   "tip": "00:30",
-   "date": "29/12",
+   "away_abbr": "MIN",
+   "home_abbr": "DEN",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+   "away_color": "266092",
+   "home_color": "0e2240",
+   "tip": "",
+   "date": "",
    "n": 8,
    "ev_avg": 34.8,
-   "odd_avg": 4.36
+   "odd_avg": 4.36,
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "period": 2,
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210"
+  },
+  {
+   "key": "26DEC28CLEBOS",
+   "slug": "",
+   "short": "CLE @ BOS",
+   "away": "Cleveland Cavaliers",
+   "home": "Boston Celtics",
+   "away_abbr": "CLE",
+   "home_abbr": "BOS",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+   "away_color": "860038",
+   "home_color": "008348",
+   "tip": "",
+   "date": "",
+   "n": 7,
+   "ev_avg": 29.0,
+   "odd_avg": 4.59,
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "period": 4,
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208"
+  },
+  {
+   "key": "26DEC28NOPTOR",
+   "slug": "",
+   "short": "NOP @ TOR",
+   "away": "New Orleans Pelicans",
+   "home": "Toronto Raptors",
+   "away_abbr": "NOP",
+   "home_abbr": "TOR",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+   "away_color": "0a2240",
+   "home_color": "d91244",
+   "tip": "",
+   "date": "",
+   "n": 7,
+   "ev_avg": 32.4,
+   "odd_avg": 4.07,
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "period": 4,
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207"
   }
  ],
  "picks": [
   {
    "id": 29,
    "player": "Christian Braun",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 4.51,
    "ev": 61.8,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T23:39",
+   "resultado": null,
+   "pg": 1.75,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 60,
      "ticker": "KXNBAPTS-26DEC28MINDEN-DENCBRAUN0-10",
-     "player": "Christian Braun"
+     "player": "Christian Braun",
+     "need": 10,
+     "got": 2,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 62,
      "ticker": "KXNBAREB-26DEC28MINDEN-DENCBRAUN0-4",
-     "player": "Christian Braun"
+     "player": "Christian Braun",
+     "need": 4,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 65,
      "ticker": "KXNBAAST-26DEC28MINDEN-DENCBRAUN0-2",
-     "player": "Christian Braun"
+     "player": "Christian Braun",
+     "need": 2,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "3PT",
      "line": "1+ 3pt",
      "ask": 71,
      "ticker": "KXNBA3PT-26DEC28MINDEN-DENCBRAUN0-1",
-     "player": "Christian Braun"
+     "player": "Christian Braun",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "4431767",
+   "ok": 0,
+   "min": "9",
    "rank": 1
   },
   {
    "id": 1,
    "player": "Michael Porter Jr.",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 4.16,
    "ev": 59.4,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 1.58,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 70,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPMPORTER17-15",
-     "player": "Michael Porter Jr."
+     "player": "Michael Porter Jr.",
+     "need": 15,
+     "got": 10,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "6+ reb",
      "ask": 61,
      "ticker": "KXNBAREB-26DEC28NOPTOR-NOPMPORTER17-6",
-     "player": "Michael Porter Jr."
+     "player": "Michael Porter Jr.",
+     "need": 6,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 61,
      "ticker": "KXNBAAST-26DEC28NOPTOR-NOPMPORTER17-2",
-     "player": "Michael Porter Jr."
+     "player": "Michael Porter Jr.",
+     "need": 2,
+     "got": 2,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
      "ask": 73,
      "ticker": "KXNBA3PT-26DEC28NOPTOR-NOPMPORTER17-2",
-     "player": "Michael Porter Jr."
+     "player": "Michael Porter Jr.",
+     "need": 2,
+     "got": 2,
+     "met": true
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "4278104",
+   "ok": 2,
+   "min": "25",
    "rank": 2
   },
   {
    "id": 2,
    "player": "Rudy Gobert",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 4.48,
    "ev": 50.6,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.74,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 62,
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINRGOBERT27-10",
-     "player": "Rudy Gobert"
+     "player": "Rudy Gobert",
+     "need": 10,
+     "got": 3,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "10+ reb",
      "ask": 63,
      "ticker": "KXNBAREB-26DEC28MINDEN-MINRGOBERT27-10",
-     "player": "Rudy Gobert"
+     "player": "Rudy Gobert",
+     "need": 10,
+     "got": 8,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 65,
      "ticker": "KXNBAAST-26DEC28MINDEN-MINRGOBERT27-2",
-     "player": "Rudy Gobert"
+     "player": "Rudy Gobert",
+     "need": 2,
+     "got": 3,
+     "met": true
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
      "ask": 68,
      "ticker": "KXNBABLK-26DEC28MINDEN-MINRGOBERT27-1",
-     "player": "Rudy Gobert"
+     "player": "Rudy Gobert",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "3032976",
+   "ok": 1,
+   "min": "12",
    "rank": 3
   },
   {
    "id": 3,
    "player": "Zion Williamson",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 3.84,
    "ev": 47.2,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 1.42,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "20+ pts",
      "ask": 64,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPZWILLIAMSON1-20",
-     "player": "Zion Williamson"
+     "player": "Zion Williamson",
+     "need": 20,
+     "got": 12,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 72,
      "ticker": "KXNBAREB-26DEC28NOPTOR-NOPZWILLIAMSON1-4",
-     "player": "Zion Williamson"
+     "player": "Zion Williamson",
+     "need": 4,
+     "got": 3,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 76,
      "ticker": "KXNBAAST-26DEC28NOPTOR-NOPZWILLIAMSON1-2",
-     "player": "Zion Williamson"
+     "player": "Zion Williamson",
+     "need": 2,
+     "got": 2,
+     "met": true
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
      "ask": 60,
      "ticker": "KXNBABLK-26DEC28NOPTOR-NOPZWILLIAMSON1-1",
-     "player": "Zion Williamson"
+     "player": "Zion Williamson",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "4395628",
+   "ok": 1,
+   "min": "30",
    "rank": 4
   },
   {
    "id": 4,
    "player": "Jayson Tatum",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 3.99,
    "ev": 43.3,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 1.5,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "25+ pts",
      "ask": 63,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSJTATUM0-25",
-     "player": "Jayson Tatum"
+     "player": "Jayson Tatum",
+     "need": 25,
+     "got": 22,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "6+ reb",
      "ask": 75,
      "ticker": "KXNBAREB-26DEC28CLEBOS-BOSJTATUM0-6",
-     "player": "Jayson Tatum"
+     "player": "Jayson Tatum",
+     "need": 6,
+     "got": 4,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "6+ ast",
      "ask": 66,
      "ticker": "KXNBAAST-26DEC28CLEBOS-BOSJTATUM0-6",
-     "player": "Jayson Tatum"
+     "player": "Jayson Tatum",
+     "need": 6,
+     "got": 7,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "3+ 3pt",
      "ask": 64,
      "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSJTATUM0-3",
-     "player": "Jayson Tatum"
+     "player": "Jayson Tatum",
+     "need": 3,
+     "got": 2,
+     "met": false
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "4065648",
+   "ok": 1,
+   "min": "34",
    "rank": 5
   },
   {
    "id": 5,
    "player": "Brandin Podziemski",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 3.7,
    "ev": 41.9,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.35,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 65,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWBPODZIEMSKI2-15",
-     "player": "Brandin Podziemski"
+     "player": "Brandin Podziemski",
+     "need": 15,
+     "got": 15,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 73,
      "ticker": "KXNBAREB-26DEC28GSWPHX-GSWBPODZIEMSKI2-4",
-     "player": "Brandin Podziemski"
+     "player": "Brandin Podziemski",
+     "need": 4,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 71,
      "ticker": "KXNBAAST-26DEC28GSWPHX-GSWBPODZIEMSKI2-4",
-     "player": "Brandin Podziemski"
+     "player": "Brandin Podziemski",
+     "need": 4,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 65,
      "ticker": "KXNBASTL-26DEC28GSWPHX-GSWBPODZIEMSKI2-1",
-     "player": "Brandin Podziemski"
+     "player": "Brandin Podziemski",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "4709138",
+   "ok": 1,
+   "min": "29",
    "rank": 6
   },
   {
    "id": 28,
    "player": "Gui Santos",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 3.94,
    "ev": 41.4,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:29",
+   "resultado": null,
+   "pg": 1.47,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 60,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWGSANTOS15-10",
-     "player": "Gui Santos"
+     "player": "Gui Santos",
+     "need": 10,
+     "got": 5,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 64,
      "ticker": "KXNBAREB-26DEC28GSWPHX-GSWGSANTOS15-4",
-     "player": "Gui Santos"
+     "player": "Gui Santos",
+     "need": 4,
+     "got": 2,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 78,
      "ticker": "KXNBAAST-26DEC28GSWPHX-GSWGSANTOS15-2",
-     "player": "Gui Santos"
+     "player": "Gui Santos",
+     "need": 2,
+     "got": 7,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "1+ 3pt",
      "ask": 68,
      "ticker": "KXNBA3PT-26DEC28GSWPHX-GSWGSANTOS15-1",
-     "player": "Gui Santos"
+     "player": "Gui Santos",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "4997536",
+   "ok": 1,
+   "min": "25",
    "rank": 7
   },
   {
    "id": 6,
    "player": "Neemias Queta",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 3.88,
    "ev": 39.1,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 1.44,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 63,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSNQUETA88-10",
-     "player": "Neemias Queta"
+     "player": "Neemias Queta",
+     "need": 10,
+     "got": 16,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "6+ reb",
      "ask": 78,
      "ticker": "KXNBAREB-26DEC28CLEBOS-BOSNQUETA88-6",
-     "player": "Neemias Queta"
+     "player": "Neemias Queta",
+     "need": 6,
+     "got": 7,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 64,
      "ticker": "KXNBAAST-26DEC28CLEBOS-BOSNQUETA88-2",
-     "player": "Neemias Queta"
+     "player": "Neemias Queta",
+     "need": 2,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
      "ask": 66,
      "ticker": "KXNBABLK-26DEC28CLEBOS-BOSNQUETA88-1",
-     "player": "Neemias Queta"
+     "player": "Neemias Queta",
+     "need": 1,
+     "got": 1,
+     "met": true
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "4397424",
+   "ok": 3,
+   "min": "23",
    "rank": 8
   },
   {
    "id": 7,
    "player": "Brandon Williams",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 3.87,
    "ev": 39.0,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.44,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 66,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWBWILLIAMS10-10",
-     "player": "Brandon Williams"
+     "player": "Brandon Williams",
+     "need": 10,
+     "got": 26,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 67,
      "ticker": "KXNBAREB-26DEC28GSWPHX-GSWBWILLIAMS10-2",
-     "player": "Brandon Williams"
+     "player": "Brandon Williams",
+     "need": 2,
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 77,
      "ticker": "KXNBAAST-26DEC28GSWPHX-GSWBWILLIAMS10-2",
-     "player": "Brandon Williams"
+     "player": "Brandon Williams",
+     "need": 2,
+     "got": 4,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 61,
      "ticker": "KXNBASTL-26DEC28GSWPHX-GSWBWILLIAMS10-1",
-     "player": "Brandon Williams"
+     "player": "Brandon Williams",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "4397040",
+   "ok": 3,
+   "min": "20",
    "rank": 9
   },
   {
    "id": 8,
    "player": "Nikola Jokić",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 3.35,
    "ev": 37.5,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.18,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "20+ pts",
      "ask": 74,
      "ticker": "KXNBAPTS-26DEC28MINDEN-DENNJOKIC15-20",
-     "player": "Nikola Jokić"
+     "player": "Nikola Jokić",
+     "need": 20,
+     "got": 8,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "10+ reb",
      "ask": 62,
      "ticker": "KXNBAREB-26DEC28MINDEN-DENNJOKIC15-10",
-     "player": "Nikola Jokić"
+     "player": "Nikola Jokić",
+     "need": 10,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "8+ ast",
      "ask": 71,
      "ticker": "KXNBAAST-26DEC28MINDEN-DENNJOKIC15-8",
-     "player": "Nikola Jokić"
+     "player": "Nikola Jokić",
+     "need": 8,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 76,
      "ticker": "KXNBASTL-26DEC28MINDEN-DENNJOKIC15-1",
-     "player": "Nikola Jokić"
+     "player": "Nikola Jokić",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "3112335",
+   "ok": 0,
+   "min": "12",
    "rank": 10
   },
   {
    "id": 9,
    "player": "Sam Merrill",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 11.98,
    "ev": 36.3,
    "n": 4,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 5.49,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 20,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-CLESMERRILL5-15",
-     "player": "Sam Merrill"
+     "player": "Sam Merrill",
+     "need": 15,
+     "got": 15,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 75,
      "ticker": "KXNBAREB-26DEC28CLEBOS-CLESMERRILL5-2",
-     "player": "Sam Merrill"
+     "player": "Sam Merrill",
+     "need": 2,
+     "got": 6,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 62,
      "ticker": "KXNBAAST-26DEC28CLEBOS-CLESMERRILL5-2",
-     "player": "Sam Merrill"
+     "player": "Sam Merrill",
+     "need": 2,
+     "got": 3,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 60,
      "ticker": "KXNBASTL-26DEC28CLEBOS-CLESMERRILL5-1",
-     "player": "Sam Merrill"
+     "player": "Sam Merrill",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "4066757",
+   "ok": 3,
+   "min": "32",
    "rank": 11
   },
   {
    "id": 10,
    "player": "Yaxel Lendeborg",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 3.56,
    "ev": 36.3,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.28,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 75,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWYLENDEBORG1-15",
-     "player": "Yaxel Lendeborg"
+     "player": "Yaxel Lendeborg",
+     "need": 15,
+     "got": 16,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "6+ reb",
      "ask": 67,
      "ticker": "KXNBAREB-26DEC28GSWPHX-GSWYLENDEBORG1-6",
-     "player": "Yaxel Lendeborg"
+     "player": "Yaxel Lendeborg",
+     "need": 6,
+     "got": 4,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 74,
      "ticker": "KXNBAAST-26DEC28GSWPHX-GSWYLENDEBORG1-4",
-     "player": "Yaxel Lendeborg"
+     "player": "Yaxel Lendeborg",
+     "need": 4,
+     "got": 3,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 62,
      "ticker": "KXNBASTL-26DEC28GSWPHX-GSWYLENDEBORG1-1",
-     "player": "Yaxel Lendeborg"
+     "player": "Yaxel Lendeborg",
+     "need": 1,
+     "got": 2,
+     "met": true
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "5175737",
+   "ok": 2,
+   "min": "29",
    "rank": 12
   },
   {
    "id": 11,
    "player": "Jordan Goodwin",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 3.78,
    "ev": 35.6,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.39,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "5+ pts",
      "ask": 77,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXJGOODWIN23-5",
-     "player": "Jordan Goodwin"
+     "player": "Jordan Goodwin",
+     "need": 5,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 62,
      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXJGOODWIN23-4",
-     "player": "Jordan Goodwin"
+     "player": "Jordan Goodwin",
+     "need": 4,
+     "got": 5,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 65,
      "ticker": "KXNBAAST-26DEC28GSWPHX-PHXJGOODWIN23-2",
-     "player": "Jordan Goodwin"
+     "player": "Jordan Goodwin",
+     "need": 2,
+     "got": 3,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 69,
      "ticker": "KXNBASTL-26DEC28GSWPHX-PHXJGOODWIN23-1",
-     "player": "Jordan Goodwin"
+     "player": "Jordan Goodwin",
+     "need": 1,
+     "got": 3,
+     "met": true
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "4278402",
+   "ok": 3,
+   "min": "22",
    "rank": 13
   },
   {
    "id": 12,
    "player": "Derik Queen",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 3.53,
    "ev": 35.4,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "green",
+   "pg": 1.27,
+   "pl": 1.27,
    "legs": [
     {
      "stat": "PTS",
      "line": "5+ pts",
      "ask": 79,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPDQUEEN22-5",
-     "player": "Derik Queen"
+     "player": "Derik Queen",
+     "need": 5,
+     "got": 6,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 77,
      "ticker": "KXNBAREB-26DEC28NOPTOR-NOPDQUEEN22-4",
-     "player": "Derik Queen"
+     "player": "Derik Queen",
+     "need": 4,
+     "got": 9,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 63,
      "ticker": "KXNBAAST-26DEC28NOPTOR-NOPDQUEEN22-2",
-     "player": "Derik Queen"
+     "player": "Derik Queen",
+     "need": 2,
+     "got": 5,
+     "met": true
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
      "ask": 61,
      "ticker": "KXNBABLK-26DEC28NOPTOR-NOPDQUEEN22-1",
-     "player": "Derik Queen"
+     "player": "Derik Queen",
+     "need": 1,
+     "got": 1,
+     "met": true
     }
    ],
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "4869780",
+   "ok": 4,
+   "min": "20",
    "rank": 14
   },
   {
    "id": 13,
    "player": "LaMelo Ball",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 3.21,
    "ev": 31.8,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.11,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 80,
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINLBALL1-15",
-     "player": "LaMelo Ball"
+     "player": "LaMelo Ball",
+     "need": 15,
+     "got": 4,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 71,
      "ticker": "KXNBAREB-26DEC28MINDEN-MINLBALL1-4",
-     "player": "LaMelo Ball"
+     "player": "LaMelo Ball",
+     "need": 4,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "6+ ast",
      "ask": 73,
      "ticker": "KXNBAAST-26DEC28MINDEN-MINLBALL1-6",
-     "player": "LaMelo Ball"
+     "player": "LaMelo Ball",
+     "need": 6,
+     "got": 2,
+     "met": false
     },
     {
      "stat": "3PT",
      "line": "3+ 3pt",
      "ask": 63,
      "ticker": "KXNBA3PT-26DEC28MINDEN-MINLBALL1-3",
-     "player": "LaMelo Ball"
+     "player": "LaMelo Ball",
+     "need": 3,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "4432816",
+   "ok": 0,
+   "min": "8",
    "rank": 15
   },
   {
    "id": 14,
    "player": "Cameron Johnson",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 3.66,
    "ev": 31.3,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.33,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 62,
      "ticker": "KXNBAPTS-26DEC28MINDEN-DENCJOHNSON23-10",
-     "player": "Cameron Johnson"
+     "player": "Cameron Johnson",
+     "need": 10,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 86,
      "ticker": "KXNBAREB-26DEC28MINDEN-DENCJOHNSON23-2",
-     "player": "Cameron Johnson"
+     "player": "Cameron Johnson",
+     "need": 2,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 63,
      "ticker": "KXNBAAST-26DEC28MINDEN-DENCJOHNSON23-2",
-     "player": "Cameron Johnson"
+     "player": "Cameron Johnson",
+     "need": 2,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 67,
      "ticker": "KXNBASTL-26DEC28MINDEN-DENCJOHNSON23-1",
-     "player": "Cameron Johnson"
+     "player": "Cameron Johnson",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "3138196",
+   "ok": 0,
+   "min": "9",
    "rank": 16
   },
   {
    "id": 30,
    "player": "Dejounte Murray",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 5.36,
    "ev": 31.1,
    "n": 4,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T23:39",
+   "resultado": null,
+   "pg": 2.18,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 61,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXDMURRAY5-10",
-     "player": "Dejounte Murray"
+     "player": "Dejounte Murray",
+     "need": 10,
+     "got": 23,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 71,
      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXDMURRAY5-2",
-     "player": "Dejounte Murray"
+     "player": "Dejounte Murray",
+     "need": 2,
+     "got": 2,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 51,
      "ticker": "KXNBAAST-26DEC28GSWPHX-PHXDMURRAY5-4",
-     "player": "Dejounte Murray"
+     "player": "Dejounte Murray",
+     "need": 4,
+     "got": 6,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "2+ stl",
      "ask": 63,
      "ticker": "KXNBASTL-26DEC28GSWPHX-PHXDMURRAY5-2",
-     "player": "Dejounte Murray"
+     "player": "Dejounte Murray",
+     "need": 2,
+     "got": 3,
+     "met": true
     }
    ],
+   "sit": "GREEN!",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "3907497",
+   "ok": 4,
+   "min": "27",
    "rank": 17
   },
   {
    "id": 15,
    "player": "Miles Bridges",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 7.73,
    "ev": 29.5,
    "n": 4,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 3.36,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 66,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXMBRIDGES22-15",
-     "player": "Miles Bridges"
+     "player": "Miles Bridges",
+     "need": 15,
+     "got": 21,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "8+ reb",
      "ask": 30,
      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXMBRIDGES22-8",
-     "player": "Miles Bridges"
+     "player": "Miles Bridges",
+     "need": 8,
+     "got": 9,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 73,
      "ticker": "KXNBAAST-26DEC28GSWPHX-PHXMBRIDGES22-2",
-     "player": "Miles Bridges"
+     "player": "Miles Bridges",
+     "need": 2,
+     "got": 2,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 64,
      "ticker": "KXNBASTL-26DEC28GSWPHX-PHXMBRIDGES22-1",
-     "player": "Miles Bridges"
+     "player": "Miles Bridges",
+     "need": 1,
+     "got": 1,
+     "met": true
     }
    ],
+   "sit": "GREEN!",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "4066383",
+   "ok": 4,
+   "min": "33",
    "rank": 18
   },
   {
    "id": 16,
    "player": "Paul George",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 3.34,
    "ev": 28.1,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "green",
+   "pg": 1.17,
+   "pl": 1.17,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 73,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSPGEORGE13-15",
-     "player": "Paul George"
+     "player": "Paul George",
+     "need": 15,
+     "got": 20,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 67,
      "ticker": "KXNBAREB-26DEC28CLEBOS-BOSPGEORGE13-4",
-     "player": "Paul George"
+     "player": "Paul George",
+     "need": 4,
+     "got": 8,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 84,
      "ticker": "KXNBAAST-26DEC28CLEBOS-BOSPGEORGE13-2",
-     "player": "Paul George"
+     "player": "Paul George",
+     "need": 2,
+     "got": 6,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "3+ 3pt",
      "ask": 61,
      "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSPGEORGE13-3",
-     "player": "Paul George"
+     "player": "Paul George",
+     "need": 3,
+     "got": 4,
+     "met": true
     }
    ],
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "4251",
+   "ok": 4,
+   "min": "35",
    "rank": 19
   },
   {
    "id": 17,
    "player": "Ayo Dosunmu",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 3.29,
    "ev": 26.3,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.15,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 70,
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINADOSUNMU13-15",
-     "player": "Ayo Dosunmu"
+     "player": "Ayo Dosunmu",
+     "need": 15,
+     "got": 3,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 60,
      "ticker": "KXNBAREB-26DEC28MINDEN-MINADOSUNMU13-4",
-     "player": "Ayo Dosunmu"
+     "player": "Ayo Dosunmu",
+     "need": 4,
+     "got": 5,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 90,
      "ticker": "KXNBAAST-26DEC28MINDEN-MINADOSUNMU13-2",
-     "player": "Ayo Dosunmu"
+     "player": "Ayo Dosunmu",
+     "need": 2,
+     "got": 0,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 68,
      "ticker": "KXNBASTL-26DEC28MINDEN-MINADOSUNMU13-1",
-     "player": "Ayo Dosunmu"
+     "player": "Ayo Dosunmu",
+     "need": 1,
+     "got": 1,
+     "met": true
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "4397002",
+   "ok": 2,
+   "min": "8",
    "rank": 20
   },
   {
    "id": 18,
    "player": "Jamal Shead",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 4.76,
    "ev": 24.0,
    "n": 4,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 1.88,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "5+ pts",
      "ask": 71,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-TORJSHEAD1-5",
-     "player": "Jamal Shead"
+     "player": "Jamal Shead",
+     "need": 5,
+     "got": 2,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 52,
      "ticker": "KXNBAREB-26DEC28NOPTOR-TORJSHEAD1-2",
-     "player": "Jamal Shead"
+     "player": "Jamal Shead",
+     "need": 2,
+     "got": 3,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 73,
      "ticker": "KXNBAAST-26DEC28NOPTOR-TORJSHEAD1-4",
-     "player": "Jamal Shead"
+     "player": "Jamal Shead",
+     "need": 4,
+     "got": 5,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "1+ 3pt",
      "ask": 60,
      "ticker": "KXNBA3PT-26DEC28NOPTOR-TORJSHEAD1-1",
-     "player": "Jamal Shead"
+     "player": "Jamal Shead",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "4432241",
+   "ok": 2,
+   "min": "25",
    "rank": 21
   },
   {
    "id": 19,
    "player": "Payton Pritchard",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 3.02,
    "ev": 23.6,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "green",
+   "pg": 1.01,
+   "pl": 1.01,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 78,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSPPRITCHARD11-10",
-     "player": "Payton Pritchard"
+     "player": "Payton Pritchard",
+     "need": 10,
+     "got": 28,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 76,
      "ticker": "KXNBAREB-26DEC28CLEBOS-BOSPPRITCHARD11-2",
-     "player": "Payton Pritchard"
+     "player": "Payton Pritchard",
+     "need": 2,
+     "got": 3,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 66,
      "ticker": "KXNBAAST-26DEC28CLEBOS-BOSPPRITCHARD11-4",
-     "player": "Payton Pritchard"
+     "player": "Payton Pritchard",
+     "need": 4,
+     "got": 5,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
      "ask": 72,
      "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSPPRITCHARD11-2",
-     "player": "Payton Pritchard"
+     "player": "Payton Pritchard",
+     "need": 2,
+     "got": 7,
+     "met": true
     }
    ],
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "4066354",
+   "ok": 4,
+   "min": "34",
    "rank": 22
   },
   {
    "id": 20,
    "player": "RJ Barrett",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 2.69,
    "ev": 23.0,
    "n": 3,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "green",
+   "pg": 0.85,
+   "pl": 0.85,
    "legs": [
     {
      "stat": "PTS",
      "line": "20+ pts",
      "ask": 65,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-TORRBARRETT9-20",
-     "player": "RJ Barrett"
+     "player": "RJ Barrett",
+     "need": 20,
+     "got": 27,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 82,
      "ticker": "KXNBAREB-26DEC28NOPTOR-TORRBARRETT9-4",
-     "player": "RJ Barrett"
+     "player": "RJ Barrett",
+     "need": 4,
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 63,
      "ticker": "KXNBAAST-26DEC28NOPTOR-TORRBARRETT9-4",
-     "player": "RJ Barrett"
+     "player": "RJ Barrett",
+     "need": 4,
+     "got": 5,
+     "met": true
     }
    ],
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "4395625",
+   "ok": 3,
+   "min": "36",
    "rank": 23
   },
   {
    "id": 21,
    "player": "Jamal Murray",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 3.21,
    "ev": 23.0,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 1.1,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "20+ pts",
      "ask": 79,
      "ticker": "KXNBAPTS-26DEC28MINDEN-DENJMURRAY27-20",
-     "player": "Jamal Murray"
+     "player": "Jamal Murray",
+     "need": 20,
+     "got": 6,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 61,
      "ticker": "KXNBAREB-26DEC28MINDEN-DENJMURRAY27-4",
-     "player": "Jamal Murray"
+     "player": "Jamal Murray",
+     "need": 4,
+     "got": 2,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 79,
      "ticker": "KXNBAAST-26DEC28MINDEN-DENJMURRAY27-4",
-     "player": "Jamal Murray"
+     "player": "Jamal Murray",
+     "need": 4,
+     "got": 4,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 69,
      "ticker": "KXNBASTL-26DEC28MINDEN-DENJMURRAY27-1",
-     "player": "Jamal Murray"
+     "player": "Jamal Murray",
+     "need": 1,
+     "got": 2,
+     "met": true
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "3936299",
+   "ok": 2,
+   "min": "9",
    "rank": 24
   },
   {
    "id": 22,
    "player": "James Harden",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 3.4,
    "ev": 22.2,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 1.2,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 67,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-CLEJHARDEN1-15",
-     "player": "James Harden"
+     "player": "James Harden",
+     "need": 15,
+     "got": 24,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 90,
      "ticker": "KXNBAREB-26DEC28CLEBOS-CLEJHARDEN1-2",
-     "player": "James Harden"
+     "player": "James Harden",
+     "need": 2,
+     "got": 5,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "6+ ast",
      "ask": 65,
      "ticker": "KXNBAAST-26DEC28CLEBOS-CLEJHARDEN1-6",
-     "player": "James Harden"
+     "player": "James Harden",
+     "need": 6,
+     "got": 4,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 63,
      "ticker": "KXNBASTL-26DEC28CLEBOS-CLEJHARDEN1-1",
-     "player": "James Harden"
+     "player": "James Harden",
+     "need": 1,
+     "got": 1,
+     "met": true
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "3992",
+   "ok": 3,
+   "min": "36",
    "rank": 25
   },
   {
    "id": 23,
    "player": "Collin Murray-Boyles",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 2.94,
    "ev": 20.4,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 0.97,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 80,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-TORCMURRAYBOYLES30-10",
-     "player": "Collin Murray-Boyles"
+     "player": "Collin Murray-Boyles",
+     "need": 10,
+     "got": 14,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "6+ reb",
      "ask": 64,
      "ticker": "KXNBAREB-26DEC28NOPTOR-TORCMURRAYBOYLES30-6",
-     "player": "Collin Murray-Boyles"
+     "player": "Collin Murray-Boyles",
+     "need": 6,
+     "got": 13,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "2+ ast",
      "ask": 73,
      "ticker": "KXNBAAST-26DEC28NOPTOR-TORCMURRAYBOYLES30-2",
-     "player": "Collin Murray-Boyles"
+     "player": "Collin Murray-Boyles",
+     "need": 2,
+     "got": 2,
+     "met": true
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
      "ask": 78,
      "ticker": "KXNBABLK-26DEC28NOPTOR-TORCMURRAYBOYLES30-1",
-     "player": "Collin Murray-Boyles"
+     "player": "Collin Murray-Boyles",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "5093267",
+   "ok": 3,
+   "min": "30",
    "rank": 26
   },
   {
    "id": 24,
    "player": "Devin Booker",
-   "game": "GSWPHX",
+   "game": "26DEC28GSWPHX",
    "odd": 2.7,
    "ev": 18.6,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 0.85,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "25+ pts",
      "ask": 74,
      "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXDBOOKER15-25",
-     "player": "Devin Booker"
+     "player": "Devin Booker",
+     "need": 25,
+     "got": 30,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 84,
      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXDBOOKER15-2",
-     "player": "Devin Booker"
+     "player": "Devin Booker",
+     "need": 2,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 74,
      "ticker": "KXNBAAST-26DEC28GSWPHX-PHXDBOOKER15-4",
-     "player": "Devin Booker"
+     "player": "Devin Booker",
+     "need": 4,
+     "got": 4,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
      "ask": 70,
      "ticker": "KXNBA3PT-26DEC28GSWPHX-PHXDBOOKER15-2",
-     "player": "Devin Booker"
+     "player": "Devin Booker",
+     "need": 2,
+     "got": 5,
+     "met": true
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "1:52",
+   "score": [
+    "97",
+    "107"
+   ],
+   "espn_event": "401910209",
+   "player_id": "3136193",
+   "ok": 3,
+   "min": "36",
    "rank": 27
   },
   {
    "id": 25,
    "player": "Immanuel Quickley",
-   "game": "NOPTOR",
+   "game": "26DEC28NOPTOR",
    "odd": 6.6,
    "ev": 17.4,
    "n": 4,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "red",
+   "pg": 2.8,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
      "line": "25+ pts",
      "ask": 30,
      "ticker": "KXNBAPTS-26DEC28NOPTOR-TORIQUICKLEY5-25",
-     "player": "Immanuel Quickley"
+     "player": "Immanuel Quickley",
+     "need": 25,
+     "got": 23,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 88,
      "ticker": "KXNBAREB-26DEC28NOPTOR-TORIQUICKLEY5-2",
-     "player": "Immanuel Quickley"
+     "player": "Immanuel Quickley",
+     "need": 2,
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "6+ ast",
      "ask": 71,
      "ticker": "KXNBAAST-26DEC28NOPTOR-TORIQUICKLEY5-6",
-     "player": "Immanuel Quickley"
+     "player": "Immanuel Quickley",
+     "need": 6,
+     "got": 10,
+     "met": true
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 62,
      "ticker": "KXNBASTL-26DEC28NOPTOR-TORIQUICKLEY5-1",
-     "player": "Immanuel Quickley"
+     "player": "Immanuel Quickley",
+     "need": 1,
+     "got": 2,
+     "met": true
     }
    ],
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "12:00",
+   "score": [
+    "95",
+    "108"
+   ],
+   "espn_event": "401910207",
+   "player_id": "4395724",
+   "ok": 3,
+   "min": "30",
    "rank": 28
   },
   {
    "id": 26,
    "player": "Jaden McDaniels",
-   "game": "MINDEN",
+   "game": "26DEC28MINDEN",
    "odd": 9.13,
    "ev": 16.4,
    "n": 4,
    "fav": 3,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": null,
+   "pg": 4.07,
+   "pl": null,
    "legs": [
     {
      "stat": "PTS",
      "line": "15+ pts",
      "ask": 71,
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINJMCDANIELS3-15",
-     "player": "Jaden McDaniels"
+     "player": "Jaden McDaniels",
+     "need": 15,
+     "got": 6,
+     "met": false
     },
     {
      "stat": "REB",
      "line": "4+ reb",
      "ask": 82,
      "ticker": "KXNBAREB-26DEC28MINDEN-MINJMCDANIELS3-4",
-     "player": "Jaden McDaniels"
+     "player": "Jaden McDaniels",
+     "need": 4,
+     "got": 2,
+     "met": false
     },
     {
      "stat": "AST",
      "line": "6+ ast",
      "ask": 20,
      "ticker": "KXNBAAST-26DEC28MINDEN-MINJMCDANIELS3-6",
-     "player": "Jaden McDaniels"
+     "player": "Jaden McDaniels",
+     "need": 6,
+     "got": 1,
+     "met": false
     },
     {
      "stat": "STL",
      "line": "1+ stl",
      "ask": 70,
      "ticker": "KXNBASTL-26DEC28MINDEN-MINJMCDANIELS3-1",
-     "player": "Jaden McDaniels"
+     "player": "Jaden McDaniels",
+     "need": 1,
+     "got": 0,
+     "met": false
     }
    ],
+   "sit": "VIVO",
+   "state": "in",
+   "desc": "In Progress",
+   "clock": "11:57",
+   "score": [
+    "31",
+    "22"
+   ],
+   "espn_event": "401910210",
+   "player_id": "4431671",
+   "ok": 0,
+   "min": "9",
    "rank": 29
   },
   {
    "id": 27,
    "player": "Derrick White",
-   "game": "CLEBOS",
+   "game": "26DEC28CLEBOS",
    "odd": 2.51,
    "ev": 10.3,
    "n": 4,
    "fav": 4,
    "unit": 0.5,
+   "data": "2026-12-28T13:08",
+   "resultado": "green",
+   "pg": 0.76,
+   "pl": 0.76,
    "legs": [
     {
      "stat": "PTS",
      "line": "10+ pts",
      "ask": 81,
      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSDWHITE9-10",
-     "player": "Derrick White"
+     "player": "Derrick White",
+     "need": 10,
+     "got": 12,
+     "met": true
     },
     {
      "stat": "REB",
      "line": "2+ reb",
      "ask": 85,
      "ticker": "KXNBAREB-26DEC28CLEBOS-BOSDWHITE9-2",
-     "player": "Derrick White"
+     "player": "Derrick White",
+     "need": 2,
+     "got": 3,
+     "met": true
     },
     {
      "stat": "AST",
      "line": "4+ ast",
      "ask": 73,
      "ticker": "KXNBAAST-26DEC28CLEBOS-BOSDWHITE9-4",
-     "player": "Derrick White"
+     "player": "Derrick White",
+     "need": 4,
+     "got": 7,
+     "met": true
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
      "ask": 70,
      "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSDWHITE9-2",
-     "player": "Derrick White"
+     "player": "Derrick White",
+     "need": 2,
+     "got": 2,
+     "met": true
     }
    ],
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "score": [
+    "120",
+    "134"
+   ],
+   "espn_event": "401910208",
+   "player_id": "3078576",
+   "ok": 4,
+   "min": "33",
    "rank": 30
   }
  ],
