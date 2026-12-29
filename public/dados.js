@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-29T17:33:02",
- "updated_label": "29 Dec 2026 · 17:33",
+ "updated": "2026-12-29T17:43:01",
+ "updated_label": "29 Dec 2026 · 17:43",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
