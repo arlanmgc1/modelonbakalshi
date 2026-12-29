@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T13:52:33",
- "updated_label": "29 Dec 2026 · 13:52",
+ "updated": "2026-12-29T14:02:32",
+ "updated_label": "29 Dec 2026 · 14:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 62,
-  "stake": 31.0,
-  "ev_avg": 29.2,
-  "odd_avg": 9.06,
-  "ev_expected": 9.06,
+  "n": 63,
+  "stake": 31.5,
+  "ev_avg": 29.1,
+  "odd_avg": 9.24,
+  "ev_expected": 9.17,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 62,
+  "aguardando": 63,
   "data": "2026-12-29"
  },
  "games": [
@@ -36,9 +36,9 @@ window.DADOS = {
    "home_color": "e03a3e",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 29.8,
-   "odd_avg": 12.54,
+   "n": 9,
+   "ev_avg": 29.0,
+   "odd_avg": 13.37,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3708,6 +3708,75 @@ window.DADOS = {
    "rank": 50
   },
   {
+   "id": 63,
+   "player": "Julius Randle",
+   "game": "26DEC29BKNPOR",
+   "odd": 20.0,
+   "ev": 22.5,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T14:02",
+   "resultado": null,
+   "pg": 9.5,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 32,
+     "ticker": "KXNBAPTS-26DEC29BKNPOR-BKNJRANDLE30-25",
+     "player": "Julius Randle",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 66,
+     "ticker": "KXNBAREB-26DEC29BKNPOR-BKNJRANDLE30-6",
+     "player": "Julius Randle",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 21,
+     "ticker": "KXNBAAST-26DEC29BKNPOR-BKNJRANDLE30-6",
+     "player": "Julius Randle",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 64,
+     "ticker": "KXNBASTL-26DEC29BKNPOR-BKNJRANDLE30-1",
+     "player": "Julius Randle",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910217",
+   "player_id": "3064514",
+   "ok": 0,
+   "min": null,
+   "rank": 51
+  },
+  {
    "id": 54,
    "player": "Desmond Bane",
    "game": "26DEC29ORLCHA",
@@ -3774,7 +3843,7 @@ window.DADOS = {
    "player_id": "4066320",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 62,
@@ -3843,7 +3912,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 35,
@@ -3912,7 +3981,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 36,
@@ -3981,7 +4050,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 56,
@@ -4050,7 +4119,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 61,
@@ -4119,7 +4188,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 37,
@@ -4178,7 +4247,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 38,
@@ -4237,7 +4306,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 60,
@@ -4306,7 +4375,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 51,
@@ -4375,7 +4444,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 55,
@@ -4444,7 +4513,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 57,
@@ -4513,20 +4582,20 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   }
  ],
  "nosso": {
-  "n": 92,
+  "n": 93,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 62,
+  "abertos": 63,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.52,
-  "ev_avg": 27.9,
+  "odd_avg": 7.66,
+  "ev_avg": 27.8,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -4552,8 +4621,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.06,
-    "ev_avg": 29.2,
+    "odd_avg": 9.24,
+    "ev_avg": 29.1,
     "cum": 2.99
    }
   ],
@@ -5476,6 +5545,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 8.59,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Julius Randle",
+    "odd": 20.0,
+    "ev": 22.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 9.5,
     "pl": null
    }
   ]
