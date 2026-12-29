@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T12:02:01",
- "updated_label": "29 Dec 2026 · 12:02",
+ "updated": "2026-12-29T12:12:05",
+ "updated_label": "29 Dec 2026 · 12:12",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 51,
-  "stake": 25.5,
-  "ev_avg": 30.5,
-  "odd_avg": 8.59,
-  "ev_expected": 7.77,
+  "n": 55,
+  "stake": 27.5,
+  "ev_avg": 29.9,
+  "odd_avg": 8.77,
+  "ev_expected": 8.23,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 51,
+  "aguardando": 55,
   "data": "2026-12-29"
  },
  "games": [
@@ -144,9 +144,9 @@ window.DADOS = {
    "home_color": "0064b1",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 31.6,
-   "odd_avg": 8.02,
+   "n": 10,
+   "ev_avg": 30.2,
+   "odd_avg": 7.81,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -198,9 +198,9 @@ window.DADOS = {
    "home_color": "008ca8",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 27.3,
-   "odd_avg": 10.03,
+   "n": 6,
+   "ev_avg": 26.5,
+   "odd_avg": 12.84,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -225,9 +225,9 @@ window.DADOS = {
    "home_color": "5a2d81",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 33.5,
-   "odd_avg": 5.85,
+   "n": 3,
+   "ev_avg": 29.1,
+   "odd_avg": 4.91,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2890,6 +2890,144 @@ window.DADOS = {
    "rank": 38
   },
   {
+   "id": 52,
+   "player": "Santi Aldama",
+   "game": "26DEC29MIADAL",
+   "odd": 3.13,
+   "ev": 24.6,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-29T12:12",
+   "resultado": null,
+   "pg": 1.07,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 88,
+     "ticker": "KXNBAPTS-26DEC29MIADAL-DALSALDAMA34-5",
+     "player": "Santi Aldama",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-26DEC29MIADAL-DALSALDAMA34-4",
+     "player": "Santi Aldama",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 63,
+     "ticker": "KXNBAAST-26DEC29MIADAL-DALSALDAMA34-2",
+     "player": "Santi Aldama",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-26DEC29MIADAL-DALSALDAMA34-1",
+     "player": "Santi Aldama",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910214",
+   "player_id": "4593125",
+   "ok": 0,
+   "min": null,
+   "rank": 39
+  },
+  {
+   "id": 53,
+   "player": "Naji Marshall",
+   "game": "26DEC29MIADAL",
+   "odd": 10.84,
+   "ev": 24.5,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-29T12:12",
+   "resultado": null,
+   "pg": 4.92,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 80,
+     "ticker": "KXNBAPTS-26DEC29MIADAL-DALNMARSHALL3-5",
+     "player": "Naji Marshall",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 66,
+     "ticker": "KXNBAREB-26DEC29MIADAL-DALNMARSHALL3-2",
+     "player": "Naji Marshall",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 61,
+     "ticker": "KXNBAAST-26DEC29MIADAL-DALNMARSHALL3-2",
+     "player": "Naji Marshall",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 20,
+     "ticker": "KXNBA3PT-26DEC29MIADAL-DALNMARSHALL3-2",
+     "player": "Naji Marshall",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910214",
+   "player_id": "4278594",
+   "ok": 0,
+   "min": null,
+   "rank": 40
+  },
+  {
    "id": 48,
    "player": "Ja Morant",
    "game": "26DEC29BKNPOR",
@@ -2956,7 +3094,7 @@ window.DADOS = {
    "player_id": "4279888",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 41
   },
   {
    "id": 28,
@@ -3025,7 +3163,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 42
   },
   {
    "id": 29,
@@ -3084,7 +3222,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 43
   },
   {
    "id": 30,
@@ -3153,7 +3291,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 44
   },
   {
    "id": 31,
@@ -3222,7 +3360,7 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 45
   },
   {
    "id": 32,
@@ -3291,7 +3429,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 46
   },
   {
    "id": 33,
@@ -3360,7 +3498,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 47
   },
   {
    "id": 34,
@@ -3429,7 +3567,76 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 48
+  },
+  {
+   "id": 54,
+   "player": "Desmond Bane",
+   "game": "26DEC29ORLCHA",
+   "odd": 26.89,
+   "ev": 22.3,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T12:12",
+   "resultado": null,
+   "pg": 12.95,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 77,
+     "ticker": "KXNBAPTS-26DEC29ORLCHA-ORLDBANE3-15",
+     "player": "Desmond Bane",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 20,
+     "ticker": "KXNBAREB-26DEC29ORLCHA-ORLDBANE3-6",
+     "player": "Desmond Bane",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 21,
+     "ticker": "KXNBAAST-26DEC29ORLCHA-ORLDBANE3-6",
+     "player": "Desmond Bane",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 64,
+     "ticker": "KXNBASTL-26DEC29ORLCHA-ORLDBANE3-1",
+     "player": "Desmond Bane",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910212",
+   "player_id": "4066320",
+   "ok": 0,
+   "min": null,
+   "rank": 49
   },
   {
    "id": 35,
@@ -3498,7 +3705,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 50
   },
   {
    "id": 36,
@@ -3567,7 +3774,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 51
   },
   {
    "id": 37,
@@ -3626,7 +3833,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 52
   },
   {
    "id": 38,
@@ -3685,7 +3892,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 53
   },
   {
    "id": 51,
@@ -3754,20 +3961,89 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 54
+  },
+  {
+   "id": 55,
+   "player": "Zach LaVine",
+   "game": "26DEC29PHISAC",
+   "odd": 3.02,
+   "ev": 20.2,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-29T12:12",
+   "resultado": null,
+   "pg": 1.01,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 68,
+     "ticker": "KXNBAPTS-26DEC29PHISAC-SACZLAVINE8-15",
+     "player": "Zach LaVine",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 82,
+     "ticker": "KXNBAREB-26DEC29PHISAC-SACZLAVINE8-2",
+     "player": "Zach LaVine",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 71,
+     "ticker": "KXNBAAST-26DEC29PHISAC-SACZLAVINE8-2",
+     "player": "Zach LaVine",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 71,
+     "ticker": "KXNBA3PT-26DEC29PHISAC-SACZLAVINE8-2",
+     "player": "Zach LaVine",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910218",
+   "player_id": "3064440",
+   "ok": 0,
+   "min": null,
+   "rank": 55
   }
  ],
  "nosso": {
-  "n": 81,
+  "n": 85,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 51,
+  "abertos": 55,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.02,
-  "ev_avg": 28.5,
+  "odd_avg": 7.2,
+  "ev_avg": 28.2,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
   "hist": [
@@ -3793,8 +4069,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 8.59,
-    "ev_avg": 30.5,
+    "odd_avg": 8.77,
+    "ev_avg": 29.9,
     "cum": 2.99
    }
   ],
@@ -4607,6 +4883,46 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 6.05,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Santi Aldama",
+    "odd": 3.13,
+    "ev": 24.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.07,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Naji Marshall",
+    "odd": 10.84,
+    "ev": 24.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.92,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Desmond Bane",
+    "odd": 26.89,
+    "ev": 22.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 12.95,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Zach LaVine",
+    "odd": 3.02,
+    "ev": 20.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.01,
     "pl": null
    }
   ]
