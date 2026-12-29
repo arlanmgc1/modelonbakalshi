@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T18:33:05",
- "updated_label": "29 Dec 2026 · 18:33",
+ "updated": "2026-12-29T18:43:09",
+ "updated_label": "29 Dec 2026 · 18:43",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 78,
-  "stake": 39.0,
-  "ev_avg": 28.4,
-  "odd_avg": 9.74,
-  "ev_expected": 11.08,
+  "n": 79,
+  "stake": 39.5,
+  "ev_avg": 28.3,
+  "odd_avg": 9.77,
+  "ev_expected": 11.19,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 78,
+  "aguardando": 79,
   "data": "2026-12-29"
  },
  "games": [
@@ -225,9 +225,9 @@ window.DADOS = {
    "home_color": "5a2d81",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 25.1,
-   "odd_avg": 7.77,
+   "n": 7,
+   "ev_avg": 24.6,
+   "odd_avg": 8.34,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4674,6 +4674,75 @@ window.DADOS = {
    "rank": 64
   },
   {
+   "id": 79,
+   "player": "Precious Achiuwa",
+   "game": "26DEC29PHISAC",
+   "odd": 11.79,
+   "ev": 21.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-29T18:43",
+   "resultado": null,
+   "pg": 5.4,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-26DEC29PHISAC-SACPACHIUWA9-15",
+     "player": "Precious Achiuwa",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 68,
+     "ticker": "KXNBAREB-26DEC29PHISAC-SACPACHIUWA9-6",
+     "player": "Precious Achiuwa",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 42,
+     "ticker": "KXNBAAST-26DEC29PHISAC-SACPACHIUWA9-2",
+     "player": "Precious Achiuwa",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "1+ blk",
+     "ask": 60,
+     "ticker": "KXNBABLK-26DEC29PHISAC-SACPACHIUWA9-1",
+     "player": "Precious Achiuwa",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910218",
+   "player_id": "4431679",
+   "ok": 0,
+   "min": null,
+   "rank": 65
+  },
+  {
    "id": 77,
    "player": "Pascal Siakam",
    "game": "26DEC29LACIND",
@@ -4740,7 +4809,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 71,
@@ -4809,7 +4878,7 @@ window.DADOS = {
    "player_id": "4432810",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 36,
@@ -4878,7 +4947,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 56,
@@ -4947,7 +5016,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 61,
@@ -5016,7 +5085,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 68,
@@ -5085,7 +5154,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 65,
@@ -5154,7 +5223,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 76,
@@ -5223,7 +5292,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 0,
    "min": null,
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 37,
@@ -5282,7 +5351,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 38,
@@ -5341,7 +5410,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 60,
@@ -5410,7 +5479,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 51,
@@ -5479,7 +5548,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 55,
@@ -5548,7 +5617,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 57,
@@ -5617,19 +5686,19 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 78
+   "rank": 79
   }
  ],
  "nosso": {
-  "n": 108,
+  "n": 109,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 78,
+  "abertos": 79,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 8.24,
+  "odd_avg": 8.27,
   "ev_avg": 27.5,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
@@ -5656,8 +5725,8 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.74,
-    "ev_avg": 28.4,
+    "odd_avg": 9.77,
+    "ev_avg": 28.3,
     "cum": 2.99
    }
   ],
@@ -6740,6 +6809,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.24,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Precious Achiuwa",
+    "odd": 11.79,
+    "ev": 21.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.4,
     "pl": null
    }
   ]
