@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-29T12:52:18",
- "updated_label": "29 Dec 2026 · 12:52",
+ "updated": "2026-12-29T13:02:18",
+ "updated_label": "29 Dec 2026 · 13:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 57,
-  "stake": 28.5,
+  "n": 58,
+  "stake": 29.0,
   "ev_avg": 29.6,
-  "odd_avg": 9.04,
-  "ev_expected": 8.44,
+  "odd_avg": 8.96,
+  "ev_expected": 8.58,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 57,
+  "aguardando": 58,
   "data": "2026-12-29"
  },
  "games": [
@@ -63,9 +63,9 @@ window.DADOS = {
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 30.7,
-   "odd_avg": 8.2,
+   "n": 9,
+   "ev_avg": 30.5,
+   "odd_avg": 7.81,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -1855,6 +1855,75 @@ window.DADOS = {
    "rank": 23
   },
   {
+   "id": 58,
+   "player": "Caleb Wilson",
+   "game": "26DEC29CHIATL",
+   "odd": 4.72,
+   "ev": 29.3,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-29T13:02",
+   "resultado": null,
+   "pg": 1.86,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-26DEC29CHIATL-CHICWILSON8-10",
+     "player": "Caleb Wilson",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-26DEC29CHIATL-CHICWILSON8-4",
+     "player": "Caleb Wilson",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 50,
+     "ticker": "KXNBAAST-26DEC29CHIATL-CHICWILSON8-2",
+     "player": "Caleb Wilson",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 65,
+     "ticker": "KXNBASTL-26DEC29CHIATL-CHICWILSON8-1",
+     "player": "Caleb Wilson",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910211",
+   "player_id": "5095151",
+   "ok": 0,
+   "min": null,
+   "rank": 24
+  },
+  {
    "id": 17,
    "player": "Klay Thompson",
    "game": "26DEC29MIADAL",
@@ -1921,7 +1990,7 @@ window.DADOS = {
    "player_id": "6475",
    "ok": 0,
    "min": null,
-   "rank": 24
+   "rank": 25
   },
   {
    "id": 18,
@@ -1990,7 +2059,7 @@ window.DADOS = {
    "player_id": "4432165",
    "ok": 0,
    "min": null,
-   "rank": 25
+   "rank": 26
   },
   {
    "id": 19,
@@ -2059,7 +2128,7 @@ window.DADOS = {
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 26
+   "rank": 27
   },
   {
    "id": 44,
@@ -2128,7 +2197,7 @@ window.DADOS = {
    "player_id": "4683778",
    "ok": 0,
    "min": null,
-   "rank": 27
+   "rank": 28
   },
   {
    "id": 20,
@@ -2197,7 +2266,7 @@ window.DADOS = {
    "player_id": "4871145",
    "ok": 0,
    "min": null,
-   "rank": 28
+   "rank": 29
   },
   {
    "id": 45,
@@ -2266,7 +2335,7 @@ window.DADOS = {
    "player_id": "3064290",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 30
   },
   {
    "id": 46,
@@ -2335,7 +2404,7 @@ window.DADOS = {
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 31
   },
   {
    "id": 21,
@@ -2404,7 +2473,7 @@ window.DADOS = {
    "player_id": "4395712",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 22,
@@ -2473,7 +2542,7 @@ window.DADOS = {
    "player_id": "6606",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 23,
@@ -2542,7 +2611,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 24,
@@ -2611,7 +2680,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 47,
@@ -2680,7 +2749,7 @@ window.DADOS = {
    "player_id": "5241364",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 25,
@@ -2749,7 +2818,7 @@ window.DADOS = {
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 26,
@@ -2818,7 +2887,7 @@ window.DADOS = {
    "player_id": "4397475",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 27,
@@ -2887,7 +2956,7 @@ window.DADOS = {
    "player_id": "5175643",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 52,
@@ -2956,7 +3025,7 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 53,
@@ -3025,7 +3094,7 @@ window.DADOS = {
    "player_id": "4278594",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 48,
@@ -3094,7 +3163,7 @@ window.DADOS = {
    "player_id": "4279888",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 28,
@@ -3163,7 +3232,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 29,
@@ -3222,7 +3291,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 30,
@@ -3291,7 +3360,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 31,
@@ -3360,7 +3429,7 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 32,
@@ -3429,7 +3498,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 33,
@@ -3498,7 +3567,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 34,
@@ -3567,7 +3636,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 54,
@@ -3636,7 +3705,7 @@ window.DADOS = {
    "player_id": "4066320",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 35,
@@ -3705,7 +3774,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 36,
@@ -3774,7 +3843,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 56,
@@ -3843,7 +3912,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 37,
@@ -3902,7 +3971,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 38,
@@ -3961,7 +4030,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 51,
@@ -4030,7 +4099,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 55,
@@ -4099,7 +4168,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 57,
@@ -4168,19 +4237,19 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   }
  ],
  "nosso": {
-  "n": 87,
+  "n": 88,
   "liquidados": 30,
   "greens": 9,
   "reds": 21,
-  "abertos": 57,
+  "abertos": 58,
   "stake": 15.0,
   "lucro": 2.99,
   "roi": 19.9,
-  "odd_avg": 7.42,
+  "odd_avg": 7.38,
   "ev_avg": 28.1,
   "desde": "2026-12-28",
   "ate": "2026-12-29",
@@ -4207,7 +4276,7 @@ window.DADOS = {
     "reds": 0,
     "stake": 0,
     "lucro": 0,
-    "odd_avg": 9.04,
+    "odd_avg": 8.96,
     "ev_avg": 29.6,
     "cum": 2.99
    }
@@ -5081,6 +5150,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 7.68,
+    "pl": null
+   },
+   {
+    "data": "2026-12-29",
+    "player": "Caleb Wilson",
+    "odd": 4.72,
+    "ev": 29.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.86,
     "pl": null
    }
   ]
