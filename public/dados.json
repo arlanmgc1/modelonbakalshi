@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T02:55:45",
- "updated_label": "29 Dec 2026 · 02:55",
+ "updated": "2026-12-29T02:59:40",
+ "updated_label": "29 Dec 2026 · 02:59",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -41,11 +41,11 @@
    "odd_avg": 4.36,
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "period": 4,
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210"
   },
@@ -242,7 +242,7 @@
      "ticker": "KXNBAAST-26DEC28MINDEN-DENCBRAUN0-2",
      "player": "Christian Braun",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -259,15 +259,15 @@
    "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "4431767",
    "ok": 4,
-   "min": "33",
+   "min": "34",
    "rank": 2
   },
   {
@@ -498,7 +498,7 @@
      "ticker": "KXNBAPTS-26DEC28MINDEN-DENNJOKIC15-20",
      "player": "Nikola Jokić",
      "need": 20,
-     "got": 30,
+     "got": 32,
      "met": true
     },
     {
@@ -535,15 +535,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "3112335",
    "ok": 2,
-   "min": "33",
+   "min": "34",
    "rank": 6
   },
   {
@@ -811,15 +811,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "4431671",
    "ok": 2,
-   "min": "32",
+   "min": "33",
    "rank": 10
   },
   {
@@ -880,15 +880,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "4432816",
    "ok": 0,
-   "min": "25",
+   "min": "26",
    "rank": 11
   },
   {
@@ -1011,22 +1011,22 @@
      "ticker": "KXNBABLK-26DEC28MINDEN-MINRGOBERT27-1",
      "player": "Rudy Gobert",
      "need": 1,
-     "got": 0,
-     "met": false
+     "got": 1,
+     "met": true
     }
    ],
-   "sit": "VIVO",
+   "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "3032976",
-   "ok": 3,
-   "min": "33",
+   "ok": 4,
+   "min": "34",
    "rank": 13
   },
   {
@@ -1829,7 +1829,7 @@
      "ticker": "KXNBAAST-26DEC28MINDEN-MINADOSUNMU13-2",
      "player": "Ayo Dosunmu",
      "need": 2,
-     "got": 3,
+     "got": 4,
      "met": true
     },
     {
@@ -1846,15 +1846,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "4397002",
    "ok": 3,
-   "min": "31",
+   "min": "32",
    "rank": 25
   },
   {
@@ -1915,10 +1915,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "3138196",
@@ -1984,15 +1984,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "5:16",
+   "clock": "4:08",
    "score": [
-    "100",
-    "88"
+    "103",
+    "93"
    ],
    "espn_event": "401910210",
    "player_id": "3936299",
    "ok": 3,
-   "min": "34",
+   "min": "35",
    "rank": 27
   },
   {
