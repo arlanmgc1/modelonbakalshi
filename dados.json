@@ -72,22 +72,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 60
+     "ask": 60,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-DENCBRAUN0-10",
+     "player": "Christian Braun"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBAREB-26DEC28MINDEN-DENCBRAUN0-4",
+     "player": "Christian Braun"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBAAST-26DEC28MINDEN-DENCBRAUN0-2",
+     "player": "Christian Braun"
     },
     {
      "stat": "3PT",
      "line": "1+ 3pt",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBA3PT-26DEC28MINDEN-DENCBRAUN0-1",
+     "player": "Christian Braun"
     }
    ],
    "rank": 1
@@ -105,22 +113,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 70
+     "ask": 70,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPMPORTER17-15",
+     "player": "Michael Porter Jr."
     },
     {
      "stat": "REB",
      "line": "6+ reb",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-NOPMPORTER17-6",
+     "player": "Michael Porter Jr."
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-NOPMPORTER17-2",
+     "player": "Michael Porter Jr."
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBA3PT-26DEC28NOPTOR-NOPMPORTER17-2",
+     "player": "Michael Porter Jr."
     }
    ],
    "rank": 2
@@ -138,22 +154,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-MINRGOBERT27-10",
+     "player": "Rudy Gobert"
     },
     {
      "stat": "REB",
      "line": "10+ reb",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBAREB-26DEC28MINDEN-MINRGOBERT27-10",
+     "player": "Rudy Gobert"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBAAST-26DEC28MINDEN-MINRGOBERT27-2",
+     "player": "Rudy Gobert"
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
-     "ask": 68
+     "ask": 68,
+     "ticker": "KXNBABLK-26DEC28MINDEN-MINRGOBERT27-1",
+     "player": "Rudy Gobert"
     }
    ],
    "rank": 3
@@ -171,22 +195,30 @@
     {
      "stat": "PTS",
      "line": "20+ pts",
-     "ask": 64
+     "ask": 64,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPZWILLIAMSON1-20",
+     "player": "Zion Williamson"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 72
+     "ask": 72,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-NOPZWILLIAMSON1-4",
+     "player": "Zion Williamson"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 76
+     "ask": 76,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-NOPZWILLIAMSON1-2",
+     "player": "Zion Williamson"
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
-     "ask": 60
+     "ask": 60,
+     "ticker": "KXNBABLK-26DEC28NOPTOR-NOPZWILLIAMSON1-1",
+     "player": "Zion Williamson"
     }
    ],
    "rank": 4
@@ -204,22 +236,30 @@
     {
      "stat": "PTS",
      "line": "25+ pts",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSJTATUM0-25",
+     "player": "Jayson Tatum"
     },
     {
      "stat": "REB",
      "line": "6+ reb",
-     "ask": 75
+     "ask": 75,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-BOSJTATUM0-6",
+     "player": "Jayson Tatum"
     },
     {
      "stat": "AST",
      "line": "6+ ast",
-     "ask": 66
+     "ask": 66,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-BOSJTATUM0-6",
+     "player": "Jayson Tatum"
     },
     {
      "stat": "3PT",
      "line": "3+ 3pt",
-     "ask": 64
+     "ask": 64,
+     "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSJTATUM0-3",
+     "player": "Jayson Tatum"
     }
    ],
    "rank": 5
@@ -237,22 +277,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWBPODZIEMSKI2-15",
+     "player": "Brandin Podziemski"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-GSWBPODZIEMSKI2-4",
+     "player": "Brandin Podziemski"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-GSWBPODZIEMSKI2-4",
+     "player": "Brandin Podziemski"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBASTL-26DEC28GSWPHX-GSWBPODZIEMSKI2-1",
+     "player": "Brandin Podziemski"
     }
    ],
    "rank": 6
@@ -270,22 +318,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 60
+     "ask": 60,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWGSANTOS15-10",
+     "player": "Gui Santos"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 64
+     "ask": 64,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-GSWGSANTOS15-4",
+     "player": "Gui Santos"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 78
+     "ask": 78,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-GSWGSANTOS15-2",
+     "player": "Gui Santos"
     },
     {
      "stat": "3PT",
      "line": "1+ 3pt",
-     "ask": 68
+     "ask": 68,
+     "ticker": "KXNBA3PT-26DEC28GSWPHX-GSWGSANTOS15-1",
+     "player": "Gui Santos"
     }
    ],
    "rank": 7
@@ -303,22 +359,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSNQUETA88-10",
+     "player": "Neemias Queta"
     },
     {
      "stat": "REB",
      "line": "6+ reb",
-     "ask": 78
+     "ask": 78,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-BOSNQUETA88-6",
+     "player": "Neemias Queta"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 64
+     "ask": 64,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-BOSNQUETA88-2",
+     "player": "Neemias Queta"
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
-     "ask": 66
+     "ask": 66,
+     "ticker": "KXNBABLK-26DEC28CLEBOS-BOSNQUETA88-1",
+     "player": "Neemias Queta"
     }
    ],
    "rank": 8
@@ -336,22 +400,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 66
+     "ask": 66,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWBWILLIAMS10-10",
+     "player": "Brandon Williams"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 67
+     "ask": 67,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-GSWBWILLIAMS10-2",
+     "player": "Brandon Williams"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 77
+     "ask": 77,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-GSWBWILLIAMS10-2",
+     "player": "Brandon Williams"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBASTL-26DEC28GSWPHX-GSWBWILLIAMS10-1",
+     "player": "Brandon Williams"
     }
    ],
    "rank": 9
@@ -369,22 +441,30 @@
     {
      "stat": "PTS",
      "line": "20+ pts",
-     "ask": 74
+     "ask": 74,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-DENNJOKIC15-20",
+     "player": "Nikola Jokić"
     },
     {
      "stat": "REB",
      "line": "10+ reb",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBAREB-26DEC28MINDEN-DENNJOKIC15-10",
+     "player": "Nikola Jokić"
     },
     {
      "stat": "AST",
      "line": "8+ ast",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAAST-26DEC28MINDEN-DENNJOKIC15-8",
+     "player": "Nikola Jokić"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 76
+     "ask": 76,
+     "ticker": "KXNBASTL-26DEC28MINDEN-DENNJOKIC15-1",
+     "player": "Nikola Jokić"
     }
    ],
    "rank": 10
@@ -402,22 +482,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 20
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-CLESMERRILL5-15",
+     "player": "Sam Merrill"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 75
+     "ask": 75,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-CLESMERRILL5-2",
+     "player": "Sam Merrill"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-CLESMERRILL5-2",
+     "player": "Sam Merrill"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 60
+     "ask": 60,
+     "ticker": "KXNBASTL-26DEC28CLEBOS-CLESMERRILL5-1",
+     "player": "Sam Merrill"
     }
    ],
    "rank": 11
@@ -435,22 +523,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 75
+     "ask": 75,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWYLENDEBORG1-15",
+     "player": "Yaxel Lendeborg"
     },
     {
      "stat": "REB",
      "line": "6+ reb",
-     "ask": 67
+     "ask": 67,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-GSWYLENDEBORG1-6",
+     "player": "Yaxel Lendeborg"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 74
+     "ask": 74,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-GSWYLENDEBORG1-4",
+     "player": "Yaxel Lendeborg"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBASTL-26DEC28GSWPHX-GSWYLENDEBORG1-1",
+     "player": "Yaxel Lendeborg"
     }
    ],
    "rank": 12
@@ -468,22 +564,30 @@
     {
      "stat": "PTS",
      "line": "5+ pts",
-     "ask": 77
+     "ask": 77,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXJGOODWIN23-5",
+     "player": "Jordan Goodwin"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-PHXJGOODWIN23-4",
+     "player": "Jordan Goodwin"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-PHXJGOODWIN23-2",
+     "player": "Jordan Goodwin"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 69
+     "ask": 69,
+     "ticker": "KXNBASTL-26DEC28GSWPHX-PHXJGOODWIN23-1",
+     "player": "Jordan Goodwin"
     }
    ],
    "rank": 13
@@ -501,22 +605,30 @@
     {
      "stat": "PTS",
      "line": "5+ pts",
-     "ask": 79
+     "ask": 79,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPDQUEEN22-5",
+     "player": "Derik Queen"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 77
+     "ask": 77,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-NOPDQUEEN22-4",
+     "player": "Derik Queen"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-NOPDQUEEN22-2",
+     "player": "Derik Queen"
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBABLK-26DEC28NOPTOR-NOPDQUEEN22-1",
+     "player": "Derik Queen"
     }
    ],
    "rank": 14
@@ -534,22 +646,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 80
+     "ask": 80,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-MINLBALL1-15",
+     "player": "LaMelo Ball"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAREB-26DEC28MINDEN-MINLBALL1-4",
+     "player": "LaMelo Ball"
     },
     {
      "stat": "AST",
      "line": "6+ ast",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC28MINDEN-MINLBALL1-6",
+     "player": "LaMelo Ball"
     },
     {
      "stat": "3PT",
      "line": "3+ 3pt",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBA3PT-26DEC28MINDEN-MINLBALL1-3",
+     "player": "LaMelo Ball"
     }
    ],
    "rank": 15
@@ -567,22 +687,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-DENCJOHNSON23-10",
+     "player": "Cameron Johnson"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 86
+     "ask": 86,
+     "ticker": "KXNBAREB-26DEC28MINDEN-DENCJOHNSON23-2",
+     "player": "Cameron Johnson"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBAAST-26DEC28MINDEN-DENCJOHNSON23-2",
+     "player": "Cameron Johnson"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 67
+     "ask": 67,
+     "ticker": "KXNBASTL-26DEC28MINDEN-DENCJOHNSON23-1",
+     "player": "Cameron Johnson"
     }
    ],
    "rank": 16
@@ -600,22 +728,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXDMURRAY5-10",
+     "player": "Dejounte Murray"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-PHXDMURRAY5-2",
+     "player": "Dejounte Murray"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 51
+     "ask": 51,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-PHXDMURRAY5-4",
+     "player": "Dejounte Murray"
     },
     {
      "stat": "STL",
      "line": "2+ stl",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBASTL-26DEC28GSWPHX-PHXDMURRAY5-2",
+     "player": "Dejounte Murray"
     }
    ],
    "rank": 17
@@ -633,22 +769,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 66
+     "ask": 66,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXMBRIDGES22-15",
+     "player": "Miles Bridges"
     },
     {
      "stat": "REB",
      "line": "8+ reb",
-     "ask": 30
+     "ask": 30,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-PHXMBRIDGES22-8",
+     "player": "Miles Bridges"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-PHXMBRIDGES22-2",
+     "player": "Miles Bridges"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 64
+     "ask": 64,
+     "ticker": "KXNBASTL-26DEC28GSWPHX-PHXMBRIDGES22-1",
+     "player": "Miles Bridges"
     }
    ],
    "rank": 18
@@ -666,22 +810,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSPGEORGE13-15",
+     "player": "Paul George"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 67
+     "ask": 67,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-BOSPGEORGE13-4",
+     "player": "Paul George"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 84
+     "ask": 84,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-BOSPGEORGE13-2",
+     "player": "Paul George"
     },
     {
      "stat": "3PT",
      "line": "3+ 3pt",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSPGEORGE13-3",
+     "player": "Paul George"
     }
    ],
    "rank": 19
@@ -699,22 +851,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 70
+     "ask": 70,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-MINADOSUNMU13-15",
+     "player": "Ayo Dosunmu"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 60
+     "ask": 60,
+     "ticker": "KXNBAREB-26DEC28MINDEN-MINADOSUNMU13-4",
+     "player": "Ayo Dosunmu"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 90
+     "ask": 90,
+     "ticker": "KXNBAAST-26DEC28MINDEN-MINADOSUNMU13-2",
+     "player": "Ayo Dosunmu"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 68
+     "ask": 68,
+     "ticker": "KXNBASTL-26DEC28MINDEN-MINADOSUNMU13-1",
+     "player": "Ayo Dosunmu"
     }
    ],
    "rank": 20
@@ -732,22 +892,30 @@
     {
      "stat": "PTS",
      "line": "5+ pts",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-TORJSHEAD1-5",
+     "player": "Jamal Shead"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 52
+     "ask": 52,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-TORJSHEAD1-2",
+     "player": "Jamal Shead"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-TORJSHEAD1-4",
+     "player": "Jamal Shead"
     },
     {
      "stat": "3PT",
      "line": "1+ 3pt",
-     "ask": 60
+     "ask": 60,
+     "ticker": "KXNBA3PT-26DEC28NOPTOR-TORJSHEAD1-1",
+     "player": "Jamal Shead"
     }
    ],
    "rank": 21
@@ -765,22 +933,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 78
+     "ask": 78,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSPPRITCHARD11-10",
+     "player": "Payton Pritchard"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 76
+     "ask": 76,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-BOSPPRITCHARD11-2",
+     "player": "Payton Pritchard"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 66
+     "ask": 66,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-BOSPPRITCHARD11-4",
+     "player": "Payton Pritchard"
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
-     "ask": 72
+     "ask": 72,
+     "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSPPRITCHARD11-2",
+     "player": "Payton Pritchard"
     }
    ],
    "rank": 22
@@ -798,17 +974,23 @@
     {
      "stat": "PTS",
      "line": "20+ pts",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-TORRBARRETT9-20",
+     "player": "RJ Barrett"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 82
+     "ask": 82,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-TORRBARRETT9-4",
+     "player": "RJ Barrett"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-TORRBARRETT9-4",
+     "player": "RJ Barrett"
     }
    ],
    "rank": 23
@@ -826,22 +1008,30 @@
     {
      "stat": "PTS",
      "line": "20+ pts",
-     "ask": 79
+     "ask": 79,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-DENJMURRAY27-20",
+     "player": "Jamal Murray"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 61
+     "ask": 61,
+     "ticker": "KXNBAREB-26DEC28MINDEN-DENJMURRAY27-4",
+     "player": "Jamal Murray"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 79
+     "ask": 79,
+     "ticker": "KXNBAAST-26DEC28MINDEN-DENJMURRAY27-4",
+     "player": "Jamal Murray"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 69
+     "ask": 69,
+     "ticker": "KXNBASTL-26DEC28MINDEN-DENJMURRAY27-1",
+     "player": "Jamal Murray"
     }
    ],
    "rank": 24
@@ -859,22 +1049,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 67
+     "ask": 67,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-CLEJHARDEN1-15",
+     "player": "James Harden"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 90
+     "ask": 90,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-CLEJHARDEN1-2",
+     "player": "James Harden"
     },
     {
      "stat": "AST",
      "line": "6+ ast",
-     "ask": 65
+     "ask": 65,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-CLEJHARDEN1-6",
+     "player": "James Harden"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 63
+     "ask": 63,
+     "ticker": "KXNBASTL-26DEC28CLEBOS-CLEJHARDEN1-1",
+     "player": "James Harden"
     }
    ],
    "rank": 25
@@ -892,22 +1090,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 80
+     "ask": 80,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-TORCMURRAYBOYLES30-10",
+     "player": "Collin Murray-Boyles"
     },
     {
      "stat": "REB",
      "line": "6+ reb",
-     "ask": 64
+     "ask": 64,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-TORCMURRAYBOYLES30-6",
+     "player": "Collin Murray-Boyles"
     },
     {
      "stat": "AST",
      "line": "2+ ast",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-TORCMURRAYBOYLES30-2",
+     "player": "Collin Murray-Boyles"
     },
     {
      "stat": "BLK",
      "line": "1+ blk",
-     "ask": 78
+     "ask": 78,
+     "ticker": "KXNBABLK-26DEC28NOPTOR-TORCMURRAYBOYLES30-1",
+     "player": "Collin Murray-Boyles"
     }
    ],
    "rank": 26
@@ -925,22 +1131,30 @@
     {
      "stat": "PTS",
      "line": "25+ pts",
-     "ask": 74
+     "ask": 74,
+     "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXDBOOKER15-25",
+     "player": "Devin Booker"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 84
+     "ask": 84,
+     "ticker": "KXNBAREB-26DEC28GSWPHX-PHXDBOOKER15-2",
+     "player": "Devin Booker"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 74
+     "ask": 74,
+     "ticker": "KXNBAAST-26DEC28GSWPHX-PHXDBOOKER15-4",
+     "player": "Devin Booker"
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
-     "ask": 70
+     "ask": 70,
+     "ticker": "KXNBA3PT-26DEC28GSWPHX-PHXDBOOKER15-2",
+     "player": "Devin Booker"
     }
    ],
    "rank": 27
@@ -958,22 +1172,30 @@
     {
      "stat": "PTS",
      "line": "25+ pts",
-     "ask": 30
+     "ask": 30,
+     "ticker": "KXNBAPTS-26DEC28NOPTOR-TORIQUICKLEY5-25",
+     "player": "Immanuel Quickley"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 88
+     "ask": 88,
+     "ticker": "KXNBAREB-26DEC28NOPTOR-TORIQUICKLEY5-2",
+     "player": "Immanuel Quickley"
     },
     {
      "stat": "AST",
      "line": "6+ ast",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAAST-26DEC28NOPTOR-TORIQUICKLEY5-6",
+     "player": "Immanuel Quickley"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 62
+     "ask": 62,
+     "ticker": "KXNBASTL-26DEC28NOPTOR-TORIQUICKLEY5-1",
+     "player": "Immanuel Quickley"
     }
    ],
    "rank": 28
@@ -991,22 +1213,30 @@
     {
      "stat": "PTS",
      "line": "15+ pts",
-     "ask": 71
+     "ask": 71,
+     "ticker": "KXNBAPTS-26DEC28MINDEN-MINJMCDANIELS3-15",
+     "player": "Jaden McDaniels"
     },
     {
      "stat": "REB",
      "line": "4+ reb",
-     "ask": 82
+     "ask": 82,
+     "ticker": "KXNBAREB-26DEC28MINDEN-MINJMCDANIELS3-4",
+     "player": "Jaden McDaniels"
     },
     {
      "stat": "AST",
      "line": "6+ ast",
-     "ask": 20
+     "ask": 20,
+     "ticker": "KXNBAAST-26DEC28MINDEN-MINJMCDANIELS3-6",
+     "player": "Jaden McDaniels"
     },
     {
      "stat": "STL",
      "line": "1+ stl",
-     "ask": 70
+     "ask": 70,
+     "ticker": "KXNBASTL-26DEC28MINDEN-MINJMCDANIELS3-1",
+     "player": "Jaden McDaniels"
     }
    ],
    "rank": 29
@@ -1024,22 +1254,30 @@
     {
      "stat": "PTS",
      "line": "10+ pts",
-     "ask": 81
+     "ask": 81,
+     "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSDWHITE9-10",
+     "player": "Derrick White"
     },
     {
      "stat": "REB",
      "line": "2+ reb",
-     "ask": 85
+     "ask": 85,
+     "ticker": "KXNBAREB-26DEC28CLEBOS-BOSDWHITE9-2",
+     "player": "Derrick White"
     },
     {
      "stat": "AST",
      "line": "4+ ast",
-     "ask": 73
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC28CLEBOS-BOSDWHITE9-4",
+     "player": "Derrick White"
     },
     {
      "stat": "3PT",
      "line": "2+ 3pt",
-     "ask": 70
+     "ask": 70,
+     "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSDWHITE9-2",
+     "player": "Derrick White"
     }
    ],
    "rank": 30
