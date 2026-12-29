@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T02:59:40",
- "updated_label": "29 Dec 2026 · 02:59",
+ "updated": "2026-12-29T10:44:14",
+ "updated_label": "29 Dec 2026 · 10:44",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -11,44 +11,17 @@
   "ev_avg": 25.1,
   "odd_avg": 4.34,
   "ev_expected": 3.77,
-  "liquidados": 22,
-  "greens": 7,
-  "reds": 15,
-  "lucro": 3.1,
-  "stake_liq": 11.0,
-  "roi": 28.2,
-  "vivos": 8,
+  "liquidados": 30,
+  "greens": 9,
+  "reds": 21,
+  "lucro": 3.0,
+  "stake_liq": 15.0,
+  "roi": 20.0,
+  "vivos": 0,
   "aguardando": 0,
   "data": "2026-12-28"
  },
  "games": [
-  {
-   "key": "26DEC28MINDEN",
-   "slug": "",
-   "short": "MIN @ DEN",
-   "away": "Minnesota Timberwolves",
-   "home": "Denver Nuggets",
-   "away_abbr": "MIN",
-   "home_abbr": "DEN",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-   "away_color": "266092",
-   "home_color": "0e2240",
-   "tip": "",
-   "date": "",
-   "n": 8,
-   "ev_avg": 25.5,
-   "odd_avg": 4.36,
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
-   "period": 4,
-   "score": [
-    "103",
-    "93"
-   ],
-   "espn_event": "401910210"
-  },
   {
    "key": "26DEC28CLEBOS",
    "slug": "",
@@ -102,6 +75,33 @@
     "110"
    ],
    "espn_event": "401910209"
+  },
+  {
+   "key": "26DEC28MINDEN",
+   "slug": "",
+   "short": "MIN @ DEN",
+   "away": "Minnesota Timberwolves",
+   "home": "Denver Nuggets",
+   "away_abbr": "MIN",
+   "home_abbr": "DEN",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+   "away_color": "266092",
+   "home_color": "0e2240",
+   "tip": "",
+   "date": "",
+   "n": 8,
+   "ev_avg": 25.5,
+   "odd_avg": 4.36,
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "period": 4,
+   "score": [
+    "113",
+    "101"
+   ],
+   "espn_event": "401910210"
   },
   {
    "key": "26DEC28NOPTOR",
@@ -211,9 +211,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T23:39",
-   "resultado": null,
+   "resultado": "green",
    "pg": 1.75,
-   "pl": null,
+   "pl": 1.75,
    "legs": [
     {
      "stat": "PTS",
@@ -256,18 +256,18 @@
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "4431767",
    "ok": 4,
-   "min": "34",
+   "min": "35",
    "rank": 2
   },
   {
@@ -487,9 +487,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.18,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -532,18 +532,18 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "3112335",
    "ok": 2,
-   "min": "34",
+   "min": "36",
    "rank": 6
   },
   {
@@ -763,9 +763,9 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "red",
    "pg": 4.07,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -774,7 +774,7 @@
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINJMCDANIELS3-15",
      "player": "Jaden McDaniels",
      "need": 15,
-     "got": 23,
+     "got": 25,
      "met": true
     },
     {
@@ -794,7 +794,7 @@
      "ticker": "KXNBAAST-26DEC28MINDEN-MINJMCDANIELS3-6",
      "player": "Jaden McDaniels",
      "need": 6,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -808,18 +808,18 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "4431671",
    "ok": 2,
-   "min": "33",
+   "min": "34",
    "rank": 10
   },
   {
@@ -832,9 +832,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.11,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -843,7 +843,7 @@
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINLBALL1-15",
      "player": "LaMelo Ball",
      "need": 15,
-     "got": 11,
+     "got": 14,
      "met": false
     },
     {
@@ -863,8 +863,8 @@
      "ticker": "KXNBAAST-26DEC28MINDEN-MINLBALL1-6",
      "player": "LaMelo Ball",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 7,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -873,22 +873,22 @@
      "ticker": "KXNBA3PT-26DEC28MINDEN-MINLBALL1-3",
      "player": "LaMelo Ball",
      "need": 3,
-     "got": 1,
+     "got": 2,
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "4432816",
-   "ok": 0,
-   "min": "26",
+   "ok": 1,
+   "min": "27",
    "rank": 11
   },
   {
@@ -970,9 +970,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.74,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -991,7 +991,7 @@
      "ticker": "KXNBAREB-26DEC28MINDEN-MINRGOBERT27-10",
      "player": "Rudy Gobert",
      "need": 10,
-     "got": 18,
+     "got": 20,
      "met": true
     },
     {
@@ -1011,22 +1011,22 @@
      "ticker": "KXNBABLK-26DEC28MINDEN-MINRGOBERT27-1",
      "player": "Rudy Gobert",
      "need": 1,
-     "got": 1,
-     "met": true
+     "got": 0,
+     "met": false
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "3032976",
-   "ok": 4,
-   "min": "34",
+   "ok": 3,
+   "min": "36",
    "rank": 13
   },
   {
@@ -1798,9 +1798,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "green",
    "pg": 1.15,
-   "pl": null,
+   "pl": 1.15,
    "legs": [
     {
      "stat": "PTS",
@@ -1809,8 +1809,8 @@
      "ticker": "KXNBAPTS-26DEC28MINDEN-MINADOSUNMU13-15",
      "player": "Ayo Dosunmu",
      "need": 15,
-     "got": 11,
-     "met": false
+     "got": 16,
+     "met": true
     },
     {
      "stat": "REB",
@@ -1843,18 +1843,18 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "4397002",
-   "ok": 3,
-   "min": "32",
+   "ok": 4,
+   "min": "33",
    "rank": 25
   },
   {
@@ -1867,9 +1867,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.33,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1912,13 +1912,13 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "3138196",
@@ -1936,9 +1936,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-28T13:08",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.1,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1981,18 +1981,18 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "4:08",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "103",
-    "93"
+    "113",
+    "101"
    ],
    "espn_event": "401910210",
    "player_id": "3936299",
    "ok": 3,
-   "min": "35",
+   "min": "37",
    "rank": 27
   },
   {
@@ -2195,13 +2195,13 @@
  ],
  "nosso": {
   "n": 30,
-  "liquidados": 22,
-  "greens": 7,
-  "reds": 15,
-  "abertos": 8,
-  "stake": 11.0,
-  "lucro": 3.09,
-  "roi": 28.1,
+  "liquidados": 30,
+  "greens": 9,
+  "reds": 21,
+  "abertos": 0,
+  "stake": 15.0,
+  "lucro": 2.99,
+  "roi": 19.9,
   "odd_avg": 4.34,
   "ev_avg": 25.1,
   "desde": "2026-12-28",
@@ -2211,14 +2211,14 @@
     "date": "2026-12-28",
     "datebr": "28/12",
     "n": 1,
-    "liquidados": 22,
-    "greens": 7,
-    "reds": 15,
-    "stake": 11.0,
-    "lucro": 3.09,
+    "liquidados": 30,
+    "greens": 9,
+    "reds": 21,
+    "stake": 15.0,
+    "lucro": 2.99,
     "odd_avg": 4.34,
     "ev_avg": 25.1,
-    "cum": 3.09
+    "cum": 2.99
    }
   ],
   "picks": [
@@ -2237,10 +2237,10 @@
     "player": "Rudy Gobert",
     "odd": 4.48,
     "ev": 26.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.74,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-28",
@@ -2297,10 +2297,10 @@
     "player": "Nikola Jokić",
     "odd": 3.35,
     "ev": 33.4,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.18,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-28",
@@ -2347,20 +2347,20 @@
     "player": "LaMelo Ball",
     "odd": 3.21,
     "ev": 27.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.11,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-28",
     "player": "Cameron Johnson",
     "odd": 3.66,
     "ev": 15.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.33,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-28",
@@ -2387,10 +2387,10 @@
     "player": "Ayo Dosunmu",
     "odd": 3.29,
     "ev": 16.6,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.15,
-    "pl": null
+    "pl": 1.15
    },
    {
     "data": "2026-12-28",
@@ -2427,10 +2427,10 @@
     "player": "Jamal Murray",
     "odd": 3.21,
     "ev": 13.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.1,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-28",
@@ -2477,10 +2477,10 @@
     "player": "Jaden McDaniels",
     "odd": 9.13,
     "ev": 28.3,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.07,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-28",
@@ -2507,10 +2507,10 @@
     "player": "Christian Braun",
     "odd": 4.51,
     "ev": 42.3,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.75,
-    "pl": null
+    "pl": 1.75
    },
    {
     "data": "2026-12-28",
