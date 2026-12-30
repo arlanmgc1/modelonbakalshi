@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T16:45:05",
- "updated_label": "30 Dec 2026 · 16:45",
+ "updated": "2026-12-30T16:54:53",
+ "updated_label": "30 Dec 2026 · 16:54",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 178,
-  "stake": 87.8,
+  "n": 179,
+  "stake": 88.3,
   "ev_avg": 27.9,
-  "odd_avg": 9.4,
-  "ev_expected": 24.52,
+  "odd_avg": 9.37,
+  "ev_expected": 24.62,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 50,
+  "aguardando": 51,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -36,9 +36,9 @@ window.DADOS = {
    "home_color": "ce1141",
    "tip": "",
    "date": "",
-   "n": 9,
-   "ev_avg": 27.0,
-   "odd_avg": 10.92,
+   "n": 10,
+   "ev_avg": 26.4,
+   "odd_avg": 10.12,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -11379,6 +11379,65 @@ window.DADOS = {
    "rank": 161
   },
   {
+   "id": 179,
+   "player": "Nic Claxton",
+   "game": "26DEC30BOSCHI",
+   "odd": 2.89,
+   "ev": 20.8,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T16:52",
+   "resultado": null,
+   "pg": 0.95,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 82,
+     "ticker": "KXNBAPTS-26DEC30BOSCHI-CHINCLAXTON9-5",
+     "player": "Nic Claxton",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 63,
+     "ticker": "KXNBAREB-26DEC30BOSCHI-CHINCLAXTON9-6",
+     "player": "Nic Claxton",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 60,
+     "ticker": "KXNBAAST-26DEC30BOSCHI-CHINCLAXTON9-2",
+     "player": "Nic Claxton",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910222",
+   "player_id": "4278067",
+   "ok": 0,
+   "min": null,
+   "rank": 162
+  },
+  {
    "id": 37,
    "player": "Kevin Durant",
    "game": "26DEC29HOULAL",
@@ -11435,7 +11494,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 162
+   "rank": 163
   },
   {
    "id": 172,
@@ -11504,7 +11563,7 @@ window.DADOS = {
    "player_id": "4873138",
    "ok": 0,
    "min": null,
-   "rank": 163
+   "rank": 164
   },
   {
    "id": 38,
@@ -11563,7 +11622,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 164
+   "rank": 165
   },
   {
    "id": 80,
@@ -11632,7 +11691,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 165
+   "rank": 166
   },
   {
    "id": 60,
@@ -11701,7 +11760,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 166
+   "rank": 167
   },
   {
    "id": 134,
@@ -11760,7 +11819,7 @@ window.DADOS = {
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 167
+   "rank": 168
   },
   {
    "id": 158,
@@ -11829,7 +11888,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 168
+   "rank": 169
   },
   {
    "id": 97,
@@ -11898,7 +11957,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 169
+   "rank": 170
   },
   {
    "id": 168,
@@ -11967,7 +12026,7 @@ window.DADOS = {
    "player_id": "4888725",
    "ok": 0,
    "min": null,
-   "rank": 170
+   "rank": 171
   },
   {
    "id": 51,
@@ -12036,7 +12095,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 171
+   "rank": 172
   },
   {
    "id": 55,
@@ -12105,7 +12164,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 172
+   "rank": 173
   },
   {
    "id": 57,
@@ -12174,7 +12233,7 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 173
+   "rank": 174
   },
   {
    "id": 169,
@@ -12243,7 +12302,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 174
+   "rank": 175
   },
   {
    "id": 175,
@@ -12312,7 +12371,7 @@ window.DADOS = {
    "player_id": "5238230",
    "ok": 0,
    "min": null,
-   "rank": 175
+   "rank": 176
   },
   {
    "id": 159,
@@ -12381,7 +12440,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 176
+   "rank": 177
   },
   {
    "id": 176,
@@ -12450,7 +12509,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 177
+   "rank": 178
   },
   {
    "id": 150,
@@ -12519,19 +12578,19 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 178
+   "rank": 179
   }
  ],
  "nosso": {
-  "n": 208,
+  "n": 209,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 53,
+  "abertos": 54,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.67,
+  "odd_avg": 8.64,
   "ev_avg": 27.5,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
@@ -12571,8 +12630,8 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 8.99,
-    "ev_avg": 27.6,
+    "odd_avg": 8.91,
+    "ev_avg": 27.5,
     "cum": -7.72
    }
   ],
@@ -16517,6 +16576,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 9.97,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Nic Claxton",
+    "odd": 2.89,
+    "ev": 20.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.95,
     "pl": null
    }
   ]
