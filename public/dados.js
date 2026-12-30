@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T10:24:37",
- "updated_label": "30 Dec 2026 · 10:24",
+ "updated": "2026-12-30T10:34:57",
+ "updated_label": "30 Dec 2026 · 10:34",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -15828,11 +15828,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 56,
-   "stake": 28.0,
-   "ev_avg": 46.4,
-   "odd_avg": 12.48,
-   "ev_expected": 12.99,
+   "n": 57,
+   "stake": 28.5,
+   "ev_avg": 45.8,
+   "odd_avg": 12.52,
+   "ev_expected": 13.06,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -15840,7 +15840,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 24,
+   "aguardando": 25,
    "data": "2026-12-30"
   },
   "games": [
@@ -15858,9 +15858,9 @@ window.DADOS = {
     "home_color": "ce1141",
     "tip": "",
     "date": "",
-    "n": 5,
-    "ev_avg": 24.5,
-    "odd_avg": 19.67,
+    "n": 6,
+    "ev_avg": 22.8,
+    "odd_avg": 18.91,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -19723,6 +19723,79 @@ window.DADOS = {
     "rank": 50
    },
    {
+    "id": 57,
+    "player": "Derrick White",
+    "game": "26DEC30BOSCHI",
+    "odd": 15.12,
+    "ev": 14.1,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T10:33",
+    "resultado": null,
+    "pg": 7.06,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 77,
+      "ticker": "KXNBAPTS-26DEC30BOSCHI-BOSDWHITE9-10",
+      "player": "Derrick White",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 20,
+      "ticker": "KXNBAREB-26DEC30BOSCHI-BOSDWHITE9-6",
+      "player": "Derrick White",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 21
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 40,
+      "ticker": "KXNBAAST-26DEC30BOSCHI-BOSDWHITE9-6",
+      "player": "Derrick White",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 40
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 68,
+      "ticker": "KXNBASTL-26DEC30BOSCHI-BOSDWHITE9-1",
+      "player": "Derrick White",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 76
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910222",
+    "player_id": "3078576",
+    "ok": 0,
+    "min": null,
+    "rank": 51
+   },
+   {
     "id": 35,
     "player": "Daniss Jenkins",
     "game": "26DEC30NOPDET",
@@ -19793,7 +19866,7 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 50,
@@ -19866,7 +19939,7 @@ window.DADOS = {
     "player_id": "4709138",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 42,
@@ -19939,7 +20012,7 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 52,
@@ -20012,7 +20085,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 54,
@@ -20085,7 +20158,7 @@ window.DADOS = {
     "player_id": "2595516",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 56,
@@ -20158,20 +20231,20 @@ window.DADOS = {
     "player_id": "4873138",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    }
   ],
   "modelo": {
-   "n": 113,
+   "n": 114,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 24,
+   "abertos": 25,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.58,
-   "ev_avg": 60.4,
+   "odd_avg": 12.6,
+   "ev_avg": 60.0,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -20197,8 +20270,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.48,
-     "ev_avg": 46.4,
+     "odd_avg": 12.52,
+     "ev_avg": 45.8,
      "cum": -6.02
     }
    ],
@@ -22401,6 +22474,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 2.76,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Derrick White",
+     "odd": 15.12,
+     "ev": 14.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 7.06,
      "pl": null
     }
    ],
