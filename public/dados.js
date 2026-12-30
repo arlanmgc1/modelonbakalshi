@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T09:35:26",
- "updated_label": "30 Dec 2026 · 09:35",
+ "updated": "2026-12-30T09:45:11",
+ "updated_label": "30 Dec 2026 · 09:45",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 162,
-  "stake": 79.8,
-  "ev_avg": 28.2,
-  "odd_avg": 9.32,
-  "ev_expected": 22.49,
+  "n": 163,
+  "stake": 80.3,
+  "ev_avg": 28.1,
+  "odd_avg": 9.33,
+  "ev_expected": 22.61,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 34,
+  "aguardando": 35,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -36,9 +36,9 @@ window.DADOS = {
    "home_color": "ce1141",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 27.2,
-   "odd_avg": 8.72,
+   "n": 7,
+   "ev_avg": 26.5,
+   "odd_avg": 9.21,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -9191,6 +9191,75 @@ window.DADOS = {
    "rank": 129
   },
   {
+   "id": 163,
+   "player": "Paul George",
+   "game": "26DEC30BOSCHI",
+   "odd": 12.11,
+   "ev": 22.2,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T09:41",
+   "resultado": null,
+   "pg": 5.55,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC30BOSCHI-BOSPGEORGE13-25",
+     "player": "Paul George",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-26DEC30BOSCHI-BOSPGEORGE13-4",
+     "player": "Paul George",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 50,
+     "ticker": "KXNBAAST-26DEC30BOSCHI-BOSPGEORGE13-4",
+     "player": "Paul George",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 80,
+     "ticker": "KXNBA3PT-26DEC30BOSCHI-BOSPGEORGE13-2",
+     "player": "Paul George",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910222",
+   "player_id": "4251",
+   "ok": 0,
+   "min": null,
+   "rank": 130
+  },
+  {
    "id": 70,
    "player": "Toumani Camara",
    "game": "26DEC29BKNPOR",
@@ -9257,7 +9326,7 @@ window.DADOS = {
    "player_id": "4431736",
    "ok": 3,
    "min": "37",
-   "rank": 130
+   "rank": 131
   },
   {
    "id": 62,
@@ -9326,7 +9395,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 2,
    "min": "28",
-   "rank": 131
+   "rank": 132
   },
   {
    "id": 35,
@@ -9395,7 +9464,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 1,
    "min": "22",
-   "rank": 132
+   "rank": 133
   },
   {
    "id": 75,
@@ -9464,7 +9533,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 2,
    "min": "23",
-   "rank": 133
+   "rank": 134
   },
   {
    "id": 79,
@@ -9533,7 +9602,7 @@ window.DADOS = {
    "player_id": "4431679",
    "ok": 0,
    "min": "21",
-   "rank": 134
+   "rank": 135
   },
   {
    "id": 157,
@@ -9602,7 +9671,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 135
+   "rank": 136
   },
   {
    "id": 140,
@@ -9671,7 +9740,7 @@ window.DADOS = {
    "player_id": "5160992",
    "ok": 0,
    "min": null,
-   "rank": 136
+   "rank": 137
   },
   {
    "id": 119,
@@ -9740,7 +9809,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 137
+   "rank": 138
   },
   {
    "id": 77,
@@ -9809,7 +9878,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 138
+   "rank": 139
   },
   {
    "id": 133,
@@ -9868,7 +9937,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 139
+   "rank": 140
   },
   {
    "id": 71,
@@ -9937,7 +10006,7 @@ window.DADOS = {
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 140
+   "rank": 141
   },
   {
    "id": 144,
@@ -10006,7 +10075,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 141
+   "rank": 142
   },
   {
    "id": 36,
@@ -10075,7 +10144,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 142
+   "rank": 143
   },
   {
    "id": 56,
@@ -10144,7 +10213,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 143
+   "rank": 144
   },
   {
    "id": 61,
@@ -10213,7 +10282,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 144
+   "rank": 145
   },
   {
    "id": 68,
@@ -10282,7 +10351,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 145
+   "rank": 146
   },
   {
    "id": 92,
@@ -10351,7 +10420,7 @@ window.DADOS = {
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 146
+   "rank": 147
   },
   {
    "id": 65,
@@ -10420,7 +10489,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 147
+   "rank": 148
   },
   {
    "id": 76,
@@ -10489,7 +10558,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 148
+   "rank": 149
   },
   {
    "id": 108,
@@ -10558,7 +10627,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 149
+   "rank": 150
   },
   {
    "id": 145,
@@ -10627,7 +10696,7 @@ window.DADOS = {
    "player_id": "4278402",
    "ok": 0,
    "min": null,
-   "rank": 150
+   "rank": 151
   },
   {
    "id": 37,
@@ -10686,7 +10755,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 151
+   "rank": 152
   },
   {
    "id": 38,
@@ -10745,7 +10814,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 152
+   "rank": 153
   },
   {
    "id": 80,
@@ -10814,7 +10883,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 153
+   "rank": 154
   },
   {
    "id": 60,
@@ -10883,7 +10952,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 154
+   "rank": 155
   },
   {
    "id": 134,
@@ -10942,7 +11011,7 @@ window.DADOS = {
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 155
+   "rank": 156
   },
   {
    "id": 158,
@@ -11011,7 +11080,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 156
+   "rank": 157
   },
   {
    "id": 97,
@@ -11080,7 +11149,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 157
+   "rank": 158
   },
   {
    "id": 51,
@@ -11149,7 +11218,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 158
+   "rank": 159
   },
   {
    "id": 55,
@@ -11218,7 +11287,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 159
+   "rank": 160
   },
   {
    "id": 57,
@@ -11287,7 +11356,7 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 160
+   "rank": 161
   },
   {
    "id": 159,
@@ -11356,7 +11425,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 161
+   "rank": 162
   },
   {
    "id": 150,
@@ -11425,19 +11494,19 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 162
+   "rank": 163
   }
  ],
  "nosso": {
-  "n": 192,
+  "n": 193,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 37,
+  "abertos": 38,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.54,
+  "odd_avg": 8.56,
   "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
@@ -11477,7 +11546,7 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 8.66,
+    "odd_avg": 8.72,
     "ev_avg": 28.1,
     "cum": -7.72
    }
@@ -15263,6 +15332,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.4,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Paul George",
+    "odd": 12.11,
+    "ev": 22.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.55,
     "pl": null
    }
   ]
