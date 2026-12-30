@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T07:23:00",
- "updated_label": "30 Dec 2026 · 07:23",
+ "updated": "2026-12-30T07:33:33",
+ "updated_label": "30 Dec 2026 · 07:33",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 157,
-  "stake": 77.3,
-  "ev_avg": 28.3,
-  "odd_avg": 9.36,
-  "ev_expected": 21.88,
+  "n": 158,
+  "stake": 77.8,
+  "ev_avg": 28.2,
+  "odd_avg": 9.37,
+  "ev_expected": 21.98,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 29,
+  "aguardando": 30,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -117,9 +117,9 @@ window.DADOS = {
    "home_color": "4e008e",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 27.7,
-   "odd_avg": 12.25,
+   "n": 6,
+   "ev_avg": 26.5,
+   "odd_avg": 11.96,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -10738,6 +10738,75 @@ window.DADOS = {
    "rank": 152
   },
   {
+   "id": 158,
+   "player": "Jalen Brunson",
+   "game": "26DEC30NYKUTA",
+   "odd": 10.49,
+   "ev": 20.5,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T07:31",
+   "resultado": null,
+   "pg": 4.74,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "35+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC30NYKUTA-NYKJBRUNSON11-35",
+     "player": "Jalen Brunson",
+     "need": 35,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 81,
+     "ticker": "KXNBAREB-26DEC30NYKUTA-NYKJBRUNSON11-2",
+     "player": "Jalen Brunson",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 65,
+     "ticker": "KXNBAAST-26DEC30NYKUTA-NYKJBRUNSON11-6",
+     "player": "Jalen Brunson",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 64,
+     "ticker": "KXNBASTL-26DEC30NYKUTA-NYKJBRUNSON11-1",
+     "player": "Jalen Brunson",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910224",
+   "player_id": "3934672",
+   "ok": 0,
+   "min": null,
+   "rank": 153
+  },
+  {
    "id": 97,
    "player": "Cameron Boozer",
    "game": "26DEC29SASMEM",
@@ -10804,7 +10873,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 153
+   "rank": 154
   },
   {
    "id": 51,
@@ -10873,7 +10942,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 154
+   "rank": 155
   },
   {
    "id": 55,
@@ -10942,7 +11011,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 155
+   "rank": 156
   },
   {
    "id": 57,
@@ -11011,7 +11080,7 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 156
+   "rank": 157
   },
   {
    "id": 150,
@@ -11080,20 +11149,20 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 157
+   "rank": 158
   }
  ],
  "nosso": {
-  "n": 187,
+  "n": 188,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 32,
+  "abertos": 33,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.55,
-  "ev_avg": 27.8,
+  "odd_avg": 8.57,
+  "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
   "hist": [
@@ -11132,8 +11201,8 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 8.73,
-    "ev_avg": 28.4,
+    "odd_avg": 8.76,
+    "ev_avg": 28.3,
     "cum": -7.72
    }
   ],
@@ -14868,6 +14937,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 8.58,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Jalen Brunson",
+    "odd": 10.49,
+    "ev": 20.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.74,
     "pl": null
    }
   ]
