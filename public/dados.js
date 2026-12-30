@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T05:31:36",
- "updated_label": "30 Dec 2026 · 05:31",
+ "updated": "2026-12-30T05:41:32",
+ "updated_label": "30 Dec 2026 · 05:41",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 133,
-  "stake": 65.3,
+  "n": 134,
+  "stake": 65.8,
   "ev_avg": 28.3,
-  "odd_avg": 9.62,
-  "ev_expected": 18.52,
+  "odd_avg": 9.57,
+  "ev_expected": 18.63,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 5,
+  "aguardando": 6,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -36,9 +36,9 @@ window.DADOS = {
    "home_color": "1d428a",
    "tip": "",
    "date": "",
-   "n": 3,
-   "ev_avg": 25.0,
-   "odd_avg": 10.7,
+   "n": 4,
+   "ev_avg": 23.9,
+   "odd_avg": 8.59,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -9103,6 +9103,65 @@ window.DADOS = {
    "rank": 129
   },
   {
+   "id": 134,
+   "player": "Paul Reed",
+   "game": "26DEC30NOPDET",
+   "odd": 2.25,
+   "ev": 20.5,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T05:40",
+   "resultado": null,
+   "pg": 0.63,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-26DEC30NOPDET-DETPREED7-10",
+     "player": "Paul Reed",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 78,
+     "ticker": "KXNBAREB-26DEC30NOPDET-DETPREED7-6",
+     "player": "Paul Reed",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC30NOPDET-DETPREED7-2",
+     "player": "Paul Reed",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220",
+   "player_id": "4278562",
+   "ok": 0,
+   "min": null,
+   "rank": 130
+  },
+  {
    "id": 97,
    "player": "Cameron Boozer",
    "game": "26DEC29SASMEM",
@@ -9169,7 +9228,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 130
+   "rank": 131
   },
   {
    "id": 51,
@@ -9238,7 +9297,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 131
+   "rank": 132
   },
   {
    "id": 55,
@@ -9307,7 +9366,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 132
+   "rank": 133
   },
   {
    "id": 57,
@@ -9376,19 +9435,19 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 133
+   "rank": 134
   }
  ],
  "nosso": {
-  "n": 163,
+  "n": 164,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 8,
+  "abertos": 9,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.65,
+  "odd_avg": 8.61,
   "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
@@ -9428,8 +9487,8 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 9.3,
-    "ev_avg": 28.8,
+    "odd_avg": 9.1,
+    "ev_avg": 28.6,
     "cum": -7.72
    }
   ],
@@ -12924,6 +12983,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.39,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Paul Reed",
+    "odd": 2.25,
+    "ev": 20.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.63,
     "pl": null
    }
   ]
