@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T02:52:56",
- "updated_label": "30 Dec 2026 · 02:52",
+ "updated": "2026-12-30T03:02:52",
+ "updated_label": "30 Dec 2026 · 03:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -11,12 +11,12 @@
   "ev_avg": 28.4,
   "odd_avg": 9.6,
   "ev_expected": 18.15,
-  "liquidados": 91,
-  "greens": 11,
-  "reds": 80,
-  "lucro": -2.42,
-  "stake_liq": 44.33,
-  "roi": -5.5,
+  "liquidados": 108,
+  "greens": 13,
+  "reds": 95,
+  "lucro": -4.68,
+  "stake_liq": 52.83,
+  "roi": -8.9,
   "vivos": 17,
   "aguardando": 2,
   "data": "2026-12-29–2026-12-30"
@@ -41,11 +41,11 @@
    "odd_avg": 9.02,
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "period": 4,
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219"
   },
@@ -315,8 +315,8 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-40",
      "player": "Luka Dončić",
      "need": 40,
-     "got": 37,
-     "met": false
+     "got": 40,
+     "met": true
     },
     {
      "stat": "REB",
@@ -325,8 +325,8 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALLDONCIC77-4",
      "player": "Luka Dončić",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
@@ -335,7 +335,7 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-LALLDONCIC77-6",
      "player": "Luka Dončić",
      "need": 6,
-     "got": 7,
+     "got": 8,
      "met": true
     },
     {
@@ -345,22 +345,22 @@
      "ticker": "KXNBA3PT-26DEC29HOULAL-LALLDONCIC77-6",
      "player": "Luka Dončić",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 6,
+     "met": true
     }
    ],
-   "sit": "VIVO",
+   "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "3945274",
-   "ok": 1,
-   "min": "30",
+   "ok": 4,
+   "min": "33",
    "rank": 1
   },
   {
@@ -1063,9 +1063,9 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-29T10:55",
-   "resultado": null,
+   "resultado": "green",
    "pg": 3.93,
-   "pl": null,
+   "pl": 3.93,
    "legs": [
     {
      "stat": "PTS",
@@ -1201,9 +1201,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-30T00:12",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.46,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1339,9 +1339,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-30T00:12",
-   "resultado": null,
+   "resultado": "red",
    "pg": 9.8,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1594,10 +1594,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "2991230",
@@ -1615,9 +1615,9 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-30T00:32",
-   "resultado": null,
+   "resultado": "red",
    "pg": 3.44,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1939,10 +1939,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "2991230",
@@ -2008,15 +2008,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "2990992",
    "ok": 3,
-   "min": "13",
+   "min": "15",
    "rank": 25
   },
   {
@@ -2040,8 +2040,8 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALWKESSLER14-10",
      "player": "Walker Kessler",
      "need": 10,
-     "got": 9,
-     "met": false
+     "got": 11,
+     "met": true
     },
     {
      "stat": "REB",
@@ -2050,7 +2050,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-10",
      "player": "Walker Kessler",
      "need": 10,
-     "got": 12,
+     "got": 13,
      "met": true
     },
     {
@@ -2077,15 +2077,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4433136",
-   "ok": 2,
-   "min": "30",
+   "ok": 3,
+   "min": "32",
    "rank": 26
   },
   {
@@ -2719,9 +2719,9 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-29T13:12",
-   "resultado": null,
+   "resultado": "red",
    "pg": 4.69,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2926,9 +2926,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-30T00:12",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.35,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3064,9 +3064,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-30T00:03",
-   "resultado": null,
+   "resultado": "red",
    "pg": 13.88,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3213,7 +3213,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-20",
      "player": "Alperen Sengun",
      "need": 20,
-     "got": 25,
+     "got": 26,
      "met": true
     },
     {
@@ -3250,15 +3250,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4871144",
    "ok": 3,
-   "min": "34",
+   "min": "36",
    "rank": 43
   },
   {
@@ -3457,10 +3457,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4432639",
@@ -3616,9 +3616,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-30T00:03",
-   "resultado": null,
+   "resultado": "green",
    "pg": 1.31,
-   "pl": null,
+   "pl": 1.31,
    "legs": [
     {
      "stat": "PTS",
@@ -5270,10 +5270,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4592691",
@@ -5674,15 +5674,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "2990992",
    "ok": 3,
-   "min": "13",
+   "min": "15",
    "rank": 79
   },
   {
@@ -5706,7 +5706,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-20",
      "player": "Alperen Sengun",
      "need": 20,
-     "got": 25,
+     "got": 26,
      "met": true
     },
     {
@@ -5743,15 +5743,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4871144",
    "ok": 3,
-   "min": "34",
+   "min": "36",
    "rank": 80
   },
   {
@@ -5971,9 +5971,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-30T00:03",
-   "resultado": null,
+   "resultado": "red",
    "pg": 5.54,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -6120,8 +6120,8 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALWKESSLER14-10",
      "player": "Walker Kessler",
      "need": 10,
-     "got": 9,
-     "met": false
+     "got": 11,
+     "met": true
     },
     {
      "stat": "REB",
@@ -6130,7 +6130,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-12",
      "player": "Walker Kessler",
      "need": 12,
-     "got": 12,
+     "got": 13,
      "met": true
     },
     {
@@ -6144,18 +6144,18 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
+   "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4433136",
-   "ok": 2,
-   "min": "30",
+   "ok": 3,
+   "min": "32",
    "rank": 86
   },
   {
@@ -6631,9 +6631,9 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-30T01:12",
-   "resultado": null,
+   "resultado": "red",
    "pg": 2.37,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -6711,7 +6711,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-30",
      "player": "Luka Dončić",
      "need": 30,
-     "got": 37,
+     "got": 40,
      "met": true
     },
     {
@@ -6721,8 +6721,8 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALLDONCIC77-4",
      "player": "Luka Dončić",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
@@ -6731,7 +6731,7 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-LALLDONCIC77-6",
      "player": "Luka Dončić",
      "need": 6,
-     "got": 7,
+     "got": 8,
      "met": true
     },
     {
@@ -6741,22 +6741,22 @@
      "ticker": "KXNBA3PT-26DEC29HOULAL-LALLDONCIC77-4",
      "player": "Luka Dončić",
      "need": 4,
-     "got": 5,
+     "got": 6,
      "met": true
     }
    ],
-   "sit": "VIVO",
+   "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "3945274",
-   "ok": 3,
-   "min": "30",
+   "ok": 4,
+   "min": "33",
    "rank": 95
   },
   {
@@ -6987,7 +6987,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUATHOMPSON1-15",
      "player": "Amen Thompson",
      "need": 15,
-     "got": 11,
+     "got": 13,
      "met": false
     },
     {
@@ -6997,7 +6997,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-HOUATHOMPSON1-6",
      "player": "Amen Thompson",
      "need": 6,
-     "got": 7,
+     "got": 8,
      "met": true
     },
     {
@@ -7024,15 +7024,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4684740",
    "ok": 2,
-   "min": "34",
+   "min": "37",
    "rank": 99
   },
   {
@@ -7114,9 +7114,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-29T14:02",
-   "resultado": null,
+   "resultado": "red",
    "pg": 9.5,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -7263,7 +7263,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALAREAVES15-20",
      "player": "Austin Reaves",
      "need": 20,
-     "got": 17,
+     "got": 19,
      "met": false
     },
     {
@@ -7273,7 +7273,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALAREAVES15-6",
      "player": "Austin Reaves",
      "need": 6,
-     "got": 3,
+     "got": 2,
      "met": false
     },
     {
@@ -7300,15 +7300,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4066457",
    "ok": 1,
-   "min": "31",
+   "min": "33",
    "rank": 103
   },
   {
@@ -7528,9 +7528,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-29T15:32",
-   "resultado": null,
+   "resultado": "red",
    "pg": 3.5,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -7597,9 +7597,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-29T13:52",
-   "resultado": null,
+   "resultado": "red",
    "pg": 8.59,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -7804,9 +7804,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-29T18:43",
-   "resultado": null,
+   "resultado": "red",
    "pg": 5.4,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -7873,9 +7873,9 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-30T00:32",
-   "resultado": null,
+   "resultado": "red",
    "pg": 1.72,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -8149,9 +8149,9 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-29T12:22",
-   "resultado": null,
+   "resultado": "red",
    "pg": 7.75,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -8505,7 +8505,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALAREAVES15-30",
      "player": "Austin Reaves",
      "need": 30,
-     "got": 17,
+     "got": 19,
      "met": false
     },
     {
@@ -8515,7 +8515,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALAREAVES15-2",
      "player": "Austin Reaves",
      "need": 2,
-     "got": 3,
+     "got": 2,
      "met": true
     },
     {
@@ -8542,15 +8542,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4066457",
    "ok": 1,
-   "min": "31",
+   "min": "33",
    "rank": 121
   },
   {
@@ -8574,7 +8574,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUATHOMPSON1-20",
      "player": "Amen Thompson",
      "need": 20,
-     "got": 11,
+     "got": 13,
      "met": false
     },
     {
@@ -8584,7 +8584,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-HOUATHOMPSON1-6",
      "player": "Amen Thompson",
      "need": 6,
-     "got": 7,
+     "got": 8,
      "met": true
     },
     {
@@ -8611,15 +8611,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "4684740",
    "ok": 2,
-   "min": "34",
+   "min": "37",
    "rank": 122
   },
   {
@@ -8663,22 +8663,22 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-HOUKDURANT7-2",
      "player": "Kevin Durant",
      "need": 2,
-     "got": 4,
+     "got": 5,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "6:08",
+   "clock": "3:38",
    "score": [
-    "95",
-    "111"
+    "101",
+    "121"
    ],
    "espn_event": "401910219",
    "player_id": "3202",
    "ok": 1,
-   "min": "30",
+   "min": "33",
    "rank": 123
   },
   {
@@ -8819,9 +8819,9 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-29T13:12",
-   "resultado": null,
+   "resultado": "red",
    "pg": 0.84,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -9157,13 +9157,13 @@
  ],
  "nosso": {
   "n": 160,
-  "liquidados": 121,
-  "greens": 20,
-  "reds": 101,
-  "abertos": 39,
-  "stake": 59.33,
-  "lucro": 0.56,
-  "roi": 0.9,
+  "liquidados": 138,
+  "greens": 22,
+  "reds": 116,
+  "abertos": 22,
+  "stake": 67.83,
+  "lucro": -1.71,
+  "roi": -2.5,
   "odd_avg": 8.61,
   "ev_avg": 27.8,
   "desde": "2026-12-28",
@@ -9186,27 +9186,27 @@
     "date": "2026-12-29",
     "datebr": "29/12",
     "n": 2,
-    "liquidados": 80,
-    "greens": 10,
-    "reds": 70,
-    "stake": 38.83,
-    "lucro": 0.26,
+    "liquidados": 88,
+    "greens": 11,
+    "reds": 77,
+    "stake": 42.83,
+    "lucro": 0.69,
     "odd_avg": 9.73,
     "ev_avg": 28.2,
-    "cum": 3.25
+    "cum": 3.68
    },
    {
     "date": "2026-12-30",
     "datebr": "30/12",
     "n": 3,
-    "liquidados": 11,
-    "greens": 1,
-    "reds": 10,
-    "stake": 5.5,
-    "lucro": -2.69,
+    "liquidados": 20,
+    "greens": 2,
+    "reds": 18,
+    "stake": 10.0,
+    "lucro": -5.39,
     "odd_avg": 9.16,
     "ev_avg": 29.2,
-    "cum": 0.56
+    "cum": -1.71
    }
   ],
   "curva": [
@@ -9646,95 +9646,95 @@
     "n": 37,
     "date": "2026-12-29",
     "datebr": "29/12",
+    "player": "LeBron James",
+    "odd": 8.85,
+    "res": "green",
+    "pnl": 3.93,
+    "cum": 16.2,
+    "u": 0.5,
+    "ev": 39.3
+   },
+   {
+    "n": 38,
+    "date": "2026-12-29",
+    "datebr": "29/12",
     "player": "Daniel Gafford",
     "odd": 3.89,
     "res": "red",
     "pnl": -0.5,
-    "cum": 11.77,
+    "cum": 15.7,
     "u": 0.5,
     "ev": 37.6
    },
    {
-    "n": 38,
+    "n": 39,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Matas Buzelis",
     "odd": 7.05,
     "res": "red",
     "pnl": -0.5,
-    "cum": 11.27,
+    "cum": 15.2,
     "u": 0.5,
     "ev": 36.4
    },
    {
-    "n": 39,
+    "n": 40,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Tyler Herro",
     "odd": 20.03,
     "res": "green",
     "pnl": 9.51,
-    "cum": 20.78,
+    "cum": 24.71,
     "u": 0.5,
     "ev": 34.2
    },
    {
-    "n": 40,
+    "n": 41,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Naz Reid",
     "odd": 6.82,
     "res": "green",
     "pnl": 2.91,
-    "cum": 23.69,
+    "cum": 27.62,
     "u": 0.5,
     "ev": 32.0
    },
    {
-    "n": 41,
+    "n": 42,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Onyeka Okongwu",
     "odd": 7.51,
     "res": "red",
     "pnl": -0.5,
-    "cum": 23.19,
+    "cum": 27.12,
     "u": 0.5,
     "ev": 30.9
    },
    {
-    "n": 42,
+    "n": 43,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Klay Thompson",
     "odd": 5.22,
     "res": "red",
     "pnl": -0.5,
-    "cum": 22.69,
+    "cum": 26.62,
     "u": 0.5,
     "ev": 28.1
    },
    {
-    "n": 43,
+    "n": 44,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Jalen Suggs",
     "odd": 6.6,
     "res": "red",
     "pnl": -0.5,
-    "cum": 22.19,
-    "u": 0.5,
-    "ev": 27.8
-   },
-   {
-    "n": 44,
-    "date": "2026-12-29",
-    "datebr": "29/12",
-    "player": "Darius Acuff Jr.",
-    "odd": 2.85,
-    "res": "red",
-    "pnl": -0.5,
-    "cum": 21.69,
+    "cum": 26.12,
     "u": 0.5,
     "ev": 27.8
    },
@@ -9742,287 +9742,287 @@
     "n": 45,
     "date": "2026-12-29",
     "datebr": "29/12",
+    "player": "Darius Acuff Jr.",
+    "odd": 2.85,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 25.62,
+    "u": 0.5,
+    "ev": 27.8
+   },
+   {
+    "n": 46,
+    "date": "2026-12-29",
+    "datebr": "29/12",
     "player": "Josh Giddey",
     "odd": 5.91,
     "res": "green",
     "pnl": 2.46,
-    "cum": 24.15,
+    "cum": 28.07,
     "u": 0.5,
     "ev": 27.3
    },
    {
-    "n": 46,
+    "n": 47,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Andrew Nembhard",
     "odd": 11.55,
     "res": "red",
     "pnl": -0.5,
-    "cum": 23.65,
+    "cum": 27.57,
     "u": 0.5,
     "ev": 26.8
    },
    {
-    "n": 47,
+    "n": 48,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Damian Lillard",
     "odd": 6.54,
     "res": "red",
     "pnl": -0.5,
-    "cum": 23.15,
+    "cum": 27.07,
     "u": 0.5,
     "ev": 26.6
    },
    {
-    "n": 48,
+    "n": 49,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Brandon Miller",
     "odd": 7.25,
     "res": "red",
     "pnl": -0.5,
-    "cum": 22.65,
+    "cum": 26.57,
     "u": 0.5,
     "ev": 26.3
    },
    {
-    "n": 49,
+    "n": 50,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Dylan Harper",
     "odd": 17.19,
     "res": "red",
     "pnl": -0.5,
-    "cum": 22.15,
+    "cum": 26.07,
     "u": 0.5,
     "ev": 26.2
    },
    {
-    "n": 50,
+    "n": 51,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Bam Adebayo",
     "odd": 3.15,
     "res": "red",
     "pnl": -0.5,
-    "cum": 21.65,
+    "cum": 25.57,
     "u": 0.5,
     "ev": 25.1
    },
    {
-    "n": 51,
+    "n": 52,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "AJ Green",
     "odd": 13.63,
     "res": "red",
     "pnl": -0.5,
-    "cum": 21.15,
+    "cum": 25.07,
     "u": 0.5,
     "ev": 25.0
    },
    {
-    "n": 52,
+    "n": 53,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Egor Dëmin",
     "odd": 20.34,
     "res": "red",
     "pnl": -0.5,
-    "cum": 20.65,
+    "cum": 24.57,
     "u": 0.5,
     "ev": 24.6
    },
    {
-    "n": 53,
+    "n": 54,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Giannis Antetokounmpo",
     "odd": 3.51,
     "res": "red",
     "pnl": -0.5,
-    "cum": 20.15,
+    "cum": 24.07,
     "u": 0.5,
     "ev": 24.1
    },
    {
-    "n": 54,
+    "n": 55,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Morez Johnson Jr.",
     "odd": 2.97,
     "res": "red",
     "pnl": -0.5,
-    "cum": 19.65,
+    "cum": 23.57,
     "u": 0.5,
     "ev": 23.9
    },
    {
-    "n": 55,
+    "n": 56,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Anthony Black",
     "odd": 18.39,
     "res": "red",
     "pnl": -0.5,
-    "cum": 19.15,
+    "cum": 23.07,
     "u": 0.5,
     "ev": 23.2
    },
    {
-    "n": 56,
+    "n": 57,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "CJ McCollum",
     "odd": 3.48,
     "res": "red",
     "pnl": -0.5,
-    "cum": 18.65,
+    "cum": 22.57,
     "u": 0.5,
     "ev": 23.1
    },
    {
-    "n": 57,
+    "n": 58,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Kenrich Williams",
     "odd": 3.88,
     "res": "red",
     "pnl": -0.5,
-    "cum": 18.15,
+    "cum": 22.07,
     "u": 0.5,
     "ev": 22.5
    },
    {
-    "n": 58,
+    "n": 59,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Isaac Okoro",
     "odd": 10.72,
     "res": "red",
     "pnl": -0.5,
-    "cum": 17.65,
+    "cum": 21.57,
     "u": 0.5,
     "ev": 21.7
    },
    {
-    "n": 59,
+    "n": 60,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Cedric Coward",
     "odd": 3.42,
     "res": "green",
     "pnl": 1.21,
-    "cum": 18.86,
+    "cum": 22.79,
     "u": 0.5,
     "ev": 21.2
    },
    {
-    "n": 60,
+    "n": 61,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Ivica Zubac",
     "odd": 2.89,
     "res": "red",
     "pnl": -0.5,
-    "cum": 18.36,
+    "cum": 22.29,
     "u": 0.5,
     "ev": 20.6
    },
    {
-    "n": 61,
+    "n": 62,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Mikel Brown Jr.",
     "odd": 16.38,
     "res": "red",
     "pnl": -0.5,
-    "cum": 17.86,
+    "cum": 21.79,
     "u": 0.5,
     "ev": 48.7
    },
    {
-    "n": 62,
+    "n": 63,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Trey Murphy III",
     "odd": 8.08,
     "res": "red",
     "pnl": -0.5,
-    "cum": 17.36,
+    "cum": 21.29,
     "u": 0.5,
     "ev": 40.8
    },
    {
-    "n": 63,
+    "n": 64,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Aaron Nesmith",
     "odd": 10.56,
     "res": "red",
     "pnl": -0.5,
-    "cum": 16.86,
+    "cum": 20.79,
     "u": 0.5,
     "ev": 34.1
    },
    {
-    "n": 64,
+    "n": 65,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Dyson Daniels",
     "odd": 6.87,
     "res": "red",
     "pnl": -0.5,
-    "cum": 16.36,
+    "cum": 20.29,
     "u": 0.5,
     "ev": 32.8
    },
    {
-    "n": 65,
+    "n": 66,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Pelle Larsson",
     "odd": 19.68,
     "res": "red",
     "pnl": -0.5,
-    "cum": 15.86,
+    "cum": 19.79,
     "u": 0.5,
     "ev": 31.9
    },
    {
-    "n": 66,
+    "n": 67,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Jared McCain",
     "odd": 7.33,
     "res": "red",
     "pnl": -0.5,
-    "cum": 15.36,
+    "cum": 19.29,
     "u": 0.5,
     "ev": 27.7
    },
    {
-    "n": 67,
+    "n": 68,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Aaron Gordon",
     "odd": 2.84,
     "res": "red",
     "pnl": -0.5,
-    "cum": 14.86,
-    "u": 0.5,
-    "ev": 27.2
-   },
-   {
-    "n": 68,
-    "date": "2026-12-29",
-    "datebr": "29/12",
-    "player": "Nikola Vučević",
-    "odd": 11.07,
-    "res": "red",
-    "pnl": -0.5,
-    "cum": 14.36,
+    "cum": 18.79,
     "u": 0.5,
     "ev": 27.2
    },
@@ -10030,107 +10030,107 @@
     "n": 69,
     "date": "2026-12-29",
     "datebr": "29/12",
+    "player": "Nikola Vučević",
+    "odd": 11.07,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 18.29,
+    "u": 0.5,
+    "ev": 27.2
+   },
+   {
+    "n": 70,
+    "date": "2026-12-29",
+    "datebr": "29/12",
     "player": "Bennett Stirtz",
     "odd": 3.99,
     "res": "red",
     "pnl": -0.5,
-    "cum": 13.86,
+    "cum": 17.79,
     "u": 0.5,
     "ev": 26.1
    },
    {
-    "n": 70,
+    "n": 71,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Ja Morant",
     "odd": 5.78,
     "res": "red",
     "pnl": -0.5,
-    "cum": 13.36,
+    "cum": 17.29,
     "u": 0.5,
     "ev": 24.4
    },
    {
-    "n": 71,
+    "n": 72,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Tre Jones",
     "odd": 8.23,
     "res": "red",
     "pnl": -0.5,
-    "cum": 12.86,
+    "cum": 16.79,
     "u": 0.5,
     "ev": 29.5
    },
    {
-    "n": 72,
+    "n": 73,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Aday Mara",
     "odd": 13.11,
     "res": "red",
     "pnl": -0.5,
-    "cum": 12.36,
+    "cum": 16.29,
     "u": 0.5,
     "ev": 20.2
    },
    {
-    "n": 73,
+    "n": 74,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Santi Aldama",
     "odd": 3.13,
     "res": "green",
     "pnl": 1.07,
-    "cum": 13.43,
+    "cum": 17.35,
     "u": 0.5,
     "ev": 24.6
    },
    {
-    "n": 74,
+    "n": 75,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Naji Marshall",
     "odd": 10.84,
     "res": "green",
     "pnl": 4.92,
-    "cum": 18.34,
+    "cum": 22.27,
     "u": 0.5,
     "ev": 24.5
    },
    {
-    "n": 75,
+    "n": 76,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Desmond Bane",
     "odd": 26.89,
     "res": "red",
     "pnl": -0.5,
-    "cum": 17.84,
+    "cum": 21.77,
     "u": 0.5,
     "ev": 22.3
    },
    {
-    "n": 76,
+    "n": 77,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Zach LaVine",
     "odd": 3.02,
     "res": "red",
     "pnl": -0.5,
-    "cum": 17.34,
-    "u": 0.5,
-    "ev": 20.2
-   },
-   {
-    "n": 77,
-    "date": "2026-12-29",
-    "datebr": "29/12",
-    "player": "Day'Ron Sharpe",
-    "odd": 16.37,
-    "res": "red",
-    "pnl": -0.5,
-    "cum": 16.84,
+    "cum": 21.27,
     "u": 0.5,
     "ev": 20.2
    },
@@ -10138,284 +10138,392 @@
     "n": 78,
     "date": "2026-12-29",
     "datebr": "29/12",
+    "player": "Deni Avdija",
+    "odd": 16.5,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 20.77,
+    "u": 0.5,
+    "ev": 21.1
+   },
+   {
+    "n": 79,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Day'Ron Sharpe",
+    "odd": 16.37,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 20.27,
+    "u": 0.5,
+    "ev": 20.2
+   },
+   {
+    "n": 80,
+    "date": "2026-12-29",
+    "datebr": "29/12",
     "player": "Caleb Wilson",
     "odd": 4.72,
     "res": "red",
     "pnl": -0.5,
-    "cum": 16.34,
+    "cum": 19.77,
     "u": 0.5,
     "ev": 29.3
    },
    {
-    "n": 79,
+    "n": 81,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Danny Wolf",
+    "odd": 10.37,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 19.27,
+    "u": 0.5,
+    "ev": 31.7
+   },
+   {
+    "n": 82,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Tyrese Maxey",
+    "odd": 2.69,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 18.77,
+    "u": 0.5,
+    "ev": 20.5
+   },
+   {
+    "n": 83,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Joel Embiid",
+    "odd": 18.18,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 18.27,
+    "u": 0.5,
+    "ev": 21.8
+   },
+   {
+    "n": 84,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Julius Randle",
+    "odd": 20.0,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 17.77,
+    "u": 0.5,
+    "ev": 22.5
+   },
+   {
+    "n": 85,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Kelly Oubre Jr.",
     "odd": 17.65,
     "res": "red",
     "pnl": -0.5,
-    "cum": 15.84,
+    "cum": 17.27,
     "u": 0.5,
     "ev": 22.4
    },
    {
-    "n": 80,
+    "n": 86,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Obi Toppin",
     "odd": 9.67,
     "res": "red",
     "pnl": -0.5,
-    "cum": 15.34,
+    "cum": 16.77,
     "u": 0.5,
     "ev": 20.8
    },
    {
-    "n": 81,
+    "n": 87,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Brook Lopez",
     "odd": 4.39,
     "res": "red",
     "pnl": -0.5,
-    "cum": 14.84,
+    "cum": 16.27,
     "u": 0.5,
     "ev": 38.5
    },
    {
-    "n": 82,
+    "n": 88,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Zaccharie Risacher",
     "odd": 13.62,
     "res": "red",
     "pnl": -0.5,
-    "cum": 14.34,
+    "cum": 15.77,
     "u": 0.5,
     "ev": 23.7
    },
    {
-    "n": 83,
+    "n": 89,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Nickeil Alexander-Walker",
     "odd": 10.65,
     "res": "red",
     "pnl": -0.5,
-    "cum": 13.84,
+    "cum": 15.27,
     "u": 0.5,
     "ev": 21.0
    },
    {
-    "n": 84,
+    "n": 90,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Toumani Camara",
+    "odd": 8.0,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 14.77,
+    "u": 0.5,
+    "ev": 22.0
+   },
+   {
+    "n": 91,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Isaiah Stewart",
     "odd": 19.81,
     "res": "red",
     "pnl": -0.5,
-    "cum": 13.34,
+    "cum": 14.27,
     "u": 0.5,
     "ev": 21.3
    },
    {
-    "n": 85,
+    "n": 92,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Patrick Williams",
     "odd": 10.93,
     "res": "red",
     "pnl": -0.5,
-    "cum": 12.84,
+    "cum": 13.77,
     "u": 0.5,
     "ev": 24.1
    },
    {
-    "n": 86,
+    "n": 93,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Tobias Harris",
     "odd": 13.39,
     "res": "red",
     "pnl": -0.5,
-    "cum": 12.34,
+    "cum": 13.27,
     "u": 0.5,
     "ev": 33.5
    },
    {
-    "n": 87,
+    "n": 94,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Jrue Holiday",
     "odd": 10.84,
     "res": "red",
     "pnl": -0.5,
-    "cum": 11.84,
+    "cum": 12.77,
     "u": 0.5,
     "ev": 24.6
    },
    {
-    "n": 88,
+    "n": 95,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Ousmane Dieng",
     "odd": 18.16,
     "res": "red",
     "pnl": -0.5,
-    "cum": 11.34,
+    "cum": 12.27,
     "u": 0.5,
     "ev": 21.7
    },
    {
-    "n": 89,
+    "n": 96,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Pascal Siakam",
     "odd": 6.28,
     "res": "red",
     "pnl": -0.5,
-    "cum": 10.84,
+    "cum": 11.77,
     "u": 0.5,
     "ev": 21.4
    },
    {
-    "n": 90,
+    "n": 97,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Max Strus",
     "odd": 3.48,
     "res": "green",
     "pnl": 1.24,
-    "cum": 12.08,
+    "cum": 13.01,
     "u": 0.5,
     "ev": 23.1
    },
    {
-    "n": 91,
+    "n": 98,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Precious Achiuwa",
+    "odd": 11.79,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 12.51,
+    "u": 0.5,
+    "ev": 21.7
+   },
+   {
+    "n": 99,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Buddy Hield",
     "odd": 7.91,
     "res": "red",
     "pnl": -0.5,
-    "cum": 11.58,
+    "cum": 12.01,
     "u": 0.5,
     "ev": 20.6
    },
    {
-    "n": 92,
+    "n": 100,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Moussa Diabaté",
     "odd": 28.93,
     "res": "red",
     "pnl": -0.49,
-    "cum": 11.09,
+    "cum": 11.52,
     "u": 0.49,
     "ev": 31.6
    },
    {
-    "n": 93,
+    "n": 101,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Baba Miller",
     "odd": 13.64,
     "res": "red",
     "pnl": -0.49,
-    "cum": 10.6,
+    "cum": 11.03,
     "u": 0.49,
     "ev": 36.0
    },
    {
-    "n": 94,
+    "n": 102,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Brandon Ingram",
     "odd": 20.57,
     "res": "red",
     "pnl": -0.46,
-    "cum": 10.14,
+    "cum": 10.57,
     "u": 0.46,
     "ev": 37.8
    },
    {
-    "n": 95,
+    "n": 103,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Luguentz Dort",
     "odd": 3.73,
     "res": "red",
     "pnl": -0.46,
-    "cum": 9.68,
+    "cum": 10.11,
     "u": 0.46,
     "ev": 32.0
    },
    {
-    "n": 96,
+    "n": 104,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Kingston Flemings",
     "odd": 3.05,
     "res": "red",
     "pnl": -0.46,
-    "cum": 9.22,
+    "cum": 9.65,
     "u": 0.46,
     "ev": 27.6
    },
    {
-    "n": 97,
+    "n": 105,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Devin Vassell",
     "odd": 8.33,
     "res": "red",
     "pnl": -0.46,
-    "cum": 8.76,
+    "cum": 9.19,
     "u": 0.46,
     "ev": 26.9
    },
    {
-    "n": 98,
+    "n": 106,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Keaton Wagler",
     "odd": 2.36,
     "res": "red",
     "pnl": -0.46,
-    "cum": 8.3,
+    "cum": 8.73,
     "u": 0.46,
     "ev": 26.4
    },
    {
-    "n": 99,
+    "n": 107,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Dennis Schröder",
     "odd": 6.88,
     "res": "red",
     "pnl": -0.43,
-    "cum": 7.87,
+    "cum": 8.3,
     "u": 0.43,
     "ev": 33.0
    },
    {
-    "n": 100,
+    "n": 108,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Wendell Carter Jr.",
     "odd": 5.65,
     "res": "red",
     "pnl": -0.43,
-    "cum": 7.44,
+    "cum": 7.87,
     "u": 0.43,
     "ev": 26.5
    },
    {
-    "n": 101,
+    "n": 109,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Nic Claxton",
     "odd": 5.6,
+    "res": "red",
+    "pnl": -0.43,
+    "cum": 7.44,
+    "u": 0.43,
+    "ev": 25.5
+   },
+   {
+    "n": 110,
+    "date": "2026-12-29",
+    "datebr": "29/12",
+    "player": "Grayson Allen",
+    "odd": 9.1,
     "res": "red",
     "pnl": -0.43,
     "cum": 7.01,
@@ -10423,242 +10531,338 @@
     "ev": 25.5
    },
    {
-    "n": 102,
-    "date": "2026-12-29",
-    "datebr": "29/12",
-    "player": "Grayson Allen",
-    "odd": 9.1,
-    "res": "red",
-    "pnl": -0.43,
-    "cum": 6.58,
-    "u": 0.43,
-    "ev": 25.5
-   },
-   {
-    "n": 103,
+    "n": 111,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Julian Champagnie",
     "odd": 13.19,
     "res": "red",
     "pnl": -0.43,
-    "cum": 6.15,
+    "cum": 6.58,
     "u": 0.43,
     "ev": 21.0
    },
    {
-    "n": 104,
+    "n": 112,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Tristan da Silva",
     "odd": 11.04,
     "res": "red",
     "pnl": -0.43,
-    "cum": 5.72,
+    "cum": 6.15,
     "u": 0.43,
     "ev": 26.8
    },
    {
-    "n": 105,
+    "n": 113,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Zach Edey",
     "odd": 12.55,
     "res": "red",
     "pnl": -0.42,
-    "cum": 5.3,
+    "cum": 5.73,
     "u": 0.42,
     "ev": 25.2
    },
    {
-    "n": 106,
+    "n": 114,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Cam Spencer",
     "odd": 11.16,
     "res": "red",
     "pnl": -0.42,
-    "cum": 4.88,
+    "cum": 5.31,
     "u": 0.42,
     "ev": 22.5
    },
    {
-    "n": 107,
+    "n": 115,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Shai Gilgeous-Alexander",
     "odd": 3.23,
     "res": "red",
     "pnl": -0.41,
-    "cum": 4.47,
+    "cum": 4.9,
     "u": 0.41,
     "ev": 28.3
    },
    {
-    "n": 108,
+    "n": 116,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Cameron Boozer",
     "odd": 11.66,
     "res": "red",
     "pnl": -0.41,
-    "cum": 4.06,
+    "cum": 4.49,
     "u": 0.41,
     "ev": 20.3
    },
    {
-    "n": 109,
+    "n": 117,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Kel'el Ware",
     "odd": 3.74,
     "res": "red",
     "pnl": -0.41,
-    "cum": 3.65,
+    "cum": 4.08,
     "u": 0.41,
     "ev": 32.4
    },
    {
-    "n": 110,
+    "n": 118,
     "date": "2026-12-29",
     "datebr": "29/12",
     "player": "Jerami Grant",
     "odd": 9.44,
     "res": "red",
     "pnl": -0.4,
-    "cum": 3.25,
+    "cum": 3.68,
     "u": 0.4,
     "ev": 23.9
    },
    {
-    "n": 111,
+    "n": 119,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Toumani Camara",
     "odd": 8.6,
     "res": "red",
     "pnl": -0.5,
-    "cum": 2.75,
+    "cum": 3.18,
     "u": 0.5,
     "ev": 31.2
    },
    {
-    "n": 112,
+    "n": 120,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Damian Lillard",
+    "odd": 28.76,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 2.68,
+    "u": 0.5,
+    "ev": 30.8
+   },
+   {
+    "n": 121,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Deni Avdija",
+    "odd": 3.62,
+    "res": "green",
+    "pnl": 1.31,
+    "cum": 3.99,
+    "u": 0.5,
+    "ev": 27.9
+   },
+   {
+    "n": 122,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Darius Acuff Jr.",
     "odd": 6.58,
     "res": "red",
     "pnl": -0.5,
-    "cum": 2.25,
+    "cum": 3.49,
     "u": 0.5,
     "ev": 27.3
    },
    {
-    "n": 113,
+    "n": 123,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Mikel Brown Jr.",
     "odd": 6.53,
     "res": "red",
     "pnl": -0.5,
-    "cum": 1.75,
+    "cum": 2.99,
     "u": 0.5,
     "ev": 26.3
    },
    {
-    "n": 114,
+    "n": 124,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Precious Achiuwa",
+    "odd": 12.07,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 2.49,
+    "u": 0.5,
+    "ev": 24.6
+   },
+   {
+    "n": 125,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "LeBron James",
+    "odd": 3.93,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 1.99,
+    "u": 0.5,
+    "ev": 38.9
+   },
+   {
+    "n": 126,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Julius Randle",
+    "odd": 20.61,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 1.49,
+    "u": 0.5,
+    "ev": 38.1
+   },
+   {
+    "n": 127,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Day'Ron Sharpe",
+    "odd": 3.7,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": 0.99,
+    "u": 0.5,
+    "ev": 31.0
+   },
+   {
+    "n": 128,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Danny Wolf",
     "odd": 3.5,
     "res": "red",
     "pnl": -0.5,
-    "cum": 1.25,
+    "cum": 0.49,
     "u": 0.5,
     "ev": 23.7
    },
    {
-    "n": 115,
+    "n": 129,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "VJ Edgecombe",
     "odd": 3.52,
     "res": "red",
     "pnl": -0.5,
-    "cum": 0.75,
+    "cum": -0.01,
     "u": 0.5,
     "ev": 40.1
    },
    {
-    "n": 116,
+    "n": 130,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Trey Murphy III",
+    "odd": 7.88,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -0.51,
+    "u": 0.5,
+    "ev": 37.3
+   },
+   {
+    "n": 131,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Jrue Holiday",
     "odd": 7.27,
     "res": "red",
     "pnl": -0.5,
-    "cum": 0.25,
+    "cum": -1.01,
     "u": 0.5,
     "ev": 26.3
    },
    {
-    "n": 117,
+    "n": 132,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Domantas Sabonis",
     "odd": 9.57,
     "res": "red",
     "pnl": -0.5,
-    "cum": -0.25,
+    "cum": -1.51,
     "u": 0.5,
     "ev": 25.6
    },
    {
-    "n": 118,
+    "n": 133,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "De'Andre Hunter",
     "odd": 16.08,
     "res": "red",
     "pnl": -0.5,
-    "cum": -0.75,
+    "cum": -2.01,
     "u": 0.5,
     "ev": 22.2
    },
    {
-    "n": 119,
+    "n": 134,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Tyrese Maxey",
+    "odd": 4.43,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -2.51,
+    "u": 0.5,
+    "ev": 21.5
+   },
+   {
+    "n": 135,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Ja Morant",
     "odd": 4.84,
     "res": "red",
     "pnl": -0.5,
-    "cum": -1.25,
+    "cum": -3.01,
     "u": 0.5,
     "ev": 36.7
    },
    {
-    "n": 120,
+    "n": 136,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Anfernee Simons",
     "odd": 6.74,
     "res": "red",
     "pnl": -0.5,
-    "cum": -1.75,
+    "cum": -3.51,
     "u": 0.5,
     "ev": 30.4
    },
    {
-    "n": 121,
+    "n": 137,
+    "date": "2026-12-30",
+    "datebr": "30/12",
+    "player": "Joel Embiid",
+    "odd": 5.73,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -4.01,
+    "u": 0.5,
+    "ev": 23.4
+   },
+   {
+    "n": 138,
     "date": "2026-12-30",
     "datebr": "30/12",
     "player": "Maxime Raynaud",
     "odd": 5.61,
     "res": "green",
     "pnl": 2.31,
-    "cum": 0.56,
+    "cum": -1.71,
     "u": 0.5,
     "ev": 25.7
    }
@@ -11029,10 +11233,10 @@
     "player": "LeBron James",
     "odd": 8.85,
     "ev": 39.3,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 3.93,
-    "pl": null
+    "pl": 3.93
    },
    {
     "data": "2026-12-29",
@@ -11519,10 +11723,10 @@
     "player": "Deni Avdija",
     "odd": 16.5,
     "ev": 21.1,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 7.75,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
@@ -11549,20 +11753,20 @@
     "player": "Danny Wolf",
     "odd": 10.37,
     "ev": 31.7,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.69,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
     "player": "Tyrese Maxey",
     "odd": 2.69,
     "ev": 20.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 0.84,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
@@ -11579,20 +11783,20 @@
     "player": "Joel Embiid",
     "odd": 18.18,
     "ev": 21.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 8.59,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
     "player": "Julius Randle",
     "odd": 20.0,
     "ev": 22.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 9.5,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
@@ -11659,10 +11863,10 @@
     "player": "Toumani Camara",
     "odd": 8.0,
     "ev": 22.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 3.5,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
@@ -11749,10 +11953,10 @@
     "player": "Precious Achiuwa",
     "odd": 11.79,
     "ev": 21.7,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.4,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-29",
@@ -11969,20 +12173,20 @@
     "player": "Damian Lillard",
     "odd": 28.76,
     "ev": 30.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 13.88,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
     "player": "Deni Avdija",
     "odd": 3.62,
     "ev": 27.9,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.31,
-    "pl": null
+    "pl": 1.31
    },
    {
     "data": "2026-12-30",
@@ -12029,10 +12233,10 @@
     "player": "Precious Achiuwa",
     "odd": 12.07,
     "ev": 24.6,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.54,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
@@ -12049,20 +12253,20 @@
     "player": "LeBron James",
     "odd": 3.93,
     "ev": 38.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.46,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
     "player": "Julius Randle",
     "odd": 20.61,
     "ev": 38.1,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 9.8,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
@@ -12079,10 +12283,10 @@
     "player": "Day'Ron Sharpe",
     "odd": 3.7,
     "ev": 31.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.35,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
@@ -12109,10 +12313,10 @@
     "player": "Trey Murphy III",
     "odd": 7.88,
     "ev": 37.3,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 3.44,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
@@ -12149,10 +12353,10 @@
     "player": "Tyrese Maxey",
     "odd": 4.43,
     "ev": 21.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.72,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
@@ -12219,10 +12423,10 @@
     "player": "Joel Embiid",
     "odd": 5.73,
     "ev": 23.4,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 2.37,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-30",
@@ -12279,12 +12483,12 @@
    "ev_avg": 68.1,
    "odd_avg": 12.15,
    "ev_expected": 30.66,
-   "liquidados": 60,
+   "liquidados": 72,
    "greens": 7,
-   "reds": 53,
-   "lucro": 8.48,
-   "stake_liq": 30.0,
-   "roi": 28.3,
+   "reds": 65,
+   "lucro": 2.48,
+   "stake_liq": 36.0,
+   "roi": 6.9,
    "vivos": 17,
    "aguardando": 1,
    "data": "2026-12-29–2026-12-30"
@@ -12309,11 +12513,11 @@
     "odd_avg": 11.13,
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "period": 4,
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219"
    },
@@ -13240,8 +13444,8 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-40",
       "player": "Luka Dončić",
       "need": 40,
-      "got": 37,
-      "met": false,
+      "got": 40,
+      "met": true,
       "pm": 37
      },
      {
@@ -13251,8 +13455,8 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALLDONCIC77-4",
       "player": "Luka Dončić",
       "need": 4,
-      "got": 3,
-      "met": false,
+      "got": 4,
+      "met": true,
       "pm": 79
      },
      {
@@ -13262,7 +13466,7 @@
       "ticker": "KXNBAAST-26DEC29HOULAL-LALLDONCIC77-6",
       "player": "Luka Dončić",
       "need": 6,
-      "got": 7,
+      "got": 8,
       "met": true,
       "pm": 72
      },
@@ -13273,23 +13477,23 @@
       "ticker": "KXNBA3PT-26DEC29HOULAL-LALLDONCIC77-6",
       "player": "Luka Dončić",
       "need": 6,
-      "got": 5,
-      "met": false,
+      "got": 6,
+      "met": true,
       "pm": 37
      }
     ],
-    "sit": "VIVO",
+    "sit": "GREEN!",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "3945274",
-    "ok": 1,
-    "min": "30",
+    "ok": 4,
+    "min": "33",
     "rank": 10
    },
    {
@@ -13302,9 +13506,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:05",
-    "resultado": null,
+    "resultado": "red",
     "pg": 5.52,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13375,9 +13579,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-29T22:07",
-    "resultado": null,
+    "resultado": "red",
     "pg": 6.02,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13521,9 +13725,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:25",
-    "resultado": null,
+    "resultado": "red",
     "pg": 5.08,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13667,9 +13871,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T01:03",
-    "resultado": null,
+    "resultado": "red",
     "pg": 2.92,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13970,7 +14174,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-15",
       "player": "Alperen Sengun",
       "need": 15,
-      "got": 25,
+      "got": 26,
       "met": true,
       "pm": 89
      },
@@ -14011,15 +14215,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4871144",
     "ok": 3,
-    "min": "34",
+    "min": "36",
     "rank": 20
    },
    {
@@ -14084,10 +14288,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4592691",
@@ -14543,7 +14747,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-15",
       "player": "Alperen Sengun",
       "need": 15,
-      "got": 25,
+      "got": 26,
       "met": true,
       "pm": 89
      },
@@ -14584,15 +14788,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4871144",
     "ok": 3,
-    "min": "34",
+    "min": "36",
     "rank": 28
    },
    {
@@ -14657,10 +14861,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "2991230",
@@ -14762,7 +14966,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALAREAVES15-25",
       "player": "Austin Reaves",
       "need": 25,
-      "got": 17,
+      "got": 19,
       "met": false,
       "pm": 55
      },
@@ -14773,7 +14977,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALAREAVES15-2",
       "player": "Austin Reaves",
       "need": 2,
-      "got": 3,
+      "got": 2,
       "met": true,
       "pm": 89
      },
@@ -14803,15 +15007,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4066457",
     "ok": 2,
-    "min": "31",
+    "min": "33",
     "rank": 31
    },
    {
@@ -14981,8 +15185,8 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-40",
       "player": "Luka Dončić",
       "need": 40,
-      "got": 37,
-      "met": false,
+      "got": 40,
+      "met": true,
       "pm": 37
      },
      {
@@ -14992,7 +15196,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALLDONCIC77-6",
       "player": "Luka Dončić",
       "need": 6,
-      "got": 3,
+      "got": 4,
       "met": false,
       "pm": 53
      },
@@ -15003,7 +15207,7 @@
       "ticker": "KXNBAAST-26DEC29HOULAL-LALLDONCIC77-6",
       "player": "Luka Dončić",
       "need": 6,
-      "got": 7,
+      "got": 8,
       "met": true,
       "pm": 72
      },
@@ -15022,15 +15226,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "3945274",
-    "ok": 2,
-    "min": "30",
+    "ok": 3,
+    "min": "33",
     "rank": 34
    },
    {
@@ -15262,9 +15466,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-29T22:07",
-    "resultado": null,
+    "resultado": "red",
     "pg": 3.36,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -15773,9 +15977,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:34",
-    "resultado": null,
+    "resultado": "red",
     "pg": 4.54,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16179,10 +16383,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4592691",
@@ -16273,9 +16477,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:15",
-    "resultado": null,
+    "resultado": "red",
     "pg": 3.56,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16606,10 +16810,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4432639",
@@ -16773,7 +16977,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALWKESSLER14-15",
       "player": "Walker Kessler",
       "need": 15,
-      "got": 9,
+      "got": 11,
       "met": false,
       "pm": 30
      },
@@ -16784,7 +16988,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-8",
       "player": "Walker Kessler",
       "need": 8,
-      "got": 12,
+      "got": 13,
       "met": true,
       "pm": 84
      },
@@ -16814,15 +17018,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4433136",
     "ok": 3,
-    "min": "30",
+    "min": "32",
     "rank": 59
    },
    {
@@ -16887,10 +17091,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "2991230",
@@ -16919,7 +17123,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALWKESSLER14-15",
       "player": "Walker Kessler",
       "need": 15,
-      "got": 9,
+      "got": 11,
       "met": false,
       "pm": 30
      },
@@ -16930,7 +17134,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-8",
       "player": "Walker Kessler",
       "need": 8,
-      "got": 12,
+      "got": 13,
       "met": true,
       "pm": 84
      },
@@ -16960,15 +17164,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4433136",
     "ok": 3,
-    "min": "30",
+    "min": "32",
     "rank": 61
    },
    {
@@ -17160,7 +17364,7 @@
       "ticker": "KXNBAAST-26DEC29HOULAL-HOUKDURANT7-6",
       "player": "Kevin Durant",
       "need": 6,
-      "got": 4,
+      "got": 5,
       "met": false,
       "pm": 19
      },
@@ -17179,15 +17383,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "3202",
     "ok": 1,
-    "min": "30",
+    "min": "33",
     "rank": 64
    },
    {
@@ -17335,9 +17539,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-29T22:07",
-    "resultado": null,
+    "resultado": "red",
     "pg": 5.25,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -17554,9 +17758,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:25",
-    "resultado": null,
+    "resultado": "red",
     "pg": 5.07,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -17711,7 +17915,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALAREAVES15-25",
       "player": "Austin Reaves",
       "need": 25,
-      "got": 17,
+      "got": 19,
       "met": false,
       "pm": 55
      },
@@ -17722,7 +17926,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALAREAVES15-2",
       "player": "Austin Reaves",
       "need": 2,
-      "got": 3,
+      "got": 2,
       "met": true,
       "pm": 89
      },
@@ -17752,15 +17956,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4066457",
     "ok": 2,
-    "min": "31",
+    "min": "33",
     "rank": 72
    },
    {
@@ -17992,9 +18196,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:34",
-    "resultado": null,
+    "resultado": "red",
     "pg": 2.37,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -18179,15 +18383,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "2990992",
     "ok": 2,
-    "min": "13",
+    "min": "15",
     "rank": 78
    },
    {
@@ -18200,9 +18404,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-29T22:07",
-    "resultado": null,
+    "resultado": "red",
     "pg": 8.18,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -18430,7 +18634,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUATHOMPSON1-15",
       "player": "Amen Thompson",
       "need": 15,
-      "got": 11,
+      "got": 13,
       "met": false,
       "pm": 60
      },
@@ -18441,7 +18645,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-HOUATHOMPSON1-10",
       "player": "Amen Thompson",
       "need": 10,
-      "got": 7,
+      "got": 8,
       "met": false,
       "pm": 24
      },
@@ -18471,15 +18675,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4684740",
     "ok": 2,
-    "min": "34",
+    "min": "37",
     "rank": 82
    },
    {
@@ -18752,10 +18956,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "6:08",
+    "clock": "3:38",
     "score": [
-     "95",
-     "111"
+     "101",
+     "121"
     ],
     "espn_event": "401910219",
     "player_id": "4432639",
@@ -18846,9 +19050,9 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-30T00:15",
-    "resultado": null,
+    "resultado": "red",
     "pg": 7.41,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -19058,13 +19262,13 @@
   ],
   "modelo": {
    "n": 90,
-   "liquidados": 60,
+   "liquidados": 72,
    "greens": 7,
-   "reds": 53,
-   "abertos": 30,
-   "stake": 30.0,
-   "lucro": 8.49,
-   "roi": 28.3,
+   "reds": 65,
+   "abertos": 18,
+   "stake": 36.0,
+   "lucro": 2.49,
+   "roi": 6.9,
    "odd_avg": 12.15,
    "ev_avg": 68.1,
    "desde": "2026-12-29",
@@ -19074,27 +19278,27 @@
      "date": "2026-12-29",
      "datebr": "29/12",
      "n": 1,
-     "liquidados": 45,
+     "liquidados": 49,
      "greens": 4,
-     "reds": 41,
-     "stake": 22.5,
-     "lucro": 4.4,
+     "reds": 45,
+     "stake": 24.5,
+     "lucro": 2.4,
      "odd_avg": 12.67,
      "ev_avg": 74.3,
-     "cum": 4.4
+     "cum": 2.4
     },
     {
      "date": "2026-12-30",
      "datebr": "30/12",
      "n": 2,
-     "liquidados": 15,
+     "liquidados": 23,
      "greens": 3,
-     "reds": 12,
-     "stake": 7.5,
-     "lucro": 4.08,
+     "reds": 20,
+     "stake": 11.5,
+     "lucro": 0.08,
      "odd_avg": 11.25,
      "ev_avg": 57.6,
-     "cum": 8.48
+     "cum": 2.48
     }
    ],
    "curva": [
@@ -19126,695 +19330,839 @@
      "n": 3,
      "date": "2026-12-29",
      "datebr": "29/12",
-     "player": "Jrue Holiday",
-     "odd": 11.25,
+     "player": "Zach LaVine",
+     "odd": 13.03,
      "res": "red",
      "pnl": -0.5,
      "cum": -1.5,
      "u": 0.5,
-     "ev": 84.7
+     "ev": 101.8
     },
     {
      "n": 4,
+     "date": "2026-12-29",
+     "datebr": "29/12",
+     "player": "Jrue Holiday",
+     "odd": 11.25,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -2.0,
+     "u": 0.5,
+     "ev": 84.7
+    },
+    {
+     "n": 5,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Maxime Raynaud",
      "odd": 4.38,
      "res": "green",
      "pnl": 1.69,
-     "cum": 0.19,
+     "cum": -0.31,
      "u": 0.5,
      "ev": 78.1
     },
     {
-     "n": 5,
+     "n": 6,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Jerami Grant",
      "odd": 13.37,
      "res": "red",
      "pnl": -0.5,
-     "cum": -0.31,
+     "cum": -0.81,
      "u": 0.5,
      "ev": 74.6
     },
     {
-     "n": 6,
+     "n": 7,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Pascal Siakam",
      "odd": 7.26,
      "res": "red",
      "pnl": -0.5,
-     "cum": -0.81,
+     "cum": -1.31,
      "u": 0.5,
      "ev": 72.4
     },
     {
-     "n": 7,
+     "n": 8,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Cameron Boozer",
      "odd": 12.34,
      "res": "red",
      "pnl": -0.5,
-     "cum": -1.31,
+     "cum": -1.81,
      "u": 0.5,
      "ev": 63.0
     },
     {
-     "n": 8,
+     "n": 9,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Naji Marshall",
      "odd": 27.27,
      "res": "green",
      "pnl": 13.13,
-     "cum": 11.82,
+     "cum": 11.32,
      "u": 0.5,
      "ev": 61.7
     },
     {
-     "n": 9,
+     "n": 10,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Bam Adebayo",
      "odd": 15.46,
      "res": "red",
      "pnl": -0.5,
-     "cum": 11.32,
+     "cum": 10.82,
      "u": 0.5,
      "ev": 56.8
     },
     {
-     "n": 10,
+     "n": 11,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Devin Vassell",
      "odd": 16.61,
      "res": "red",
      "pnl": -0.5,
-     "cum": 10.82,
+     "cum": 10.32,
      "u": 0.5,
      "ev": 52.8
     },
     {
-     "n": 11,
+     "n": 12,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Trey Murphy III",
      "odd": 20.33,
      "res": "red",
      "pnl": -0.5,
-     "cum": 10.32,
+     "cum": 9.82,
      "u": 0.5,
      "ev": 52.2
     },
     {
-     "n": 12,
+     "n": 13,
+     "date": "2026-12-29",
+     "datebr": "29/12",
+     "player": "Donovan Clingan",
+     "odd": 7.72,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 9.32,
+     "u": 0.5,
+     "ev": 52.1
+    },
+    {
+     "n": 14,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Deni Avdija",
      "odd": 21.53,
      "res": "red",
      "pnl": -0.5,
-     "cum": 9.82,
+     "cum": 8.82,
      "u": 0.5,
      "ev": 51.0
     },
     {
-     "n": 13,
+     "n": 15,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Victor Wembanyama",
      "odd": 14.41,
      "res": "red",
      "pnl": -0.5,
-     "cum": 9.32,
+     "cum": 8.32,
      "u": 0.5,
      "ev": 50.2
     },
     {
-     "n": 14,
+     "n": 16,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Jaylen Wells",
      "odd": 8.55,
      "res": "red",
      "pnl": -0.5,
-     "cum": 8.82,
+     "cum": 7.82,
      "u": 0.5,
      "ev": 49.9
     },
     {
-     "n": 15,
+     "n": 17,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Julius Randle",
      "odd": 17.63,
      "res": "red",
      "pnl": -0.5,
-     "cum": 8.32,
+     "cum": 7.32,
      "u": 0.5,
      "ev": 49.0
     },
     {
-     "n": 16,
+     "n": 18,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Davion Mitchell",
      "odd": 16.16,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.82,
+     "cum": 6.82,
      "u": 0.5,
      "ev": 47.3
     },
     {
-     "n": 17,
+     "n": 19,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Pelle Larsson",
      "odd": 8.93,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.32,
+     "cum": 6.32,
      "u": 0.5,
      "ev": 43.5
     },
     {
-     "n": 18,
+     "n": 20,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Cedric Coward",
      "odd": 12.94,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.82,
+     "cum": 5.82,
      "u": 0.5,
      "ev": 41.7
     },
     {
-     "n": 19,
+     "n": 21,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Wendell Carter Jr.",
      "odd": 8.11,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.32,
+     "cum": 5.32,
      "u": 0.5,
      "ev": 39.5
     },
     {
-     "n": 20,
+     "n": 22,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Giannis Antetokounmpo",
      "odd": 8.68,
      "res": "red",
      "pnl": -0.5,
-     "cum": 5.82,
+     "cum": 4.82,
      "u": 0.5,
      "ev": 38.6
     },
     {
-     "n": 21,
+     "n": 23,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Stephon Castle",
      "odd": 13.48,
      "res": "red",
      "pnl": -0.5,
-     "cum": 5.32,
+     "cum": 4.32,
      "u": 0.5,
      "ev": 36.5
     },
     {
-     "n": 22,
+     "n": 24,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Caleb Wilson",
      "odd": 2.61,
      "res": "red",
      "pnl": -0.5,
-     "cum": 4.82,
+     "cum": 3.82,
      "u": 0.5,
      "ev": 32.6
     },
     {
-     "n": 23,
+     "n": 25,
+     "date": "2026-12-29",
+     "datebr": "29/12",
+     "player": "Domantas Sabonis",
+     "odd": 11.49,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 3.32,
+     "u": 0.5,
+     "ev": 29.1
+    },
+    {
+     "n": 26,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Aday Mara",
      "odd": 8.11,
      "res": "red",
      "pnl": -0.5,
-     "cum": 4.32,
+     "cum": 2.82,
      "u": 0.5,
      "ev": 27.8
     },
     {
-     "n": 24,
+     "n": 27,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Darius Acuff Jr.",
      "odd": 19.97,
      "res": "red",
      "pnl": -0.5,
-     "cum": 3.82,
+     "cum": 2.32,
      "u": 0.5,
      "ev": 27.5
     },
     {
-     "n": 25,
+     "n": 28,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Grayson Allen",
      "odd": 10.31,
      "res": "red",
      "pnl": -0.5,
-     "cum": 3.32,
+     "cum": 1.82,
      "u": 0.5,
      "ev": 26.0
     },
     {
-     "n": 26,
+     "n": 29,
+     "date": "2026-12-29",
+     "datebr": "29/12",
+     "player": "Joel Embiid",
+     "odd": 17.36,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 1.32,
+     "u": 0.5,
+     "ev": 22.6
+    },
+    {
+     "n": 30,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "LeBron James",
      "odd": 4.87,
      "res": "red",
      "pnl": -0.5,
-     "cum": 2.82,
+     "cum": 0.82,
      "u": 0.5,
      "ev": 11.7
     },
     {
-     "n": 27,
+     "n": 31,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Tobias Harris",
      "odd": 7.97,
      "res": "red",
      "pnl": -0.5,
-     "cum": 2.32,
+     "cum": 0.32,
      "u": 0.5,
      "ev": 139.3
     },
     {
-     "n": 28,
+     "n": 32,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Onyeka Okongwu",
      "odd": 13.77,
      "res": "red",
      "pnl": -0.5,
-     "cum": 1.82,
+     "cum": -0.18,
      "u": 0.5,
      "ev": 127.4
     },
     {
-     "n": 29,
+     "n": 33,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Kenrich Williams",
      "odd": 10.41,
      "res": "red",
      "pnl": -0.5,
-     "cum": 1.32,
+     "cum": -0.68,
      "u": 0.5,
      "ev": 100.4
     },
     {
-     "n": 30,
+     "n": 34,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Julian Champagnie",
      "odd": 7.45,
      "res": "red",
      "pnl": -0.5,
-     "cum": 0.82,
+     "cum": -1.18,
      "u": 0.5,
      "ev": 66.9
     },
     {
-     "n": 31,
+     "n": 35,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Zach Edey",
      "odd": 20.56,
      "res": "red",
      "pnl": -0.5,
-     "cum": 0.32,
+     "cum": -1.68,
      "u": 0.5,
      "ev": 50.5
     },
     {
-     "n": 32,
+     "n": 36,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Cooper Flagg",
      "odd": 17.1,
      "res": "green",
      "pnl": 8.05,
-     "cum": 8.37,
+     "cum": 6.37,
      "u": 0.5,
      "ev": 33.6
     },
     {
-     "n": 33,
+     "n": 37,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Cam Spencer",
      "odd": 7.87,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.87,
+     "cum": 5.87,
      "u": 0.5,
      "ev": 22.5
     },
     {
-     "n": 34,
+     "n": 38,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Jalen Suggs",
      "odd": 8.14,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.37,
+     "cum": 5.37,
      "u": 0.5,
      "ev": 17.8
     },
     {
-     "n": 35,
+     "n": 39,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Klay Thompson",
      "odd": 23.57,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.87,
+     "cum": 4.87,
      "u": 0.5,
      "ev": 16.0
     },
     {
-     "n": 36,
+     "n": 40,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Tre Jones",
      "odd": 7.64,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.37,
+     "cum": 4.37,
      "u": 0.5,
      "ev": 36.7
     },
     {
-     "n": 37,
+     "n": 41,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Dylan Harper",
      "odd": 5.06,
      "res": "green",
      "pnl": 2.03,
-     "cum": 8.4,
+     "cum": 6.4,
      "u": 0.5,
      "ev": 20.0
     },
     {
-     "n": 38,
+     "n": 42,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Desmond Bane",
      "odd": 20.97,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.9,
+     "cum": 5.9,
      "u": 0.5,
      "ev": 1072.0
     },
     {
-     "n": 39,
+     "n": 43,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Caleb Martin",
      "odd": 11.64,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.4,
+     "cum": 5.4,
      "u": 0.5,
      "ev": 25.2
     },
     {
-     "n": 40,
+     "n": 44,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Daniel Gafford",
      "odd": 9.16,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.9,
+     "cum": 4.9,
      "u": 0.5,
      "ev": 24.7
     },
     {
-     "n": 41,
+     "n": 45,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Andrew Nembhard",
      "odd": 16.26,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.4,
+     "cum": 4.4,
      "u": 0.5,
      "ev": 185.3
     },
     {
-     "n": 42,
+     "n": 46,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Tyler Herro",
      "odd": 13.36,
      "res": "red",
      "pnl": -0.5,
-     "cum": 5.9,
+     "cum": 3.9,
      "u": 0.5,
      "ev": 44.1
     },
     {
-     "n": 43,
+     "n": 47,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Zaccharie Risacher",
      "odd": 19.43,
      "res": "red",
      "pnl": -0.5,
-     "cum": 5.4,
+     "cum": 3.4,
      "u": 0.5,
      "ev": 93.2
     },
     {
-     "n": 44,
+     "n": 48,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "Toumani Camara",
      "odd": 8.76,
      "res": "red",
      "pnl": -0.5,
-     "cum": 4.9,
+     "cum": 2.9,
      "u": 0.5,
      "ev": 32.9
     },
     {
-     "n": 45,
+     "n": 49,
      "date": "2026-12-29",
      "datebr": "29/12",
      "player": "VJ Edgecombe",
      "odd": 16.15,
      "res": "red",
      "pnl": -0.5,
-     "cum": 4.4,
+     "cum": 2.4,
      "u": 0.5,
      "ev": 13.0
     },
     {
-     "n": 46,
+     "n": 50,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Bam Adebayo",
      "odd": 15.01,
      "res": "red",
      "pnl": -0.5,
-     "cum": 3.9,
+     "cum": 1.9,
      "u": 0.5,
      "ev": 282.8
     },
     {
-     "n": 47,
+     "n": 51,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Damian Lillard",
      "odd": 25.55,
      "res": "red",
      "pnl": -0.5,
-     "cum": 3.4,
+     "cum": 1.4,
      "u": 0.5,
      "ev": 113.1
     },
     {
-     "n": 48,
+     "n": 52,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Zach LaVine",
+     "odd": 12.03,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 0.9,
+     "u": 0.5,
+     "ev": 101.9
+    },
+    {
+     "n": 53,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Jrue Holiday",
      "odd": 9.81,
      "res": "red",
      "pnl": -0.5,
-     "cum": 2.9,
+     "cum": 0.4,
      "u": 0.5,
      "ev": 84.8
     },
     {
-     "n": 49,
+     "n": 54,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "LeBron James",
      "odd": 8.67,
      "res": "red",
      "pnl": -0.5,
-     "cum": 2.4,
+     "cum": -0.1,
      "u": 0.5,
      "ev": 22.4
     },
     {
-     "n": 50,
+     "n": 55,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Egor Dëmin",
      "odd": 24.4,
      "res": "red",
      "pnl": -0.5,
-     "cum": 1.9,
+     "cum": -0.6,
      "u": 0.5,
      "ev": 132.8
     },
     {
-     "n": 51,
+     "n": 56,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Deni Avdija",
      "odd": 13.98,
      "res": "green",
      "pnl": 6.49,
-     "cum": 8.4,
+     "cum": 5.9,
      "u": 0.5,
      "ev": 60.7
     },
     {
-     "n": 52,
+     "n": 57,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Donovan Clingan",
+     "odd": 8.11,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 5.4,
+     "u": 0.5,
+     "ev": 40.6
+    },
+    {
+     "n": 58,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Trey Murphy III",
      "odd": 6.69,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.9,
+     "cum": 4.9,
      "u": 0.5,
      "ev": 24.0
     },
     {
-     "n": 53,
+     "n": 59,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Day'Ron Sharpe",
+     "odd": 15.81,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 4.4,
+     "u": 0.5,
+     "ev": 14.6
+    },
+    {
+     "n": 60,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Tyrese Maxey",
+     "odd": 11.15,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 3.9,
+     "u": 0.5,
+     "ev": 94.2
+    },
+    {
+     "n": 61,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "De'Andre Hunter",
      "odd": 9.18,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.4,
+     "cum": 3.4,
      "u": 0.5,
      "ev": 56.5
     },
     {
-     "n": 54,
+     "n": 62,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Darius Acuff Jr.",
      "odd": 16.39,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.9,
+     "cum": 2.9,
      "u": 0.5,
      "ev": 32.1
     },
     {
-     "n": 55,
+     "n": 63,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Ja Morant",
+     "odd": 11.14,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 2.4,
+     "u": 0.5,
+     "ev": 27.5
+    },
+    {
+     "n": 64,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Julius Randle",
      "odd": 3.8,
      "res": "green",
      "pnl": 1.4,
-     "cum": 8.29,
+     "cum": 3.79,
      "u": 0.5,
      "ev": 23.8
     },
     {
-     "n": 56,
+     "n": 65,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Toumani Camara",
      "odd": 7.94,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.79,
+     "cum": 3.29,
      "u": 0.5,
      "ev": 49.6
     },
     {
-     "n": 57,
+     "n": 66,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Domantas Sabonis",
+     "odd": 10.08,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 2.79,
+     "u": 0.5,
+     "ev": 48.0
+    },
+    {
+     "n": 67,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Joel Embiid",
+     "odd": 5.73,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 2.29,
+     "u": 0.5,
+     "ev": 23.9
+    },
+    {
+     "n": 68,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Anfernee Simons",
      "odd": 18.92,
      "res": "red",
      "pnl": -0.5,
-     "cum": 7.29,
+     "cum": 1.79,
      "u": 0.5,
      "ev": 84.0
     },
     {
-     "n": 58,
+     "n": 69,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Danny Wolf",
      "odd": 14.2,
      "res": "red",
      "pnl": -0.5,
-     "cum": 6.79,
+     "cum": 1.29,
      "u": 0.5,
      "ev": 65.5
     },
     {
-     "n": 59,
+     "n": 70,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "Maxime Raynaud",
      "odd": 5.38,
      "res": "green",
      "pnl": 2.19,
-     "cum": 8.99,
+     "cum": 3.49,
      "u": 0.5,
      "ev": 44.7
     },
     {
-     "n": 60,
+     "n": 71,
+     "date": "2026-12-30",
+     "datebr": "30/12",
+     "player": "Mikel Brown Jr.",
+     "odd": 6.84,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": 2.99,
+     "u": 0.5,
+     "ev": 87.7
+    },
+    {
+     "n": 72,
      "date": "2026-12-30",
      "datebr": "30/12",
      "player": "VJ Edgecombe",
      "odd": 6.17,
      "res": "red",
      "pnl": -0.5,
-     "cum": 8.49,
+     "cum": 2.49,
      "u": 0.5,
      "ev": 39.2
     }
@@ -19855,10 +20203,10 @@
      "player": "Zach LaVine",
      "odd": 13.03,
      "ev": 101.8,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 6.02,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-29",
@@ -19995,10 +20343,10 @@
      "player": "Donovan Clingan",
      "odd": 7.72,
      "ev": 52.1,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.36,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-29",
@@ -20135,10 +20483,10 @@
      "player": "Domantas Sabonis",
      "odd": 11.49,
      "ev": 29.1,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.25,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-29",
@@ -20175,10 +20523,10 @@
      "player": "Joel Embiid",
      "odd": 17.36,
      "ev": 22.6,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 8.18,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-29",
@@ -20415,10 +20763,10 @@
      "player": "Zach LaVine",
      "odd": 12.03,
      "ev": 101.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.52,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
@@ -20475,10 +20823,10 @@
      "player": "Donovan Clingan",
      "odd": 8.11,
      "ev": 40.6,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.56,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
@@ -20495,20 +20843,20 @@
      "player": "Day'Ron Sharpe",
      "odd": 15.81,
      "ev": 14.6,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 7.41,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
      "player": "Tyrese Maxey",
      "odd": 11.15,
      "ev": 94.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.08,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
@@ -20535,10 +20883,10 @@
      "player": "Ja Morant",
      "odd": 11.14,
      "ev": 27.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.07,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
@@ -20565,20 +20913,20 @@
      "player": "Domantas Sabonis",
      "odd": 10.08,
      "ev": 48.0,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 4.54,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
      "player": "Joel Embiid",
      "odd": 5.73,
      "ev": 23.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 2.37,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
@@ -20685,10 +21033,10 @@
      "player": "Mikel Brown Jr.",
      "odd": 6.84,
      "ev": 87.7,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 2.92,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-30",
