@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T07:53:47",
- "updated_label": "30 Dec 2026 · 07:53",
+ "updated": "2026-12-30T08:04:53",
+ "updated_label": "30 Dec 2026 · 08:04",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 159,
-  "stake": 78.3,
-  "ev_avg": 28.2,
-  "odd_avg": 9.33,
-  "ev_expected": 22.08,
+  "n": 160,
+  "stake": 78.8,
+  "ev_avg": 28.1,
+  "odd_avg": 9.35,
+  "ev_expected": 22.21,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 31,
+  "aguardando": 32,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -63,9 +63,9 @@ window.DADOS = {
    "home_color": "fdb927",
    "tip": "",
    "date": "",
-   "n": 3,
-   "ev_avg": 31.6,
-   "odd_avg": 4.39,
+   "n": 4,
+   "ev_avg": 30.0,
+   "odd_avg": 6.33,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -6343,6 +6343,75 @@ window.DADOS = {
    "rank": 87
   },
   {
+   "id": 160,
+   "player": "Kevin Durant",
+   "game": "26DEC30HOUGSW",
+   "odd": 12.14,
+   "ev": 25.3,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T08:01",
+   "resultado": null,
+   "pg": 5.57,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 60,
+     "ticker": "KXNBAPTS-26DEC30HOUGSW-HOUKDURANT7-20",
+     "player": "Kevin Durant",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 40,
+     "ticker": "KXNBAREB-26DEC30HOUGSW-HOUKDURANT7-6",
+     "player": "Kevin Durant",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 64,
+     "ticker": "KXNBAAST-26DEC30HOUGSW-HOUKDURANT7-4",
+     "player": "Kevin Durant",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 33,
+     "ticker": "KXNBA3PT-26DEC30HOUGSW-HOUKDURANT7-3",
+     "player": "Kevin Durant",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910225",
+   "player_id": "3202",
+   "ok": 0,
+   "min": null,
+   "rank": 88
+  },
+  {
    "id": 94,
    "player": "Zach Edey",
    "game": "26DEC29SASMEM",
@@ -6409,7 +6478,7 @@ window.DADOS = {
    "player_id": "4600663",
    "ok": 2,
    "min": "21",
-   "rank": 88
+   "rank": 89
   },
   {
    "id": 25,
@@ -6478,7 +6547,7 @@ window.DADOS = {
    "player_id": "4066261",
    "ok": 3,
    "min": "36",
-   "rank": 89
+   "rank": 90
   },
   {
    "id": 146,
@@ -6547,7 +6616,7 @@ window.DADOS = {
    "player_id": "4869780",
    "ok": 0,
    "min": null,
-   "rank": 90
+   "rank": 91
   },
   {
    "id": 26,
@@ -6616,7 +6685,7 @@ window.DADOS = {
    "player_id": "4397475",
    "ok": 2,
    "min": "33",
-   "rank": 91
+   "rank": 92
   },
   {
    "id": 105,
@@ -6685,7 +6754,7 @@ window.DADOS = {
    "player_id": "2990992",
    "ok": 3,
    "min": "16",
-   "rank": 92
+   "rank": 93
   },
   {
    "id": 106,
@@ -6754,7 +6823,7 @@ window.DADOS = {
    "player_id": "4871144",
    "ok": 3,
    "min": "38",
-   "rank": 93
+   "rank": 94
   },
   {
    "id": 132,
@@ -6823,7 +6892,7 @@ window.DADOS = {
    "player_id": "3157465",
    "ok": 0,
    "min": null,
-   "rank": 94
+   "rank": 95
   },
   {
    "id": 27,
@@ -6892,7 +6961,7 @@ window.DADOS = {
    "player_id": "5175643",
    "ok": 2,
    "min": "13",
-   "rank": 95
+   "rank": 96
   },
   {
    "id": 52,
@@ -6961,7 +7030,7 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 4,
    "min": "32",
-   "rank": 96
+   "rank": 97
   },
   {
    "id": 74,
@@ -7030,7 +7099,7 @@ window.DADOS = {
    "player_id": "3995",
    "ok": 3,
    "min": "30",
-   "rank": 97
+   "rank": 98
   },
   {
    "id": 107,
@@ -7099,7 +7168,7 @@ window.DADOS = {
    "player_id": "4431679",
    "ok": 1,
    "min": "21",
-   "rank": 98
+   "rank": 99
   },
   {
    "id": 138,
@@ -7168,7 +7237,7 @@ window.DADOS = {
    "player_id": "5104155",
    "ok": 0,
    "min": null,
-   "rank": 99
+   "rank": 100
   },
   {
    "id": 154,
@@ -7237,7 +7306,7 @@ window.DADOS = {
    "player_id": "4066354",
    "ok": 0,
    "min": null,
-   "rank": 100
+   "rank": 101
   },
   {
    "id": 53,
@@ -7306,7 +7375,7 @@ window.DADOS = {
    "player_id": "4278594",
    "ok": 4,
    "min": "24",
-   "rank": 101
+   "rank": 102
   },
   {
    "id": 128,
@@ -7365,7 +7434,7 @@ window.DADOS = {
    "player_id": "4433136",
    "ok": 3,
    "min": "33",
-   "rank": 102
+   "rank": 103
   },
   {
    "id": 48,
@@ -7434,7 +7503,7 @@ window.DADOS = {
    "player_id": "4279888",
    "ok": 1,
    "min": "31",
-   "rank": 103
+   "rank": 104
   },
   {
    "id": 143,
@@ -7503,7 +7572,7 @@ window.DADOS = {
    "player_id": "5203685",
    "ok": 0,
    "min": null,
-   "rank": 104
+   "rank": 105
   },
   {
    "id": 28,
@@ -7572,7 +7641,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 1,
    "min": "34",
-   "rank": 105
+   "rank": 106
   },
   {
    "id": 72,
@@ -7641,7 +7710,7 @@ window.DADOS = {
    "player_id": "4431687",
    "ok": 2,
    "min": "6",
-   "rank": 106
+   "rank": 107
   },
   {
    "id": 29,
@@ -7700,7 +7769,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 1,
    "min": "27",
-   "rank": 107
+   "rank": 108
   },
   {
    "id": 99,
@@ -7759,7 +7828,7 @@ window.DADOS = {
    "player_id": "2991070",
    "ok": 1,
    "min": "21",
-   "rank": 108
+   "rank": 109
   },
   {
    "id": 67,
@@ -7828,7 +7897,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 2,
    "min": "27",
-   "rank": 109
+   "rank": 110
   },
   {
    "id": 113,
@@ -7897,7 +7966,7 @@ window.DADOS = {
    "player_id": "5107173",
    "ok": 3,
    "min": "27",
-   "rank": 110
+   "rank": 111
   },
   {
    "id": 126,
@@ -7966,7 +8035,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 3,
    "min": "28",
-   "rank": 111
+   "rank": 112
   },
   {
    "id": 139,
@@ -8025,7 +8094,7 @@ window.DADOS = {
    "player_id": "4395628",
    "ok": 0,
    "min": null,
-   "rank": 112
+   "rank": 113
   },
   {
    "id": 30,
@@ -8094,7 +8163,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 3,
    "min": "35",
-   "rank": 113
+   "rank": 114
   },
   {
    "id": 31,
@@ -8163,7 +8232,7 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 2,
    "min": "30",
-   "rank": 114
+   "rank": 115
   },
   {
    "id": 32,
@@ -8232,7 +8301,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 1,
    "min": "18",
-   "rank": 115
+   "rank": 116
   },
   {
    "id": 78,
@@ -8301,7 +8370,7 @@ window.DADOS = {
    "player_id": "4065778",
    "ok": 4,
    "min": "31",
-   "rank": 116
+   "rank": 117
   },
   {
    "id": 155,
@@ -8360,7 +8429,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 117
+   "rank": 118
   },
   {
    "id": 33,
@@ -8429,7 +8498,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 3,
    "min": "37",
-   "rank": 118
+   "rank": 119
   },
   {
    "id": 34,
@@ -8498,7 +8567,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 1,
    "min": "23",
-   "rank": 119
+   "rank": 120
   },
   {
    "id": 63,
@@ -8567,7 +8636,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 3,
    "min": "35",
-   "rank": 120
+   "rank": 121
   },
   {
    "id": 95,
@@ -8636,7 +8705,7 @@ window.DADOS = {
    "player_id": "4433083",
    "ok": 2,
    "min": "34",
-   "rank": 121
+   "rank": 122
   },
   {
    "id": 122,
@@ -8705,7 +8774,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 122
+   "rank": 123
   },
   {
    "id": 64,
@@ -8774,7 +8843,7 @@ window.DADOS = {
    "player_id": "3133603",
    "ok": 2,
    "min": "33",
-   "rank": 123
+   "rank": 124
   },
   {
    "id": 54,
@@ -8843,7 +8912,7 @@ window.DADOS = {
    "player_id": "4066320",
    "ok": 1,
    "min": "27",
-   "rank": 124
+   "rank": 125
   },
   {
    "id": 118,
@@ -8912,7 +8981,7 @@ window.DADOS = {
    "player_id": "4065732",
    "ok": 1,
    "min": "30",
-   "rank": 125
+   "rank": 126
   },
   {
    "id": 149,
@@ -8981,7 +9050,7 @@ window.DADOS = {
    "player_id": "5142718",
    "ok": 0,
    "min": null,
-   "rank": 126
+   "rank": 127
   },
   {
    "id": 70,
@@ -9050,7 +9119,7 @@ window.DADOS = {
    "player_id": "4431736",
    "ok": 3,
    "min": "37",
-   "rank": 127
+   "rank": 128
   },
   {
    "id": 62,
@@ -9119,7 +9188,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 2,
    "min": "28",
-   "rank": 128
+   "rank": 129
   },
   {
    "id": 35,
@@ -9188,7 +9257,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 1,
    "min": "22",
-   "rank": 129
+   "rank": 130
   },
   {
    "id": 75,
@@ -9257,7 +9326,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 2,
    "min": "23",
-   "rank": 130
+   "rank": 131
   },
   {
    "id": 79,
@@ -9326,7 +9395,7 @@ window.DADOS = {
    "player_id": "4431679",
    "ok": 0,
    "min": "21",
-   "rank": 131
+   "rank": 132
   },
   {
    "id": 157,
@@ -9395,7 +9464,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 132
+   "rank": 133
   },
   {
    "id": 140,
@@ -9464,7 +9533,7 @@ window.DADOS = {
    "player_id": "5160992",
    "ok": 0,
    "min": null,
-   "rank": 133
+   "rank": 134
   },
   {
    "id": 119,
@@ -9533,7 +9602,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 134
+   "rank": 135
   },
   {
    "id": 77,
@@ -9602,7 +9671,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 135
+   "rank": 136
   },
   {
    "id": 133,
@@ -9661,7 +9730,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 136
+   "rank": 137
   },
   {
    "id": 71,
@@ -9730,7 +9799,7 @@ window.DADOS = {
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 137
+   "rank": 138
   },
   {
    "id": 144,
@@ -9799,7 +9868,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 138
+   "rank": 139
   },
   {
    "id": 36,
@@ -9868,7 +9937,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 139
+   "rank": 140
   },
   {
    "id": 56,
@@ -9937,7 +10006,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 140
+   "rank": 141
   },
   {
    "id": 61,
@@ -10006,7 +10075,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 141
+   "rank": 142
   },
   {
    "id": 68,
@@ -10075,7 +10144,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 142
+   "rank": 143
   },
   {
    "id": 92,
@@ -10144,7 +10213,7 @@ window.DADOS = {
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 143
+   "rank": 144
   },
   {
    "id": 65,
@@ -10213,7 +10282,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 144
+   "rank": 145
   },
   {
    "id": 76,
@@ -10282,7 +10351,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 145
+   "rank": 146
   },
   {
    "id": 108,
@@ -10351,7 +10420,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 146
+   "rank": 147
   },
   {
    "id": 145,
@@ -10420,7 +10489,7 @@ window.DADOS = {
    "player_id": "4278402",
    "ok": 0,
    "min": null,
-   "rank": 147
+   "rank": 148
   },
   {
    "id": 37,
@@ -10479,7 +10548,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 148
+   "rank": 149
   },
   {
    "id": 38,
@@ -10538,7 +10607,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 149
+   "rank": 150
   },
   {
    "id": 80,
@@ -10607,7 +10676,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 150
+   "rank": 151
   },
   {
    "id": 60,
@@ -10676,7 +10745,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 151
+   "rank": 152
   },
   {
    "id": 134,
@@ -10735,7 +10804,7 @@ window.DADOS = {
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 152
+   "rank": 153
   },
   {
    "id": 158,
@@ -10804,7 +10873,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 153
+   "rank": 154
   },
   {
    "id": 97,
@@ -10873,7 +10942,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 154
+   "rank": 155
   },
   {
    "id": 51,
@@ -10942,7 +11011,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 155
+   "rank": 156
   },
   {
    "id": 55,
@@ -11011,7 +11080,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 156
+   "rank": 157
   },
   {
    "id": 57,
@@ -11080,7 +11149,7 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 157
+   "rank": 158
   },
   {
    "id": 159,
@@ -11149,7 +11218,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 158
+   "rank": 159
   },
   {
    "id": 150,
@@ -11218,19 +11287,19 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 159
+   "rank": 160
   }
  ],
  "nosso": {
-  "n": 189,
+  "n": 190,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 34,
+  "abertos": 35,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.54,
+  "odd_avg": 8.56,
   "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
@@ -11270,8 +11339,8 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 8.67,
-    "ev_avg": 28.2,
+    "odd_avg": 8.72,
+    "ev_avg": 28.1,
     "cum": -7.72
    }
   ],
@@ -15026,6 +15095,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.2,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Kevin Durant",
+    "odd": 12.14,
+    "ev": 25.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.57,
     "pl": null
    }
   ]
