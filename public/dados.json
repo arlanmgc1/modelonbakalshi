@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T07:43:55",
- "updated_label": "30 Dec 2026 · 07:43",
+ "updated": "2026-12-30T07:53:47",
+ "updated_label": "30 Dec 2026 · 07:53",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 158,
-  "stake": 77.8,
+  "n": 159,
+  "stake": 78.3,
   "ev_avg": 28.2,
-  "odd_avg": 9.37,
-  "ev_expected": 21.98,
+  "odd_avg": 9.33,
+  "ev_expected": 22.08,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 30,
+  "aguardando": 31,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -63,9 +63,9 @@
    "home_color": "fdb927",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 37.3,
-   "odd_avg": 4.88,
+   "n": 3,
+   "ev_avg": 31.6,
+   "odd_avg": 4.39,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -11083,6 +11083,75 @@
    "rank": 157
   },
   {
+   "id": 159,
+   "player": "Brandon Williams",
+   "game": "26DEC30HOUGSW",
+   "odd": 3.39,
+   "ev": 20.1,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-30T07:51",
+   "resultado": null,
+   "pg": 1.2,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 71,
+     "ticker": "KXNBAPTS-26DEC30HOUGSW-GSWBWILLIAMS10-10",
+     "player": "Brandon Williams",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 68,
+     "ticker": "KXNBAREB-26DEC30HOUGSW-GSWBWILLIAMS10-2",
+     "player": "Brandon Williams",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 79,
+     "ticker": "KXNBAAST-26DEC30HOUGSW-GSWBWILLIAMS10-2",
+     "player": "Brandon Williams",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 64,
+     "ticker": "KXNBASTL-26DEC30HOUGSW-GSWBWILLIAMS10-1",
+     "player": "Brandon Williams",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910225",
+   "player_id": "4397040",
+   "ok": 0,
+   "min": null,
+   "rank": 158
+  },
+  {
    "id": 150,
    "player": "Jaren Jackson Jr.",
    "game": "26DEC30NYKUTA",
@@ -11149,19 +11218,19 @@
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 158
+   "rank": 159
   }
  ],
  "nosso": {
-  "n": 188,
+  "n": 189,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 33,
+  "abertos": 34,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.57,
+  "odd_avg": 8.54,
   "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
@@ -11201,8 +11270,8 @@
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 8.76,
-    "ev_avg": 28.3,
+    "odd_avg": 8.67,
+    "ev_avg": 28.2,
     "cum": -7.72
    }
   ],
@@ -14947,6 +15016,16 @@
     "res": null,
     "unidade": 0.5,
     "pg": 4.74,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Brandon Williams",
+    "odd": 3.39,
+    "ev": 20.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.2,
     "pl": null
    }
   ]
