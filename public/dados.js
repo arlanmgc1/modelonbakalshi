@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T12:14:16",
- "updated_label": "30 Dec 2026 · 12:14",
+ "updated": "2026-12-30T12:24:19",
+ "updated_label": "30 Dec 2026 · 12:24",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -15986,11 +15986,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 57,
-   "stake": 28.5,
-   "ev_avg": 45.8,
-   "odd_avg": 12.52,
-   "ev_expected": 13.06,
+   "n": 58,
+   "stake": 29.0,
+   "ev_avg": 45.4,
+   "odd_avg": 12.55,
+   "ev_expected": 13.15,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -15998,7 +15998,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 25,
+   "aguardando": 26,
    "data": "2026-12-30"
   },
   "games": [
@@ -16124,9 +16124,9 @@ window.DADOS = {
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 4,
-    "ev_avg": 20.7,
-    "odd_avg": 16.11,
+    "n": 5,
+    "ev_avg": 20.3,
+    "odd_avg": 15.69,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -19443,6 +19443,79 @@ window.DADOS = {
     "rank": 44
    },
    {
+    "id": 58,
+    "player": "Collin Gillespie",
+    "game": "26DEC30PHIPHX",
+    "odd": 14.03,
+    "ev": 18.7,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T12:23",
+    "resultado": null,
+    "pg": 6.51,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 26,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXCGILLESPIE12-15",
+      "player": "Collin Gillespie",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 22
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 81,
+      "ticker": "KXNBAREB-26DEC30PHIPHX-PHXCGILLESPIE12-2",
+      "player": "Collin Gillespie",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 75
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 85,
+      "ticker": "KXNBAAST-26DEC30PHIPHX-PHXCGILLESPIE12-2",
+      "player": "Collin Gillespie",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 27,
+      "ticker": "KXNBASTL-26DEC30PHIPHX-PHXCGILLESPIE12-2",
+      "player": "Collin Gillespie",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 43
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910223",
+    "player_id": "4278585",
+    "ok": 0,
+    "min": null,
+    "rank": 45
+   },
+   {
     "id": 49,
     "player": "Baylor Scheierman",
     "game": "26DEC30BOSCHI",
@@ -19513,7 +19586,7 @@ window.DADOS = {
     "player_id": "4593841",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 20,
@@ -19586,7 +19659,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 2,
     "min": "33",
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 55,
@@ -19659,7 +19732,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 33,
@@ -19732,7 +19805,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 11,
@@ -19805,7 +19878,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 2,
     "min": "29",
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 34,
@@ -19878,7 +19951,7 @@ window.DADOS = {
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 57,
@@ -19951,7 +20024,7 @@ window.DADOS = {
     "player_id": "3078576",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 35,
@@ -20024,7 +20097,7 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 50,
@@ -20097,7 +20170,7 @@ window.DADOS = {
     "player_id": "4709138",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 42,
@@ -20170,7 +20243,7 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 52,
@@ -20243,7 +20316,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 54,
@@ -20316,7 +20389,7 @@ window.DADOS = {
     "player_id": "2595516",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 56,
@@ -20389,20 +20462,20 @@ window.DADOS = {
     "player_id": "4873138",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    }
   ],
   "modelo": {
-   "n": 114,
+   "n": 115,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 25,
+   "abertos": 26,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.6,
-   "ev_avg": 60.0,
+   "odd_avg": 12.61,
+   "ev_avg": 59.7,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -20428,8 +20501,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.52,
-     "ev_avg": 45.8,
+     "odd_avg": 12.55,
+     "ev_avg": 45.4,
      "cum": -6.02
     }
    ],
@@ -22642,6 +22715,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 7.06,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Collin Gillespie",
+     "odd": 14.03,
+     "ev": 18.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 6.51,
      "pl": null
     }
    ],
