@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T05:21:50",
- "updated_label": "30 Dec 2026 · 05:21",
+ "updated": "2026-12-30T05:31:36",
+ "updated_label": "30 Dec 2026 · 05:31",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 130,
-  "stake": 63.8,
-  "ev_avg": 28.4,
-  "odd_avg": 9.6,
-  "ev_expected": 18.15,
+  "n": 133,
+  "stake": 65.3,
+  "ev_avg": 28.3,
+  "odd_avg": 9.62,
+  "ev_expected": 18.52,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,10 +18,37 @@
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 2,
+  "aguardando": 5,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
+  {
+   "key": "26DEC30NOPDET",
+   "slug": "",
+   "short": "NOP @ DET",
+   "away": "New Orleans Pelicans",
+   "home": "Detroit Pistons",
+   "away_abbr": "NOP",
+   "home_abbr": "DET",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+   "away_color": "0a2240",
+   "home_color": "1d428a",
+   "tip": "",
+   "date": "",
+   "n": 3,
+   "ev_avg": 25.0,
+   "odd_avg": 10.7,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220"
+  },
   {
    "key": "26DEC30NYKUTA",
    "slug": "",
@@ -3400,6 +3427,75 @@
    "rank": 45
   },
   {
+   "id": 131,
+   "player": "Isaiah Joe",
+   "game": "26DEC30NOPDET",
+   "odd": 19.25,
+   "ev": 29.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T05:30",
+   "resultado": null,
+   "pg": 9.12,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-26DEC30NOPDET-DETIJOESF-20",
+     "player": "Isaiah Joe",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 81,
+     "ticker": "KXNBAREB-26DEC30NOPDET-DETIJOESF-2",
+     "player": "Isaiah Joe",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-26DEC30NOPDET-DETIJOESF-6",
+     "player": "Isaiah Joe",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 62,
+     "ticker": "KXNBA3PT-26DEC30NOPDET-DETIJOESF-3",
+     "player": "Isaiah Joe",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220",
+   "player_id": "4395702",
+   "ok": 0,
+   "min": null,
+   "rank": 46
+  },
+  {
    "id": 129,
    "player": "Jabari Smith Jr.",
    "game": "26DEC29HOULAL",
@@ -3466,7 +3562,7 @@
    "player_id": "4432639",
    "ok": 1,
    "min": "33",
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 96,
@@ -3535,7 +3631,7 @@
    "player_id": "4278073",
    "ok": 2,
    "min": "35",
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 17,
@@ -3604,7 +3700,7 @@
    "player_id": "6475",
    "ok": 2,
    "min": "26",
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 102,
@@ -3673,7 +3769,7 @@
    "player_id": "4683021",
    "ok": 4,
    "min": "36",
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 18,
@@ -3742,7 +3838,7 @@
    "player_id": "4432165",
    "ok": 0,
    "min": "32",
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 19,
@@ -3811,7 +3907,7 @@
    "player_id": "5142620",
    "ok": 2,
    "min": "30",
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 44,
@@ -3880,7 +3976,7 @@
    "player_id": "4683778",
    "ok": 2,
    "min": "32",
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 85,
@@ -3939,7 +4035,7 @@
    "player_id": "5149077",
    "ok": 1,
    "min": "30",
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 125,
@@ -4008,7 +4104,7 @@
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 20,
@@ -4077,7 +4173,7 @@
    "player_id": "4871145",
    "ok": 4,
    "min": "30",
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 103,
@@ -4146,7 +4242,7 @@
    "player_id": "5142620",
    "ok": 1,
    "min": "30",
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 45,
@@ -4215,7 +4311,7 @@
    "player_id": "3064290",
    "ok": 3,
    "min": "29",
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 46,
@@ -4284,7 +4380,7 @@
    "player_id": "6478",
    "ok": 2,
    "min": "25",
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 86,
@@ -4353,7 +4449,7 @@
    "player_id": "4395630",
    "ok": 1,
    "min": "29",
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 21,
@@ -4422,7 +4518,7 @@
    "player_id": "4395712",
    "ok": 1,
    "min": "33",
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 93,
@@ -4491,7 +4587,7 @@
    "player_id": "4702382",
    "ok": 3,
    "min": "35",
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 130,
@@ -4560,7 +4656,7 @@
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 22,
@@ -4629,7 +4725,7 @@
    "player_id": "6606",
    "ok": 3,
    "min": "26",
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 89,
@@ -4688,7 +4784,7 @@
    "player_id": "4277847",
    "ok": 0,
    "min": "28",
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 87,
@@ -4747,7 +4843,7 @@
    "player_id": "5254165",
    "ok": 1,
    "min": "29",
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 23,
@@ -4816,7 +4912,7 @@
    "player_id": "4433287",
    "ok": 2,
    "min": "26",
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 104,
@@ -4885,7 +4981,7 @@
    "player_id": "5101761",
    "ok": 0,
    "min": "28",
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 116,
@@ -4954,7 +5050,7 @@
    "player_id": "3995",
    "ok": 2,
    "min": "30",
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 24,
@@ -5023,7 +5119,7 @@
    "player_id": "5037871",
    "ok": 2,
    "min": "33",
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 47,
@@ -5092,7 +5188,7 @@
    "player_id": "5241364",
    "ok": 2,
    "min": "24",
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 127,
@@ -5151,7 +5247,7 @@
    "player_id": "4898371",
    "ok": 3,
    "min": "22",
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 117,
@@ -5210,7 +5306,7 @@
    "player_id": "3155942",
    "ok": 0,
    "min": "20",
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 124,
@@ -5279,7 +5375,7 @@
    "player_id": "4592691",
    "ok": 3,
    "min": "18",
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 90,
@@ -5338,7 +5434,7 @@
    "player_id": "4278067",
    "ok": 2,
    "min": "27",
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 91,
@@ -5407,7 +5503,7 @@
    "player_id": "3135045",
    "ok": 3,
    "min": "26",
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 94,
@@ -5476,7 +5572,7 @@
    "player_id": "4600663",
    "ok": 2,
    "min": "21",
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 25,
@@ -5545,7 +5641,7 @@
    "player_id": "4066261",
    "ok": 3,
    "min": "36",
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 26,
@@ -5614,7 +5710,7 @@
    "player_id": "4397475",
    "ok": 2,
    "min": "33",
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 105,
@@ -5683,7 +5779,7 @@
    "player_id": "2990992",
    "ok": 3,
    "min": "16",
-   "rank": 79
+   "rank": 80
   },
   {
    "id": 106,
@@ -5752,7 +5848,76 @@
    "player_id": "4871144",
    "ok": 3,
    "min": "38",
-   "rank": 80
+   "rank": 81
+  },
+  {
+   "id": 132,
+   "player": "Duncan Robinson",
+   "game": "26DEC30NOPDET",
+   "odd": 9.05,
+   "ev": 24.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T05:30",
+   "resultado": null,
+   "pg": 4.02,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 51,
+     "ticker": "KXNBAPTS-26DEC30NOPDET-DETDROBINSON55-15",
+     "player": "Duncan Robinson",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 30,
+     "ticker": "KXNBAREB-26DEC30NOPDET-DETDROBINSON55-4",
+     "player": "Duncan Robinson",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 79,
+     "ticker": "KXNBAAST-26DEC30NOPDET-DETDROBINSON55-2",
+     "player": "Duncan Robinson",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 63,
+     "ticker": "KXNBA3PT-26DEC30NOPDET-DETDROBINSON55-3",
+     "player": "Duncan Robinson",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220",
+   "player_id": "3157465",
+   "ok": 0,
+   "min": null,
+   "rank": 82
   },
   {
    "id": 27,
@@ -5821,7 +5986,7 @@
    "player_id": "5175643",
    "ok": 2,
    "min": "13",
-   "rank": 81
+   "rank": 83
   },
   {
    "id": 52,
@@ -5890,7 +6055,7 @@
    "player_id": "4593125",
    "ok": 4,
    "min": "32",
-   "rank": 82
+   "rank": 84
   },
   {
    "id": 74,
@@ -5959,7 +6124,7 @@
    "player_id": "3995",
    "ok": 3,
    "min": "30",
-   "rank": 83
+   "rank": 85
   },
   {
    "id": 107,
@@ -6028,7 +6193,7 @@
    "player_id": "4431679",
    "ok": 1,
    "min": "21",
-   "rank": 84
+   "rank": 86
   },
   {
    "id": 53,
@@ -6097,7 +6262,7 @@
    "player_id": "4278594",
    "ok": 4,
    "min": "24",
-   "rank": 85
+   "rank": 87
   },
   {
    "id": 128,
@@ -6156,7 +6321,7 @@
    "player_id": "4433136",
    "ok": 3,
    "min": "33",
-   "rank": 86
+   "rank": 88
   },
   {
    "id": 48,
@@ -6225,7 +6390,7 @@
    "player_id": "4279888",
    "ok": 1,
    "min": "31",
-   "rank": 87
+   "rank": 89
   },
   {
    "id": 28,
@@ -6294,7 +6459,7 @@
    "player_id": "3032977",
    "ok": 1,
    "min": "34",
-   "rank": 88
+   "rank": 90
   },
   {
    "id": 72,
@@ -6363,7 +6528,7 @@
    "player_id": "4431687",
    "ok": 2,
    "min": "6",
-   "rank": 89
+   "rank": 91
   },
   {
    "id": 29,
@@ -6422,7 +6587,7 @@
    "player_id": "4873153",
    "ok": 1,
    "min": "27",
-   "rank": 90
+   "rank": 92
   },
   {
    "id": 99,
@@ -6481,7 +6646,7 @@
    "player_id": "2991070",
    "ok": 1,
    "min": "21",
-   "rank": 91
+   "rank": 93
   },
   {
    "id": 67,
@@ -6550,7 +6715,7 @@
    "player_id": "5211175",
    "ok": 2,
    "min": "27",
-   "rank": 92
+   "rank": 94
   },
   {
    "id": 113,
@@ -6619,7 +6784,7 @@
    "player_id": "5107173",
    "ok": 3,
    "min": "27",
-   "rank": 93
+   "rank": 95
   },
   {
    "id": 126,
@@ -6688,7 +6853,7 @@
    "player_id": "3059318",
    "ok": 3,
    "min": "28",
-   "rank": 94
+   "rank": 96
   },
   {
    "id": 30,
@@ -6757,7 +6922,7 @@
    "player_id": "3945274",
    "ok": 3,
    "min": "35",
-   "rank": 95
+   "rank": 97
   },
   {
    "id": 31,
@@ -6826,7 +6991,7 @@
    "player_id": "4712849",
    "ok": 2,
    "min": "30",
-   "rank": 96
+   "rank": 98
   },
   {
    "id": 32,
@@ -6895,7 +7060,7 @@
    "player_id": "2490149",
    "ok": 1,
    "min": "18",
-   "rank": 97
+   "rank": 99
   },
   {
    "id": 78,
@@ -6964,7 +7129,7 @@
    "player_id": "4065778",
    "ok": 4,
    "min": "31",
-   "rank": 98
+   "rank": 100
   },
   {
    "id": 33,
@@ -7033,7 +7198,7 @@
    "player_id": "4684740",
    "ok": 3,
    "min": "37",
-   "rank": 99
+   "rank": 101
   },
   {
    "id": 34,
@@ -7102,7 +7267,7 @@
    "player_id": "3133626",
    "ok": 1,
    "min": "23",
-   "rank": 100
+   "rank": 102
   },
   {
    "id": 63,
@@ -7171,7 +7336,7 @@
    "player_id": "3064514",
    "ok": 3,
    "min": "35",
-   "rank": 101
+   "rank": 103
   },
   {
    "id": 95,
@@ -7240,7 +7405,7 @@
    "player_id": "4433083",
    "ok": 2,
    "min": "34",
-   "rank": 102
+   "rank": 104
   },
   {
    "id": 122,
@@ -7309,7 +7474,7 @@
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 103
+   "rank": 105
   },
   {
    "id": 64,
@@ -7378,7 +7543,7 @@
    "player_id": "3133603",
    "ok": 2,
    "min": "33",
-   "rank": 104
+   "rank": 106
   },
   {
    "id": 54,
@@ -7447,7 +7612,7 @@
    "player_id": "4066320",
    "ok": 1,
    "min": "27",
-   "rank": 105
+   "rank": 107
   },
   {
    "id": 118,
@@ -7516,7 +7681,7 @@
    "player_id": "4065732",
    "ok": 1,
    "min": "30",
-   "rank": 106
+   "rank": 108
   },
   {
    "id": 70,
@@ -7585,7 +7750,7 @@
    "player_id": "4431736",
    "ok": 3,
    "min": "37",
-   "rank": 107
+   "rank": 109
   },
   {
    "id": 62,
@@ -7654,7 +7819,7 @@
    "player_id": "3059318",
    "ok": 2,
    "min": "28",
-   "rank": 108
+   "rank": 110
   },
   {
    "id": 35,
@@ -7723,7 +7888,7 @@
    "player_id": "4432822",
    "ok": 1,
    "min": "22",
-   "rank": 109
+   "rank": 111
   },
   {
    "id": 75,
@@ -7792,7 +7957,7 @@
    "player_id": "4997526",
    "ok": 2,
    "min": "23",
-   "rank": 110
+   "rank": 112
   },
   {
    "id": 79,
@@ -7861,7 +8026,7 @@
    "player_id": "4431679",
    "ok": 0,
    "min": "21",
-   "rank": 111
+   "rank": 113
   },
   {
    "id": 119,
@@ -7930,7 +8095,7 @@
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 112
+   "rank": 114
   },
   {
    "id": 77,
@@ -7999,7 +8164,66 @@
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 113
+   "rank": 115
+  },
+  {
+   "id": 133,
+   "player": "Ausar Thompson",
+   "game": "26DEC30NOPDET",
+   "odd": 3.79,
+   "ev": 21.4,
+   "n": 3,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T05:30",
+   "resultado": null,
+   "pg": 1.39,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 73,
+     "ticker": "KXNBAPTS-26DEC30NOPDET-DETATHOMPSON9-10",
+     "player": "Ausar Thompson",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-26DEC30NOPDET-DETATHOMPSON9-8",
+     "player": "Ausar Thompson",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 50,
+     "ticker": "KXNBAAST-26DEC30NOPDET-DETATHOMPSON9-6",
+     "player": "Ausar Thompson",
+     "need": 6,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220",
+   "player_id": "4684742",
+   "ok": 0,
+   "min": null,
+   "rank": 116
   },
   {
    "id": 71,
@@ -8068,7 +8292,7 @@
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 114
+   "rank": 117
   },
   {
    "id": 36,
@@ -8137,7 +8361,7 @@
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 115
+   "rank": 118
   },
   {
    "id": 56,
@@ -8206,7 +8430,7 @@
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 116
+   "rank": 119
   },
   {
    "id": 61,
@@ -8275,7 +8499,7 @@
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 117
+   "rank": 120
   },
   {
    "id": 68,
@@ -8344,7 +8568,7 @@
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 118
+   "rank": 121
   },
   {
    "id": 92,
@@ -8413,7 +8637,7 @@
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 119
+   "rank": 122
   },
   {
    "id": 65,
@@ -8482,7 +8706,7 @@
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 120
+   "rank": 123
   },
   {
    "id": 76,
@@ -8551,7 +8775,7 @@
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 121
+   "rank": 124
   },
   {
    "id": 108,
@@ -8620,7 +8844,7 @@
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 122
+   "rank": 125
   },
   {
    "id": 37,
@@ -8679,7 +8903,7 @@
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 123
+   "rank": 126
   },
   {
    "id": 38,
@@ -8738,7 +8962,7 @@
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 124
+   "rank": 127
   },
   {
    "id": 80,
@@ -8807,7 +9031,7 @@
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 125
+   "rank": 128
   },
   {
    "id": 60,
@@ -8876,7 +9100,7 @@
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 126
+   "rank": 129
   },
   {
    "id": 97,
@@ -8945,7 +9169,7 @@
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 127
+   "rank": 130
   },
   {
    "id": 51,
@@ -9014,7 +9238,7 @@
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 128
+   "rank": 131
   },
   {
    "id": 55,
@@ -9083,7 +9307,7 @@
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 129
+   "rank": 132
   },
   {
    "id": 57,
@@ -9152,20 +9376,20 @@
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 130
+   "rank": 133
   }
  ],
  "nosso": {
-  "n": 160,
+  "n": 163,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 5,
+  "abertos": 8,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.61,
-  "ev_avg": 27.8,
+  "odd_avg": 8.65,
+  "ev_avg": 27.7,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
   "hist": [
@@ -9204,8 +9428,8 @@
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 9.16,
-    "ev_avg": 29.2,
+    "odd_avg": 9.3,
+    "ev_avg": 28.8,
     "cum": -7.72
    }
   ],
@@ -12671,6 +12895,36 @@
     "unidade": 0.5,
     "pg": 7.09,
     "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Isaiah Joe",
+    "odd": 19.25,
+    "ev": 29.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 9.12,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Duncan Robinson",
+    "odd": 9.05,
+    "ev": 24.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.02,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Ausar Thompson",
+    "odd": 3.79,
+    "ev": 21.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.39,
+    "pl": null
    }
   ]
  },
@@ -12682,11 +12936,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 33,
-   "stake": 16.5,
-   "ev_avg": 57.6,
-   "odd_avg": 11.25,
-   "ev_expected": 9.5,
+   "n": 35,
+   "stake": 17.5,
+   "ev_avg": 55.1,
+   "odd_avg": 11.07,
+   "ev_expected": 9.64,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -12694,10 +12948,37 @@
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 1,
+   "aguardando": 3,
    "data": "2026-12-30"
   },
   "games": [
+   {
+    "key": "26DEC30NOPDET",
+    "slug": "",
+    "short": "NOP @ DET",
+    "away": "New Orleans Pelicans",
+    "home": "Detroit Pistons",
+    "away_abbr": "NOP",
+    "home_abbr": "DET",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "away_color": "0a2240",
+    "home_color": "1d428a",
+    "tip": "",
+    "date": "",
+    "n": 2,
+    "ev_avg": 14.1,
+    "odd_avg": 8.11,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220"
+   },
    {
     "key": "26DEC30NYKUTA",
     "slug": "",
@@ -15210,19 +15491,165 @@
     "ok": 2,
     "min": "29",
     "rank": 33
+   },
+   {
+    "id": 34,
+    "player": "Duncan Robinson",
+    "game": "26DEC30NOPDET",
+    "odd": 7.54,
+    "ev": 14.5,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2026-12-30T05:31",
+    "resultado": null,
+    "pg": 3.27,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 81,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-DETDROBINSON55-10",
+      "player": "Duncan Robinson",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 82
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 73,
+      "ticker": "KXNBAREB-26DEC30NOPDET-DETDROBINSON55-2",
+      "player": "Duncan Robinson",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 66
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 75,
+      "ticker": "KXNBAAST-26DEC30NOPDET-DETDROBINSON55-2",
+      "player": "Duncan Robinson",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     },
+     {
+      "stat": "3PT",
+      "line": "5+ 3pt",
+      "ask": 23,
+      "ticker": "KXNBA3PT-26DEC30NOPDET-DETDROBINSON55-5",
+      "player": "Duncan Robinson",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 28
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "3157465",
+    "ok": 0,
+    "min": null,
+    "rank": 34
+   },
+   {
+    "id": 35,
+    "player": "Daniss Jenkins",
+    "game": "26DEC30NOPDET",
+    "odd": 8.68,
+    "ev": 13.7,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T05:31",
+    "resultado": null,
+    "pg": 3.84,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 27,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-DETDJENKINS24-20",
+      "player": "Daniss Jenkins",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 33
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 47,
+      "ticker": "KXNBAREB-26DEC30NOPDET-DETDJENKINS24-4",
+      "player": "Daniss Jenkins",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 46
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 75,
+      "ticker": "KXNBAAST-26DEC30NOPDET-DETDJENKINS24-4",
+      "player": "Daniss Jenkins",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 72
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 89,
+      "ticker": "KXNBA3PT-26DEC30NOPDET-DETDJENKINS24-1",
+      "player": "Daniss Jenkins",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 87
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "5107199",
+    "ok": 0,
+    "min": null,
+    "rank": 35
    }
   ],
   "modelo": {
-   "n": 90,
+   "n": 92,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 1,
+   "abertos": 3,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.15,
-   "ev_avg": 68.1,
+   "odd_avg": 12.06,
+   "ev_avg": 67.0,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -15248,8 +15675,8 @@
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 11.25,
-     "ev_avg": 57.6,
+     "odd_avg": 11.07,
+     "ev_avg": 55.1,
      "cum": -6.02
     }
    ],
@@ -17222,6 +17649,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 1.75,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Duncan Robinson",
+     "odd": 7.54,
+     "ev": 14.5,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.27,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Daniss Jenkins",
+     "odd": 8.68,
+     "ev": 13.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.84,
      "pl": null
     }
    ],
