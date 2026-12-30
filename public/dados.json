@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T08:34:11",
- "updated_label": "30 Dec 2026 · 08:34",
+ "updated": "2026-12-30T08:44:36",
+ "updated_label": "30 Dec 2026 · 08:44",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -15196,11 +15196,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 52,
-   "stake": 26.0,
-   "ev_avg": 48.5,
-   "odd_avg": 12.16,
-   "ev_expected": 12.61,
+   "n": 54,
+   "stake": 27.0,
+   "ev_avg": 47.6,
+   "odd_avg": 12.43,
+   "ev_expected": 12.86,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -15208,7 +15208,7 @@
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 20,
+   "aguardando": 22,
    "data": "2026-12-30"
   },
   "games": [
@@ -15226,9 +15226,9 @@
     "home_color": "ce1141",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 31.9,
-    "odd_avg": 18.56,
+    "n": 4,
+    "ev_avg": 26.7,
+    "odd_avg": 19.29,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -15334,9 +15334,9 @@
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 14.5,
-    "odd_avg": 15.75,
+    "n": 4,
+    "ev_avg": 20.7,
+    "odd_avg": 16.11,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -17215,6 +17215,79 @@
     "rank": 24
    },
    {
+    "id": 53,
+    "player": "Jaylen Brown",
+    "game": "26DEC30PHIPHX",
+    "odd": 17.2,
+    "ev": 39.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T08:43",
+    "resultado": null,
+    "pg": 8.1,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 82,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-15",
+      "player": "Jaylen Brown",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 27,
+      "ticker": "KXNBAREB-26DEC30PHIPHX-PHIJBROWN7-8",
+      "player": "Jaylen Brown",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 31
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 88,
+      "ticker": "KXNBAAST-26DEC30PHIPHX-PHIJBROWN7-2",
+      "player": "Jaylen Brown",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 84
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 20,
+      "ticker": "KXNBA3PT-26DEC30PHIPHX-PHIJBROWN7-3",
+      "player": "Jaylen Brown",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 28
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910223",
+    "player_id": "3917376",
+    "ok": 0,
+    "min": null,
+    "rank": 25
+   },
+   {
     "id": 32,
     "player": "VJ Edgecombe",
     "game": "26DEC29PHISAC",
@@ -17274,7 +17347,7 @@
     "player_id": "5124612",
     "ok": 2,
     "min": "30",
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 38,
@@ -17347,7 +17420,7 @@
     "player_id": "4277905",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 39,
@@ -17420,7 +17493,7 @@
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 5,
@@ -17493,7 +17566,7 @@
     "player_id": "4433136",
     "ok": 3,
     "min": "33",
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 28,
@@ -17566,7 +17639,7 @@
     "player_id": "2991230",
     "ok": 2,
     "min": "30",
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 29,
@@ -17639,7 +17712,7 @@
     "player_id": "3202",
     "ok": 1,
     "min": "33",
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 14,
@@ -17712,7 +17785,7 @@
     "player_id": "5142620",
     "ok": 2,
     "min": "30",
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 51,
@@ -17785,7 +17858,7 @@
     "player_id": "4433621",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 48,
@@ -17858,7 +17931,7 @@
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 15,
@@ -17931,7 +18004,7 @@
     "player_id": "4279888",
     "ok": 1,
     "min": "31",
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 45,
@@ -18004,7 +18077,7 @@
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 24,
@@ -18077,7 +18150,7 @@
     "player_id": "4066457",
     "ok": 2,
     "min": "35",
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 10,
@@ -18150,7 +18223,7 @@
     "player_id": "4397688",
     "ok": 2,
     "min": "29",
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 19,
@@ -18223,7 +18296,7 @@
     "player_id": "3059318",
     "ok": 2,
     "min": "28",
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 16,
@@ -18285,7 +18358,7 @@
     "player_id": "3064514",
     "ok": 3,
     "min": "35",
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 31,
@@ -18358,7 +18431,7 @@
     "player_id": "2990992",
     "ok": 2,
     "min": "16",
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 6,
@@ -18431,7 +18504,7 @@
     "player_id": "1966",
     "ok": 3,
     "min": "23",
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 40,
@@ -18504,7 +18577,7 @@
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 41,
@@ -18577,7 +18650,7 @@
     "player_id": "4278402",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 49,
@@ -18650,7 +18723,7 @@
     "player_id": "4593841",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 20,
@@ -18723,7 +18796,7 @@
     "player_id": "4432639",
     "ok": 2,
     "min": "33",
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 33,
@@ -18796,7 +18869,7 @@
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 11,
@@ -18869,7 +18942,7 @@
     "player_id": "4432194",
     "ok": 2,
     "min": "29",
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 34,
@@ -18942,7 +19015,7 @@
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 35,
@@ -19015,7 +19088,7 @@
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 50,
@@ -19088,7 +19161,7 @@
     "player_id": "4709138",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 42,
@@ -19161,7 +19234,7 @@
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 52,
@@ -19234,20 +19307,93 @@
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
+   },
+   {
+    "id": 54,
+    "player": "Norman Powell",
+    "game": "26DEC30BOSCHI",
+    "odd": 21.45,
+    "ev": 11.1,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T08:43",
+    "resultado": null,
+    "pg": 10.23,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "25+ pts",
+      "ask": 26,
+      "ticker": "KXNBAPTS-26DEC30BOSCHI-CHINPOWELL24-25",
+      "player": "Norman Powell",
+      "need": 25,
+      "got": null,
+      "met": false,
+      "pm": 27
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 72,
+      "ticker": "KXNBAREB-26DEC30BOSCHI-CHINPOWELL24-2",
+      "player": "Norman Powell",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 66
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 61,
+      "ticker": "KXNBAAST-26DEC30BOSCHI-CHINPOWELL24-2",
+      "player": "Norman Powell",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 63
+     },
+     {
+      "stat": "3PT",
+      "line": "4+ 3pt",
+      "ask": 23,
+      "ticker": "KXNBA3PT-26DEC30BOSCHI-CHINPOWELL24-4",
+      "player": "Norman Powell",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 27
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910222",
+    "player_id": "2595516",
+    "ok": 0,
+    "min": null,
+    "rank": 54
    }
   ],
   "modelo": {
-   "n": 109,
+   "n": 111,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 20,
+   "abertos": 22,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.43,
-   "ev_avg": 62.0,
+   "odd_avg": 12.55,
+   "ev_avg": 61.3,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -19273,8 +19419,8 @@
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.16,
-     "ev_avg": 48.5,
+     "odd_avg": 12.43,
+     "ev_avg": 47.6,
      "cum": -6.02
     }
    ],
@@ -21437,6 +21583,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 2.72,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Jaylen Brown",
+     "odd": 17.2,
+     "ev": 39.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 8.1,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Norman Powell",
+     "odd": 21.45,
+     "ev": 11.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 10.23,
      "pl": null
     }
    ],
