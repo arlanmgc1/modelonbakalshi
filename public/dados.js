@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T16:34:59",
- "updated_label": "30 Dec 2026 · 16:34",
+ "updated": "2026-12-30T16:45:05",
+ "updated_label": "30 Dec 2026 · 16:45",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -16529,11 +16529,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 62,
-   "stake": 31.0,
-   "ev_avg": 44.4,
-   "odd_avg": 12.43,
-   "ev_expected": 13.77,
+   "n": 63,
+   "stake": 31.5,
+   "ev_avg": 43.9,
+   "odd_avg": 12.37,
+   "ev_expected": 13.83,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -16541,7 +16541,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 30,
+   "aguardando": 31,
    "data": "2026-12-30"
   },
   "games": [
@@ -16640,9 +16640,9 @@ window.DADOS = {
     "home_color": "4e008e",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 31.2,
-    "odd_avg": 11.81,
+    "n": 7,
+    "ev_avg": 28.5,
+    "odd_avg": 11.36,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -20997,6 +20997,79 @@ window.DADOS = {
     "rank": 58
    },
    {
+    "id": 63,
+    "player": "OG Anunoby",
+    "game": "26DEC30NYKUTA",
+    "odd": 8.66,
+    "ev": 12.5,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2026-12-30T16:43",
+    "resultado": null,
+    "pg": 3.83,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 83,
+      "ticker": "KXNBAPTS-26DEC30NYKUTA-NYKOANUNOBY8-10",
+      "player": "OG Anunoby",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 86
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 73,
+      "ticker": "KXNBAREB-26DEC30NYKUTA-NYKOANUNOBY8-4",
+      "player": "OG Anunoby",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 74
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 61,
+      "ticker": "KXNBAAST-26DEC30NYKUTA-NYKOANUNOBY8-2",
+      "player": "OG Anunoby",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "BLK",
+      "line": "2+ blk",
+      "ask": 23,
+      "ticker": "KXNBABLK-26DEC30NYKUTA-NYKOANUNOBY8-2",
+      "player": "OG Anunoby",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 26
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910224",
+    "player_id": "3934719",
+    "ok": 0,
+    "min": null,
+    "rank": 59
+   },
+   {
     "id": 60,
     "player": "Neemias Queta",
     "game": "26DEC30BOSCHI",
@@ -21067,7 +21140,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 59
+    "rank": 60
    },
    {
     "id": 52,
@@ -21140,7 +21213,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 60
+    "rank": 61
    },
    {
     "id": 54,
@@ -21213,7 +21286,7 @@ window.DADOS = {
     "player_id": "2595516",
     "ok": 0,
     "min": null,
-    "rank": 61
+    "rank": 62
    },
    {
     "id": 56,
@@ -21286,20 +21359,20 @@ window.DADOS = {
     "player_id": "4873138",
     "ok": 0,
     "min": null,
-    "rank": 62
+    "rank": 63
    }
   ],
   "modelo": {
-   "n": 119,
+   "n": 120,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 30,
+   "abertos": 31,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.54,
-   "ev_avg": 58.7,
+   "odd_avg": 12.51,
+   "ev_avg": 58.3,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -21325,8 +21398,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.43,
-     "ev_avg": 44.4,
+     "odd_avg": 12.37,
+     "ev_avg": 43.9,
      "cum": -6.02
     }
    ],
@@ -23589,6 +23662,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 2.29,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "OG Anunoby",
+     "odd": 8.66,
+     "ev": 12.5,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.83,
      "pl": null
     }
    ],
