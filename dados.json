@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T06:02:04",
- "updated_label": "30 Dec 2026 · 06:02",
+ "updated": "2026-12-30T06:12:10",
+ "updated_label": "30 Dec 2026 · 06:12",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 135,
-  "stake": 66.3,
-  "ev_avg": 28.3,
-  "odd_avg": 9.55,
-  "ev_expected": 18.78,
+  "n": 139,
+  "stake": 68.3,
+  "ev_avg": 28.4,
+  "odd_avg": 9.54,
+  "ev_expected": 19.46,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 7,
+  "aguardando": 11,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -36,9 +36,9 @@
    "home_color": "1d428a",
    "tip": "",
    "date": "",
-   "n": 4,
-   "ev_avg": 23.9,
-   "odd_avg": 8.59,
+   "n": 6,
+   "ev_avg": 27.3,
+   "odd_avg": 7.55,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -90,9 +90,9 @@
    "home_color": "d91244",
    "tip": "",
    "date": "",
-   "n": 1,
-   "ev_avg": 30.9,
-   "odd_avg": 7.51,
+   "n": 3,
+   "ev_avg": 32.4,
+   "odd_avg": 11.14,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -625,6 +625,75 @@
    "rank": 4
   },
   {
+   "id": 136,
+   "player": "Michael Porter Jr.",
+   "game": "26DEC30NOPDET",
+   "odd": 8.32,
+   "ev": 45.1,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T06:10",
+   "resultado": null,
+   "pg": 3.66,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 62,
+     "ticker": "KXNBAPTS-26DEC30NOPDET-NOPMPORTER17-15",
+     "player": "Michael Porter Jr.",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 31,
+     "ticker": "KXNBAREB-26DEC30NOPDET-NOPMPORTER17-8",
+     "player": "Michael Porter Jr.",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 61,
+     "ticker": "KXNBAAST-26DEC30NOPDET-NOPMPORTER17-2",
+     "player": "Michael Porter Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 71,
+     "ticker": "KXNBA3PT-26DEC30NOPDET-NOPMPORTER17-2",
+     "player": "Michael Porter Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220",
+   "player_id": "4278104",
+   "ok": 0,
+   "min": null,
+   "rank": 5
+  },
+  {
    "id": 3,
    "player": "Norman Powell",
    "game": "26DEC29CHIATL",
@@ -691,7 +760,7 @@
    "player_id": "2595516",
    "ok": 0,
    "min": "27",
-   "rank": 5
+   "rank": 6
   },
   {
    "id": 69,
@@ -760,7 +829,7 @@
    "player_id": "4591725",
    "ok": 0,
    "min": null,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": 4,
@@ -829,7 +898,7 @@
    "player_id": "4845367",
    "ok": 4,
    "min": "29",
-   "rank": 7
+   "rank": 8
   },
   {
    "id": 5,
@@ -898,7 +967,76 @@
    "player_id": "5041939",
    "ok": 4,
    "min": "37",
-   "rank": 8
+   "rank": 9
+  },
+  {
+   "id": 137,
+   "player": "Trae Young",
+   "game": "26DEC30WASTOR",
+   "odd": 7.33,
+   "ev": 41.8,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T06:10",
+   "resultado": null,
+   "pg": 3.16,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 73,
+     "ticker": "KXNBAPTS-26DEC30WASTOR-WASTYOUNG3-15",
+     "player": "Trae Young",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 76,
+     "ticker": "KXNBAREB-26DEC30WASTOR-WASTYOUNG3-2",
+     "player": "Trae Young",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "8+ ast",
+     "ask": 60,
+     "ticker": "KXNBAAST-26DEC30WASTOR-WASTYOUNG3-8",
+     "player": "Trae Young",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 30,
+     "ticker": "KXNBASTL-26DEC30WASTOR-WASTYOUNG3-2",
+     "player": "Trae Young",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910221",
+   "player_id": "4277905",
+   "ok": 0,
+   "min": null,
+   "rank": 10
   },
   {
    "id": 40,
@@ -967,7 +1105,7 @@
    "player_id": "4397688",
    "ok": 2,
    "min": "29",
-   "rank": 9
+   "rank": 11
   },
   {
    "id": 114,
@@ -1036,7 +1174,7 @@
    "player_id": "5124612",
    "ok": 2,
    "min": "30",
-   "rank": 10
+   "rank": 12
   },
   {
    "id": 6,
@@ -1105,7 +1243,7 @@
    "player_id": "4278053",
    "ok": 3,
    "min": "37",
-   "rank": 11
+   "rank": 13
   },
   {
    "id": 7,
@@ -1174,7 +1312,7 @@
    "player_id": "1966",
    "ok": 4,
    "min": "23",
-   "rank": 12
+   "rank": 14
   },
   {
    "id": 8,
@@ -1243,7 +1381,7 @@
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 15
   },
   {
    "id": 109,
@@ -1312,7 +1450,7 @@
    "player_id": "1966",
    "ok": 3,
    "min": "23",
-   "rank": 14
+   "rank": 16
   },
   {
    "id": 66,
@@ -1381,7 +1519,7 @@
    "player_id": "3448",
    "ok": 2,
    "min": "23",
-   "rank": 15
+   "rank": 17
   },
   {
    "id": 110,
@@ -1450,7 +1588,7 @@
    "player_id": "3064514",
    "ok": 3,
    "min": "35",
-   "rank": 16
+   "rank": 18
   },
   {
    "id": 83,
@@ -1519,7 +1657,7 @@
    "player_id": "3913176",
    "ok": 2,
    "min": "35",
-   "rank": 17
+   "rank": 19
   },
   {
    "id": 9,
@@ -1588,7 +1726,7 @@
    "player_id": "4278049",
    "ok": 1,
    "min": "32",
-   "rank": 18
+   "rank": 20
   },
   {
    "id": 111,
@@ -1657,7 +1795,7 @@
    "player_id": "2991230",
    "ok": 2,
    "min": "30",
-   "rank": 19
+   "rank": 21
   },
   {
    "id": 115,
@@ -1726,7 +1864,7 @@
    "player_id": "4397688",
    "ok": 1,
    "min": "29",
-   "rank": 20
+   "rank": 22
   },
   {
    "id": 120,
@@ -1795,7 +1933,7 @@
    "player_id": "4279888",
    "ok": 1,
    "min": "31",
-   "rank": 21
+   "rank": 23
   },
   {
    "id": 10,
@@ -1864,7 +2002,7 @@
    "player_id": "4711294",
    "ok": 3,
    "min": "32",
-   "rank": 22
+   "rank": 24
   },
   {
    "id": 82,
@@ -1933,7 +2071,7 @@
    "player_id": "5075626",
    "ok": 2,
    "min": "19",
-   "rank": 23
+   "rank": 25
   },
   {
    "id": 49,
@@ -2002,7 +2140,7 @@
    "player_id": "2991230",
    "ok": 2,
    "min": "30",
-   "rank": 24
+   "rank": 26
   },
   {
    "id": 11,
@@ -2071,7 +2209,7 @@
    "player_id": "2990992",
    "ok": 3,
    "min": "16",
-   "rank": 25
+   "rank": 27
   },
   {
    "id": 12,
@@ -2140,7 +2278,7 @@
    "player_id": "4433136",
    "ok": 3,
    "min": "33",
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 13,
@@ -2209,7 +2347,7 @@
    "player_id": "4395725",
    "ok": 4,
    "min": "36",
-   "rank": 27
+   "rank": 29
   },
   {
    "id": 41,
@@ -2278,7 +2416,7 @@
    "player_id": "4396909",
    "ok": 2,
    "min": "35",
-   "rank": 28
+   "rank": 30
   },
   {
    "id": 73,
@@ -2347,7 +2485,7 @@
    "player_id": "6440",
    "ok": 2,
    "min": "25",
-   "rank": 29
+   "rank": 31
   },
   {
    "id": 88,
@@ -2416,7 +2554,7 @@
    "player_id": "3032979",
    "ok": 2,
    "min": "28",
-   "rank": 30
+   "rank": 32
   },
   {
    "id": 42,
@@ -2485,7 +2623,7 @@
    "player_id": "4869342",
    "ok": 3,
    "min": "36",
-   "rank": 31
+   "rank": 33
   },
   {
    "id": 98,
@@ -2554,7 +2692,7 @@
    "player_id": "5105623",
    "ok": 3,
    "min": "36",
-   "rank": 32
+   "rank": 34
   },
   {
    "id": 14,
@@ -2623,7 +2761,7 @@
    "player_id": "4396971",
    "ok": 4,
    "min": "31",
-   "rank": 33
+   "rank": 35
   },
   {
    "id": 84,
@@ -2692,7 +2830,7 @@
    "player_id": "4397020",
    "ok": 0,
    "min": "29",
-   "rank": 34
+   "rank": 36
   },
   {
    "id": 43,
@@ -2761,7 +2899,7 @@
    "player_id": "4601025",
    "ok": 2,
    "min": "18",
-   "rank": 35
+   "rank": 37
   },
   {
    "id": 59,
@@ -2830,7 +2968,7 @@
    "player_id": "5107173",
    "ok": 2,
    "min": "27",
-   "rank": 36
+   "rank": 38
   },
   {
    "id": 81,
@@ -2899,7 +3037,7 @@
    "player_id": "4433249",
    "ok": 1,
    "min": "31",
-   "rank": 37
+   "rank": 39
   },
   {
    "id": 100,
@@ -2968,7 +3106,7 @@
    "player_id": "4431736",
    "ok": 2,
    "min": "37",
-   "rank": 38
+   "rank": 40
   },
   {
    "id": 112,
@@ -3037,7 +3175,7 @@
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 39
+   "rank": 41
   },
   {
    "id": 15,
@@ -3106,7 +3244,7 @@
    "player_id": "4431680",
    "ok": 2,
    "min": "29",
-   "rank": 40
+   "rank": 42
   },
   {
    "id": 135,
@@ -3175,7 +3313,7 @@
    "player_id": "4395625",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 43
   },
   {
    "id": 101,
@@ -3244,7 +3382,7 @@
    "player_id": "6606",
    "ok": 2,
    "min": "26",
-   "rank": 42
+   "rank": 44
   },
   {
    "id": 121,
@@ -3313,7 +3451,7 @@
    "player_id": "4351851",
    "ok": 3,
    "min": "26",
-   "rank": 43
+   "rank": 45
   },
   {
    "id": 16,
@@ -3382,7 +3520,7 @@
    "player_id": "4871144",
    "ok": 3,
    "min": "38",
-   "rank": 44
+   "rank": 46
   },
   {
    "id": 50,
@@ -3451,7 +3589,7 @@
    "player_id": "4395626",
    "ok": 2,
    "min": "21",
-   "rank": 45
+   "rank": 47
   },
   {
    "id": 58,
@@ -3520,7 +3658,7 @@
    "player_id": "5095151",
    "ok": 3,
    "min": "19",
-   "rank": 46
+   "rank": 48
   },
   {
    "id": 131,
@@ -3589,7 +3727,7 @@
    "player_id": "4395702",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 49
   },
   {
    "id": 129,
@@ -3658,7 +3796,7 @@
    "player_id": "4432639",
    "ok": 1,
    "min": "33",
-   "rank": 48
+   "rank": 50
   },
   {
    "id": 96,
@@ -3727,7 +3865,7 @@
    "player_id": "4278073",
    "ok": 2,
    "min": "35",
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 17,
@@ -3796,7 +3934,7 @@
    "player_id": "6475",
    "ok": 2,
    "min": "26",
-   "rank": 50
+   "rank": 52
   },
   {
    "id": 102,
@@ -3865,7 +4003,7 @@
    "player_id": "4683021",
    "ok": 4,
    "min": "36",
-   "rank": 51
+   "rank": 53
   },
   {
    "id": 18,
@@ -3934,7 +4072,7 @@
    "player_id": "4432165",
    "ok": 0,
    "min": "32",
-   "rank": 52
+   "rank": 54
   },
   {
    "id": 19,
@@ -4003,7 +4141,7 @@
    "player_id": "5142620",
    "ok": 2,
    "min": "30",
-   "rank": 53
+   "rank": 55
   },
   {
    "id": 44,
@@ -4072,7 +4210,7 @@
    "player_id": "4683778",
    "ok": 2,
    "min": "32",
-   "rank": 54
+   "rank": 56
   },
   {
    "id": 85,
@@ -4131,7 +4269,7 @@
    "player_id": "5149077",
    "ok": 1,
    "min": "30",
-   "rank": 55
+   "rank": 57
   },
   {
    "id": 125,
@@ -4200,7 +4338,7 @@
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 58
   },
   {
    "id": 20,
@@ -4269,7 +4407,7 @@
    "player_id": "4871145",
    "ok": 4,
    "min": "30",
-   "rank": 57
+   "rank": 59
   },
   {
    "id": 103,
@@ -4338,7 +4476,7 @@
    "player_id": "5142620",
    "ok": 1,
    "min": "30",
-   "rank": 58
+   "rank": 60
   },
   {
    "id": 45,
@@ -4407,7 +4545,7 @@
    "player_id": "3064290",
    "ok": 3,
    "min": "29",
-   "rank": 59
+   "rank": 61
   },
   {
    "id": 46,
@@ -4476,7 +4614,7 @@
    "player_id": "6478",
    "ok": 2,
    "min": "25",
-   "rank": 60
+   "rank": 62
   },
   {
    "id": 86,
@@ -4545,7 +4683,7 @@
    "player_id": "4395630",
    "ok": 1,
    "min": "29",
-   "rank": 61
+   "rank": 63
   },
   {
    "id": 21,
@@ -4614,7 +4752,7 @@
    "player_id": "4395712",
    "ok": 1,
    "min": "33",
-   "rank": 62
+   "rank": 64
   },
   {
    "id": 93,
@@ -4683,7 +4821,7 @@
    "player_id": "4702382",
    "ok": 3,
    "min": "35",
-   "rank": 63
+   "rank": 65
   },
   {
    "id": 130,
@@ -4752,7 +4890,7 @@
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 66
   },
   {
    "id": 22,
@@ -4821,7 +4959,7 @@
    "player_id": "6606",
    "ok": 3,
    "min": "26",
-   "rank": 65
+   "rank": 67
   },
   {
    "id": 89,
@@ -4880,7 +5018,7 @@
    "player_id": "4277847",
    "ok": 0,
    "min": "28",
-   "rank": 66
+   "rank": 68
   },
   {
    "id": 87,
@@ -4939,7 +5077,7 @@
    "player_id": "5254165",
    "ok": 1,
    "min": "29",
-   "rank": 67
+   "rank": 69
   },
   {
    "id": 23,
@@ -5008,7 +5146,7 @@
    "player_id": "4433287",
    "ok": 2,
    "min": "26",
-   "rank": 68
+   "rank": 70
   },
   {
    "id": 104,
@@ -5077,7 +5215,7 @@
    "player_id": "5101761",
    "ok": 0,
    "min": "28",
-   "rank": 69
+   "rank": 71
   },
   {
    "id": 116,
@@ -5146,7 +5284,7 @@
    "player_id": "3995",
    "ok": 2,
    "min": "30",
-   "rank": 70
+   "rank": 72
   },
   {
    "id": 24,
@@ -5215,7 +5353,7 @@
    "player_id": "5037871",
    "ok": 2,
    "min": "33",
-   "rank": 71
+   "rank": 73
   },
   {
    "id": 47,
@@ -5284,7 +5422,7 @@
    "player_id": "5241364",
    "ok": 2,
    "min": "24",
-   "rank": 72
+   "rank": 74
   },
   {
    "id": 127,
@@ -5343,7 +5481,7 @@
    "player_id": "4898371",
    "ok": 3,
    "min": "22",
-   "rank": 73
+   "rank": 75
   },
   {
    "id": 117,
@@ -5402,7 +5540,7 @@
    "player_id": "3155942",
    "ok": 0,
    "min": "20",
-   "rank": 74
+   "rank": 76
   },
   {
    "id": 124,
@@ -5471,7 +5609,7 @@
    "player_id": "4592691",
    "ok": 3,
    "min": "18",
-   "rank": 75
+   "rank": 77
   },
   {
    "id": 90,
@@ -5530,7 +5668,7 @@
    "player_id": "4278067",
    "ok": 2,
    "min": "27",
-   "rank": 76
+   "rank": 78
   },
   {
    "id": 91,
@@ -5599,7 +5737,7 @@
    "player_id": "3135045",
    "ok": 3,
    "min": "26",
-   "rank": 77
+   "rank": 79
   },
   {
    "id": 94,
@@ -5668,7 +5806,7 @@
    "player_id": "4600663",
    "ok": 2,
    "min": "21",
-   "rank": 78
+   "rank": 80
   },
   {
    "id": 25,
@@ -5737,7 +5875,7 @@
    "player_id": "4066261",
    "ok": 3,
    "min": "36",
-   "rank": 79
+   "rank": 81
   },
   {
    "id": 26,
@@ -5806,7 +5944,7 @@
    "player_id": "4397475",
    "ok": 2,
    "min": "33",
-   "rank": 80
+   "rank": 82
   },
   {
    "id": 105,
@@ -5875,7 +6013,7 @@
    "player_id": "2990992",
    "ok": 3,
    "min": "16",
-   "rank": 81
+   "rank": 83
   },
   {
    "id": 106,
@@ -5944,7 +6082,7 @@
    "player_id": "4871144",
    "ok": 3,
    "min": "38",
-   "rank": 82
+   "rank": 84
   },
   {
    "id": 132,
@@ -6013,7 +6151,7 @@
    "player_id": "3157465",
    "ok": 0,
    "min": null,
-   "rank": 83
+   "rank": 85
   },
   {
    "id": 27,
@@ -6082,7 +6220,7 @@
    "player_id": "5175643",
    "ok": 2,
    "min": "13",
-   "rank": 84
+   "rank": 86
   },
   {
    "id": 52,
@@ -6151,7 +6289,7 @@
    "player_id": "4593125",
    "ok": 4,
    "min": "32",
-   "rank": 85
+   "rank": 87
   },
   {
    "id": 74,
@@ -6220,7 +6358,7 @@
    "player_id": "3995",
    "ok": 3,
    "min": "30",
-   "rank": 86
+   "rank": 88
   },
   {
    "id": 107,
@@ -6289,7 +6427,76 @@
    "player_id": "4431679",
    "ok": 1,
    "min": "21",
-   "rank": 87
+   "rank": 89
+  },
+  {
+   "id": 138,
+   "player": "Bilal Coulibaly",
+   "game": "26DEC30WASTOR",
+   "odd": 18.59,
+   "ev": 24.6,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T06:10",
+   "resultado": null,
+   "pg": 8.8,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-26DEC30WASTOR-WASBCOULIBALY0-5",
+     "player": "Bilal Coulibaly",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 21,
+     "ticker": "KXNBAREB-26DEC30WASTOR-WASBCOULIBALY0-6",
+     "player": "Bilal Coulibaly",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 34,
+     "ticker": "KXNBAAST-26DEC30WASTOR-WASBCOULIBALY0-2",
+     "player": "Bilal Coulibaly",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 61,
+     "ticker": "KXNBA3PT-26DEC30WASTOR-WASBCOULIBALY0-1",
+     "player": "Bilal Coulibaly",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910221",
+   "player_id": "5104155",
+   "ok": 0,
+   "min": null,
+   "rank": 90
   },
   {
    "id": 53,
@@ -6358,7 +6565,7 @@
    "player_id": "4278594",
    "ok": 4,
    "min": "24",
-   "rank": 88
+   "rank": 91
   },
   {
    "id": 128,
@@ -6417,7 +6624,7 @@
    "player_id": "4433136",
    "ok": 3,
    "min": "33",
-   "rank": 89
+   "rank": 92
   },
   {
    "id": 48,
@@ -6486,7 +6693,7 @@
    "player_id": "4279888",
    "ok": 1,
    "min": "31",
-   "rank": 90
+   "rank": 93
   },
   {
    "id": 28,
@@ -6555,7 +6762,7 @@
    "player_id": "3032977",
    "ok": 1,
    "min": "34",
-   "rank": 91
+   "rank": 94
   },
   {
    "id": 72,
@@ -6624,7 +6831,7 @@
    "player_id": "4431687",
    "ok": 2,
    "min": "6",
-   "rank": 92
+   "rank": 95
   },
   {
    "id": 29,
@@ -6683,7 +6890,7 @@
    "player_id": "4873153",
    "ok": 1,
    "min": "27",
-   "rank": 93
+   "rank": 96
   },
   {
    "id": 99,
@@ -6742,7 +6949,7 @@
    "player_id": "2991070",
    "ok": 1,
    "min": "21",
-   "rank": 94
+   "rank": 97
   },
   {
    "id": 67,
@@ -6811,7 +7018,7 @@
    "player_id": "5211175",
    "ok": 2,
    "min": "27",
-   "rank": 95
+   "rank": 98
   },
   {
    "id": 113,
@@ -6880,7 +7087,7 @@
    "player_id": "5107173",
    "ok": 3,
    "min": "27",
-   "rank": 96
+   "rank": 99
   },
   {
    "id": 126,
@@ -6949,7 +7156,66 @@
    "player_id": "3059318",
    "ok": 3,
    "min": "28",
-   "rank": 97
+   "rank": 100
+  },
+  {
+   "id": 139,
+   "player": "Zion Williamson",
+   "game": "26DEC30NOPDET",
+   "odd": 2.61,
+   "ev": 23.4,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T06:10",
+   "resultado": null,
+   "pg": 0.81,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 61,
+     "ticker": "KXNBAPTS-26DEC30NOPDET-NOPZWILLIAMSON1-20",
+     "player": "Zion Williamson",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-26DEC30NOPDET-NOPZWILLIAMSON1-4",
+     "player": "Zion Williamson",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 79,
+     "ticker": "KXNBAAST-26DEC30NOPDET-NOPZWILLIAMSON1-2",
+     "player": "Zion Williamson",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910220",
+   "player_id": "4395628",
+   "ok": 0,
+   "min": null,
+   "rank": 101
   },
   {
    "id": 30,
@@ -7018,7 +7284,7 @@
    "player_id": "3945274",
    "ok": 3,
    "min": "35",
-   "rank": 98
+   "rank": 102
   },
   {
    "id": 31,
@@ -7087,7 +7353,7 @@
    "player_id": "4712849",
    "ok": 2,
    "min": "30",
-   "rank": 99
+   "rank": 103
   },
   {
    "id": 32,
@@ -7156,7 +7422,7 @@
    "player_id": "2490149",
    "ok": 1,
    "min": "18",
-   "rank": 100
+   "rank": 104
   },
   {
    "id": 78,
@@ -7225,7 +7491,7 @@
    "player_id": "4065778",
    "ok": 4,
    "min": "31",
-   "rank": 101
+   "rank": 105
   },
   {
    "id": 33,
@@ -7294,7 +7560,7 @@
    "player_id": "4684740",
    "ok": 3,
    "min": "37",
-   "rank": 102
+   "rank": 106
   },
   {
    "id": 34,
@@ -7363,7 +7629,7 @@
    "player_id": "3133626",
    "ok": 1,
    "min": "23",
-   "rank": 103
+   "rank": 107
   },
   {
    "id": 63,
@@ -7432,7 +7698,7 @@
    "player_id": "3064514",
    "ok": 3,
    "min": "35",
-   "rank": 104
+   "rank": 108
   },
   {
    "id": 95,
@@ -7501,7 +7767,7 @@
    "player_id": "4433083",
    "ok": 2,
    "min": "34",
-   "rank": 105
+   "rank": 109
   },
   {
    "id": 122,
@@ -7570,7 +7836,7 @@
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 106
+   "rank": 110
   },
   {
    "id": 64,
@@ -7639,7 +7905,7 @@
    "player_id": "3133603",
    "ok": 2,
    "min": "33",
-   "rank": 107
+   "rank": 111
   },
   {
    "id": 54,
@@ -7708,7 +7974,7 @@
    "player_id": "4066320",
    "ok": 1,
    "min": "27",
-   "rank": 108
+   "rank": 112
   },
   {
    "id": 118,
@@ -7777,7 +8043,7 @@
    "player_id": "4065732",
    "ok": 1,
    "min": "30",
-   "rank": 109
+   "rank": 113
   },
   {
    "id": 70,
@@ -7846,7 +8112,7 @@
    "player_id": "4431736",
    "ok": 3,
    "min": "37",
-   "rank": 110
+   "rank": 114
   },
   {
    "id": 62,
@@ -7915,7 +8181,7 @@
    "player_id": "3059318",
    "ok": 2,
    "min": "28",
-   "rank": 111
+   "rank": 115
   },
   {
    "id": 35,
@@ -7984,7 +8250,7 @@
    "player_id": "4432822",
    "ok": 1,
    "min": "22",
-   "rank": 112
+   "rank": 116
   },
   {
    "id": 75,
@@ -8053,7 +8319,7 @@
    "player_id": "4997526",
    "ok": 2,
    "min": "23",
-   "rank": 113
+   "rank": 117
   },
   {
    "id": 79,
@@ -8122,7 +8388,7 @@
    "player_id": "4431679",
    "ok": 0,
    "min": "21",
-   "rank": 114
+   "rank": 118
   },
   {
    "id": 119,
@@ -8191,7 +8457,7 @@
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 115
+   "rank": 119
   },
   {
    "id": 77,
@@ -8260,7 +8526,7 @@
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 116
+   "rank": 120
   },
   {
    "id": 133,
@@ -8319,7 +8585,7 @@
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 117
+   "rank": 121
   },
   {
    "id": 71,
@@ -8388,7 +8654,7 @@
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 118
+   "rank": 122
   },
   {
    "id": 36,
@@ -8457,7 +8723,7 @@
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 119
+   "rank": 123
   },
   {
    "id": 56,
@@ -8526,7 +8792,7 @@
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 120
+   "rank": 124
   },
   {
    "id": 61,
@@ -8595,7 +8861,7 @@
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 121
+   "rank": 125
   },
   {
    "id": 68,
@@ -8664,7 +8930,7 @@
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 122
+   "rank": 126
   },
   {
    "id": 92,
@@ -8733,7 +8999,7 @@
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 123
+   "rank": 127
   },
   {
    "id": 65,
@@ -8802,7 +9068,7 @@
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 124
+   "rank": 128
   },
   {
    "id": 76,
@@ -8871,7 +9137,7 @@
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 125
+   "rank": 129
   },
   {
    "id": 108,
@@ -8940,7 +9206,7 @@
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 126
+   "rank": 130
   },
   {
    "id": 37,
@@ -8999,7 +9265,7 @@
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 127
+   "rank": 131
   },
   {
    "id": 38,
@@ -9058,7 +9324,7 @@
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 128
+   "rank": 132
   },
   {
    "id": 80,
@@ -9127,7 +9393,7 @@
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 129
+   "rank": 133
   },
   {
    "id": 60,
@@ -9196,7 +9462,7 @@
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 130
+   "rank": 134
   },
   {
    "id": 134,
@@ -9255,7 +9521,7 @@
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 131
+   "rank": 135
   },
   {
    "id": 97,
@@ -9324,7 +9590,7 @@
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 132
+   "rank": 136
   },
   {
    "id": 51,
@@ -9393,7 +9659,7 @@
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 133
+   "rank": 137
   },
   {
    "id": 55,
@@ -9462,7 +9728,7 @@
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 134
+   "rank": 138
   },
   {
    "id": 57,
@@ -9531,20 +9797,20 @@
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 135
+   "rank": 139
   }
  ],
  "nosso": {
-  "n": 165,
+  "n": 169,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 10,
+  "abertos": 14,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.6,
-  "ev_avg": 27.7,
+  "odd_avg": 8.62,
+  "ev_avg": 27.9,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
   "hist": [
@@ -9583,8 +9849,8 @@
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 9.05,
-    "ev_avg": 28.6,
+    "odd_avg": 9.07,
+    "ev_avg": 29.1,
     "cum": -7.72
    }
   ],
@@ -13099,6 +13365,46 @@
     "res": null,
     "unidade": 0.5,
     "pg": 3.26,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Michael Porter Jr.",
+    "odd": 8.32,
+    "ev": 45.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.66,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Trae Young",
+    "odd": 7.33,
+    "ev": 41.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.16,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Bilal Coulibaly",
+    "odd": 18.59,
+    "ev": 24.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 8.8,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Zion Williamson",
+    "odd": 2.61,
+    "ev": 23.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.81,
     "pl": null
    }
   ]
