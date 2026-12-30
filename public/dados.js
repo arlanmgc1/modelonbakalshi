@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T05:51:58",
- "updated_label": "30 Dec 2026 · 05:51",
+ "updated": "2026-12-30T06:02:04",
+ "updated_label": "30 Dec 2026 · 06:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -13111,11 +13111,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 35,
-   "stake": 17.5,
-   "ev_avg": 55.1,
-   "odd_avg": 11.07,
-   "ev_expected": 9.64,
+   "n": 40,
+   "stake": 20.0,
+   "ev_avg": 53.7,
+   "odd_avg": 11.23,
+   "ev_expected": 10.75,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -13123,7 +13123,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 3,
+   "aguardando": 8,
    "data": "2026-12-30"
   },
   "games": [
@@ -13141,9 +13141,9 @@ window.DADOS = {
     "home_color": "1d428a",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 14.1,
-    "odd_avg": 8.11,
+    "n": 6,
+    "ev_avg": 35.4,
+    "odd_avg": 9.06,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13180,6 +13180,33 @@ window.DADOS = {
      "0"
     ],
     "espn_event": "401910224"
+   },
+   {
+    "key": "26DEC30WASTOR",
+    "slug": "",
+    "short": "WAS @ TOR",
+    "away": "Washington Wizards",
+    "home": "Toronto Raptors",
+    "away_abbr": "WAS",
+    "home_abbr": "TOR",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "away_color": "e31837",
+    "home_color": "d91244",
+    "tip": "",
+    "date": "",
+    "n": 1,
+    "ev_avg": 37.5,
+    "odd_avg": 23.75,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910221"
    },
    {
     "key": "26DEC29BKNPOR",
@@ -13876,6 +13903,79 @@ window.DADOS = {
     "rank": 8
    },
    {
+    "id": 36,
+    "player": "Michael Porter Jr.",
+    "game": "26DEC30NOPDET",
+    "odd": 12.22,
+    "ev": 68.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:01",
+    "resultado": null,
+    "pg": 5.61,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 35,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-NOPMPORTER17-20",
+      "player": "Michael Porter Jr.",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 51
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 82,
+      "ticker": "KXNBAREB-26DEC30NOPDET-NOPMPORTER17-4",
+      "player": "Michael Porter Jr.",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 81
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 67,
+      "ticker": "KXNBAAST-26DEC30NOPDET-NOPMPORTER17-2",
+      "player": "Michael Porter Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 54
+     },
+     {
+      "stat": "3PT",
+      "line": "4+ 3pt",
+      "ask": 28,
+      "ticker": "KXNBA3PT-26DEC30NOPDET-NOPMPORTER17-4",
+      "player": "Michael Porter Jr.",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 43
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "4278104",
+    "ok": 0,
+    "min": null,
+    "rank": 9
+   },
+   {
     "id": 22,
     "player": "Danny Wolf",
     "game": "26DEC29BKNPOR",
@@ -13946,7 +14046,7 @@ window.DADOS = {
     "player_id": "5107173",
     "ok": 2,
     "min": "27",
-    "rank": 9
+    "rank": 10
    },
    {
     "id": 25,
@@ -14019,7 +14119,7 @@ window.DADOS = {
     "player_id": "4871144",
     "ok": 3,
     "min": "38",
-    "rank": 10
+    "rank": 11
    },
    {
     "id": 8,
@@ -14092,7 +14192,7 @@ window.DADOS = {
     "player_id": "4683021",
     "ok": 4,
     "min": "36",
-    "rank": 11
+    "rank": 12
    },
    {
     "id": 26,
@@ -14165,7 +14265,7 @@ window.DADOS = {
     "player_id": "3945274",
     "ok": 3,
     "min": "35",
-    "rank": 12
+    "rank": 13
    },
    {
     "id": 13,
@@ -14238,7 +14338,69 @@ window.DADOS = {
     "player_id": "4065732",
     "ok": 2,
     "min": "30",
-    "rank": 13
+    "rank": 14
+   },
+   {
+    "id": 37,
+    "player": "Derik Queen",
+    "game": "26DEC30NOPDET",
+    "odd": 5.83,
+    "ev": 56.5,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:01",
+    "resultado": null,
+    "pg": 2.41,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "5+ pts",
+      "ask": 80,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-NOPDQUEEN22-5",
+      "player": "Derik Queen",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 88
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 27,
+      "ticker": "KXNBAREB-26DEC30NOPDET-NOPDQUEEN22-8",
+      "player": "Derik Queen",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 45
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 67,
+      "ticker": "KXNBAAST-26DEC30NOPDET-NOPDQUEEN22-2",
+      "player": "Derik Queen",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 59
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "4869780",
+    "ok": 0,
+    "min": null,
+    "rank": 15
    },
    {
     "id": 17,
@@ -14311,7 +14473,7 @@ window.DADOS = {
     "player_id": "4431736",
     "ok": 2,
     "min": "37",
-    "rank": 14
+    "rank": 16
    },
    {
     "id": 18,
@@ -14384,7 +14546,7 @@ window.DADOS = {
     "player_id": "3155942",
     "ok": 0,
     "min": "20",
-    "rank": 15
+    "rank": 17
    },
    {
     "id": 27,
@@ -14446,7 +14608,7 @@ window.DADOS = {
     "player_id": "4898371",
     "ok": 3,
     "min": "22",
-    "rank": 16
+    "rank": 18
    },
    {
     "id": 23,
@@ -14519,7 +14681,7 @@ window.DADOS = {
     "player_id": "4592691",
     "ok": 3,
     "min": "18",
-    "rank": 17
+    "rank": 19
    },
    {
     "id": 9,
@@ -14592,7 +14754,7 @@ window.DADOS = {
     "player_id": "5105565",
     "ok": 2,
     "min": "29",
-    "rank": 18
+    "rank": 20
    },
    {
     "id": 32,
@@ -14654,7 +14816,153 @@ window.DADOS = {
     "player_id": "5124612",
     "ok": 2,
     "min": "30",
-    "rank": 19
+    "rank": 21
+   },
+   {
+    "id": 38,
+    "player": "Trae Young",
+    "game": "26DEC30WASTOR",
+    "odd": 23.75,
+    "ev": 37.5,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:01",
+    "resultado": null,
+    "pg": 11.38,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 73,
+      "ticker": "KXNBAPTS-26DEC30WASTOR-WASTYOUNG3-15",
+      "player": "Trae Young",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 63
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 77,
+      "ticker": "KXNBAREB-26DEC30WASTOR-WASTYOUNG3-2",
+      "player": "Trae Young",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "AST",
+      "line": "12+ ast",
+      "ask": 20,
+      "ticker": "KXNBAAST-26DEC30WASTOR-WASTYOUNG3-12",
+      "player": "Trae Young",
+      "need": 12,
+      "got": null,
+      "met": false,
+      "pm": 27
+     },
+     {
+      "stat": "3PT",
+      "line": "4+ 3pt",
+      "ask": 22,
+      "ticker": "KXNBA3PT-26DEC30WASTOR-WASTYOUNG3-4",
+      "player": "Trae Young",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 27
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910221",
+    "player_id": "4277905",
+    "ok": 0,
+    "min": null,
+    "rank": 22
+   },
+   {
+    "id": 39,
+    "player": "Jeremiah Fears",
+    "game": "26DEC30NOPDET",
+    "odd": 7.57,
+    "ev": 37.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:01",
+    "resultado": null,
+    "pg": 3.29,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 77,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-NOPJFEARS0-10",
+      "player": "Jeremiah Fears",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 83
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 55,
+      "ticker": "KXNBAREB-26DEC30NOPDET-NOPJFEARS0-4",
+      "player": "Jeremiah Fears",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 70,
+      "ticker": "KXNBAAST-26DEC30NOPDET-NOPJFEARS0-4",
+      "player": "Jeremiah Fears",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 71
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 32,
+      "ticker": "KXNBA3PT-26DEC30NOPDET-NOPJFEARS0-2",
+      "player": "Jeremiah Fears",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 38
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "5144091",
+    "ok": 0,
+    "min": null,
+    "rank": 23
    },
    {
     "id": 5,
@@ -14727,7 +15035,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 3,
     "min": "33",
-    "rank": 20
+    "rank": 24
    },
    {
     "id": 28,
@@ -14800,7 +15108,7 @@ window.DADOS = {
     "player_id": "2991230",
     "ok": 2,
     "min": "30",
-    "rank": 21
+    "rank": 25
    },
    {
     "id": 29,
@@ -14873,7 +15181,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 1,
     "min": "33",
-    "rank": 22
+    "rank": 26
    },
    {
     "id": 14,
@@ -14946,7 +15254,7 @@ window.DADOS = {
     "player_id": "5142620",
     "ok": 2,
     "min": "30",
-    "rank": 23
+    "rank": 27
    },
    {
     "id": 15,
@@ -15019,7 +15327,7 @@ window.DADOS = {
     "player_id": "4279888",
     "ok": 1,
     "min": "31",
-    "rank": 24
+    "rank": 28
    },
    {
     "id": 24,
@@ -15092,7 +15400,7 @@ window.DADOS = {
     "player_id": "4066457",
     "ok": 2,
     "min": "35",
-    "rank": 25
+    "rank": 29
    },
    {
     "id": 10,
@@ -15165,7 +15473,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 2,
     "min": "29",
-    "rank": 26
+    "rank": 30
    },
    {
     "id": 19,
@@ -15238,7 +15546,7 @@ window.DADOS = {
     "player_id": "3059318",
     "ok": 2,
     "min": "28",
-    "rank": 27
+    "rank": 31
    },
    {
     "id": 16,
@@ -15300,7 +15608,7 @@ window.DADOS = {
     "player_id": "3064514",
     "ok": 3,
     "min": "35",
-    "rank": 28
+    "rank": 32
    },
    {
     "id": 31,
@@ -15373,7 +15681,7 @@ window.DADOS = {
     "player_id": "2990992",
     "ok": 2,
     "min": "16",
-    "rank": 29
+    "rank": 33
    },
    {
     "id": 6,
@@ -15446,7 +15754,80 @@ window.DADOS = {
     "player_id": "1966",
     "ok": 3,
     "min": "23",
-    "rank": 30
+    "rank": 34
+   },
+   {
+    "id": 40,
+    "player": "Jalen Green",
+    "game": "26DEC30NOPDET",
+    "odd": 12.55,
+    "ev": 21.9,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:01",
+    "resultado": null,
+    "pg": 5.77,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 78,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-NOPJGREEN4-10",
+      "player": "Jalen Green",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 81,
+      "ticker": "KXNBAREB-26DEC30NOPDET-NOPJGREEN4-2",
+      "player": "Jalen Green",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 82
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 41,
+      "ticker": "KXNBAAST-26DEC30NOPDET-NOPJGREEN4-4",
+      "player": "Jalen Green",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 41
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 21,
+      "ticker": "KXNBA3PT-26DEC30NOPDET-NOPJGREEN4-3",
+      "player": "Jalen Green",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 26
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "4437244",
+    "ok": 0,
+    "min": null,
+    "rank": 35
    },
    {
     "id": 20,
@@ -15519,7 +15900,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 2,
     "min": "33",
-    "rank": 31
+    "rank": 36
    },
    {
     "id": 33,
@@ -15592,7 +15973,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 37
    },
    {
     "id": 11,
@@ -15665,7 +16046,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 2,
     "min": "29",
-    "rank": 33
+    "rank": 38
    },
    {
     "id": 34,
@@ -15738,7 +16119,7 @@ window.DADOS = {
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 39
    },
    {
     "id": 35,
@@ -15811,20 +16192,20 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 40
    }
   ],
   "modelo": {
-   "n": 92,
+   "n": 97,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 3,
+   "abertos": 8,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.06,
-   "ev_avg": 67.0,
+   "odd_avg": 12.08,
+   "ev_avg": 65.8,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -15850,8 +16231,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 11.07,
-     "ev_avg": 55.1,
+     "odd_avg": 11.23,
+     "ev_avg": 53.7,
      "cum": -6.02
     }
    ],
@@ -17844,6 +18225,56 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 3.84,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Michael Porter Jr.",
+     "odd": 12.22,
+     "ev": 68.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.61,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Derik Queen",
+     "odd": 5.83,
+     "ev": 56.5,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.41,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Trae Young",
+     "odd": 23.75,
+     "ev": 37.5,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 11.38,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Jeremiah Fears",
+     "odd": 7.57,
+     "ev": 37.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.29,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Jalen Green",
+     "odd": 12.55,
+     "ev": 21.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.77,
      "pl": null
     }
    ],
