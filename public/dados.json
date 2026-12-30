@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T02:44:06",
- "updated_label": "30 Dec 2026 · 02:44",
+ "updated": "2026-12-30T02:52:56",
+ "updated_label": "30 Dec 2026 · 02:52",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -41,11 +41,11 @@
    "odd_avg": 9.02,
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "period": 4,
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219"
   },
@@ -315,7 +315,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-40",
      "player": "Luka Dončić",
      "need": 40,
-     "got": 33,
+     "got": 37,
      "met": false
     },
     {
@@ -345,22 +345,22 @@
      "ticker": "KXNBA3PT-26DEC29HOULAL-LALLDONCIC77-6",
      "player": "Luka Dončić",
      "need": 6,
-     "got": 4,
+     "got": 5,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "3945274",
    "ok": 1,
-   "min": "28",
+   "min": "30",
    "rank": 1
   },
   {
@@ -1594,15 +1594,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "2991230",
    "ok": 2,
-   "min": "26",
+   "min": "30",
    "rank": 19
   },
   {
@@ -1939,15 +1939,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "2991230",
    "ok": 2,
-   "min": "26",
+   "min": "30",
    "rank": 24
   },
   {
@@ -2008,15 +2008,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "2990992",
    "ok": 3,
-   "min": "12",
+   "min": "13",
    "rank": 25
   },
   {
@@ -2050,7 +2050,7 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-10",
      "player": "Walker Kessler",
      "need": 10,
-     "got": 11,
+     "got": 12,
      "met": true
     },
     {
@@ -2077,15 +2077,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4433136",
    "ok": 2,
-   "min": "28",
+   "min": "30",
    "rank": 26
   },
   {
@@ -3213,7 +3213,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-20",
      "player": "Alperen Sengun",
      "need": 20,
-     "got": 21,
+     "got": 25,
      "met": true
     },
     {
@@ -3233,8 +3233,8 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-HOUASENGUN28-6",
      "player": "Alperen Sengun",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 6,
+     "met": true
     },
     {
      "stat": "BLK",
@@ -3250,15 +3250,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4871144",
-   "ok": 2,
-   "min": "30",
+   "ok": 3,
+   "min": "34",
    "rank": 43
   },
   {
@@ -3420,7 +3420,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUJSMITH10-15",
      "player": "Jabari Smith Jr.",
      "need": 15,
-     "got": 11,
+     "got": 13,
      "met": false
     },
     {
@@ -3457,15 +3457,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4432639",
    "ok": 1,
-   "min": "30",
+   "min": "33",
    "rank": 46
   },
   {
@@ -5270,10 +5270,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4592691",
@@ -5674,15 +5674,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "2990992",
    "ok": 3,
-   "min": "12",
+   "min": "13",
    "rank": 79
   },
   {
@@ -5706,7 +5706,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-20",
      "player": "Alperen Sengun",
      "need": 20,
-     "got": 21,
+     "got": 25,
      "met": true
     },
     {
@@ -5726,8 +5726,8 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-HOUASENGUN28-6",
      "player": "Alperen Sengun",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 6,
+     "met": true
     },
     {
      "stat": "STL",
@@ -5743,15 +5743,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4871144",
-   "ok": 2,
-   "min": "30",
+   "ok": 3,
+   "min": "34",
    "rank": 80
   },
   {
@@ -6130,8 +6130,8 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-12",
      "player": "Walker Kessler",
      "need": 12,
-     "got": 11,
-     "met": false
+     "got": 12,
+     "met": true
     },
     {
      "stat": "AST",
@@ -6147,15 +6147,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4433136",
-   "ok": 1,
-   "min": "28",
+   "ok": 2,
+   "min": "30",
    "rank": 86
   },
   {
@@ -6711,7 +6711,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-30",
      "player": "Luka Dončić",
      "need": 30,
-     "got": 33,
+     "got": 37,
      "met": true
     },
     {
@@ -6741,22 +6741,22 @@
      "ticker": "KXNBA3PT-26DEC29HOULAL-LALLDONCIC77-4",
      "player": "Luka Dončić",
      "need": 4,
-     "got": 4,
+     "got": 5,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "3945274",
    "ok": 3,
-   "min": "28",
+   "min": "30",
    "rank": 95
   },
   {
@@ -6987,7 +6987,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUATHOMPSON1-15",
      "player": "Amen Thompson",
      "need": 15,
-     "got": 8,
+     "got": 11,
      "met": false
     },
     {
@@ -6997,8 +6997,8 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-HOUATHOMPSON1-6",
      "player": "Amen Thompson",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 7,
+     "met": true
     },
     {
      "stat": "AST",
@@ -7007,7 +7007,7 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-HOUATHOMPSON1-2",
      "player": "Amen Thompson",
      "need": 2,
-     "got": 7,
+     "got": 8,
      "met": true
     },
     {
@@ -7017,22 +7017,22 @@
      "ticker": "KXNBASTL-26DEC29HOULAL-HOUATHOMPSON1-2",
      "player": "Amen Thompson",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4684740",
-   "ok": 1,
-   "min": "30",
+   "ok": 2,
+   "min": "34",
    "rank": 99
   },
   {
@@ -7300,15 +7300,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4066457",
    "ok": 1,
-   "min": "30",
+   "min": "31",
    "rank": 103
   },
   {
@@ -8542,15 +8542,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4066457",
    "ok": 1,
-   "min": "30",
+   "min": "31",
    "rank": 121
   },
   {
@@ -8574,7 +8574,7 @@
      "ticker": "KXNBAPTS-26DEC29HOULAL-HOUATHOMPSON1-20",
      "player": "Amen Thompson",
      "need": 20,
-     "got": 8,
+     "got": 11,
      "met": false
     },
     {
@@ -8584,8 +8584,8 @@
      "ticker": "KXNBAREB-26DEC29HOULAL-HOUATHOMPSON1-6",
      "player": "Amen Thompson",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 7,
+     "met": true
     },
     {
      "stat": "AST",
@@ -8594,7 +8594,7 @@
      "ticker": "KXNBAAST-26DEC29HOULAL-HOUATHOMPSON1-2",
      "player": "Amen Thompson",
      "need": 2,
-     "got": 7,
+     "got": 8,
      "met": true
     },
     {
@@ -8604,22 +8604,22 @@
      "ticker": "KXNBASTL-26DEC29HOULAL-HOUATHOMPSON1-2",
      "player": "Amen Thompson",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "4684740",
-   "ok": 1,
-   "min": "30",
+   "ok": 2,
+   "min": "34",
    "rank": 122
   },
   {
@@ -8670,10 +8670,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:00",
+   "clock": "6:08",
    "score": [
-    "83",
-    "102"
+    "95",
+    "111"
    ],
    "espn_event": "401910219",
    "player_id": "3202",
@@ -12309,11 +12309,11 @@
     "odd_avg": 11.13,
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "period": 4,
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219"
    },
@@ -13240,7 +13240,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-40",
       "player": "Luka Dončić",
       "need": 40,
-      "got": 33,
+      "got": 37,
       "met": false,
       "pm": 37
      },
@@ -13273,7 +13273,7 @@
       "ticker": "KXNBA3PT-26DEC29HOULAL-LALLDONCIC77-6",
       "player": "Luka Dončić",
       "need": 6,
-      "got": 4,
+      "got": 5,
       "met": false,
       "pm": 37
      }
@@ -13281,15 +13281,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "3945274",
     "ok": 1,
-    "min": "28",
+    "min": "30",
     "rank": 10
    },
    {
@@ -13970,7 +13970,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-15",
       "player": "Alperen Sengun",
       "need": 15,
-      "got": 21,
+      "got": 25,
       "met": true,
       "pm": 89
      },
@@ -13992,7 +13992,7 @@
       "ticker": "KXNBAAST-26DEC29HOULAL-HOUASENGUN28-8",
       "player": "Alperen Sengun",
       "need": 8,
-      "got": 5,
+      "got": 6,
       "met": false,
       "pm": 50
      },
@@ -14011,15 +14011,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4871144",
     "ok": 3,
-    "min": "30",
+    "min": "34",
     "rank": 20
    },
    {
@@ -14084,10 +14084,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4592691",
@@ -14543,7 +14543,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUASENGUN28-15",
       "player": "Alperen Sengun",
       "need": 15,
-      "got": 21,
+      "got": 25,
       "met": true,
       "pm": 89
      },
@@ -14565,7 +14565,7 @@
       "ticker": "KXNBAAST-26DEC29HOULAL-HOUASENGUN28-8",
       "player": "Alperen Sengun",
       "need": 8,
-      "got": 5,
+      "got": 6,
       "met": false,
       "pm": 50
      },
@@ -14584,15 +14584,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4871144",
     "ok": 3,
-    "min": "30",
+    "min": "34",
     "rank": 28
    },
    {
@@ -14657,15 +14657,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "2991230",
     "ok": 2,
-    "min": "26",
+    "min": "30",
     "rank": 29
    },
    {
@@ -14803,15 +14803,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4066457",
     "ok": 2,
-    "min": "30",
+    "min": "31",
     "rank": 31
    },
    {
@@ -14981,7 +14981,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-LALLDONCIC77-40",
       "player": "Luka Dončić",
       "need": 40,
-      "got": 33,
+      "got": 37,
       "met": false,
       "pm": 37
      },
@@ -15022,15 +15022,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "3945274",
     "ok": 2,
-    "min": "28",
+    "min": "30",
     "rank": 34
    },
    {
@@ -16179,10 +16179,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4592691",
@@ -16565,7 +16565,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUJSMITH10-10",
       "player": "Jabari Smith Jr.",
       "need": 10,
-      "got": 11,
+      "got": 13,
       "met": true,
       "pm": 79
      },
@@ -16606,15 +16606,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4432639",
     "ok": 2,
-    "min": "30",
+    "min": "33",
     "rank": 56
    },
    {
@@ -16784,7 +16784,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-8",
       "player": "Walker Kessler",
       "need": 8,
-      "got": 11,
+      "got": 12,
       "met": true,
       "pm": 84
      },
@@ -16814,15 +16814,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4433136",
     "ok": 3,
-    "min": "28",
+    "min": "30",
     "rank": 59
    },
    {
@@ -16887,15 +16887,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "2991230",
     "ok": 2,
-    "min": "26",
+    "min": "30",
     "rank": 60
    },
    {
@@ -16930,7 +16930,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-LALWKESSLER14-8",
       "player": "Walker Kessler",
       "need": 8,
-      "got": 11,
+      "got": 12,
       "met": true,
       "pm": 84
      },
@@ -16960,15 +16960,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4433136",
     "ok": 3,
-    "min": "28",
+    "min": "30",
     "rank": 61
    },
    {
@@ -17179,10 +17179,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "3202",
@@ -17752,15 +17752,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4066457",
     "ok": 2,
-    "min": "30",
+    "min": "31",
     "rank": 72
    },
    {
@@ -18179,15 +18179,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "2990992",
     "ok": 2,
-    "min": "12",
+    "min": "13",
     "rank": 78
    },
    {
@@ -18430,7 +18430,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUATHOMPSON1-15",
       "player": "Amen Thompson",
       "need": 15,
-      "got": 8,
+      "got": 11,
       "met": false,
       "pm": 60
      },
@@ -18441,7 +18441,7 @@
       "ticker": "KXNBAREB-26DEC29HOULAL-HOUATHOMPSON1-10",
       "player": "Amen Thompson",
       "need": 10,
-      "got": 5,
+      "got": 7,
       "met": false,
       "pm": 24
      },
@@ -18452,7 +18452,7 @@
       "ticker": "KXNBAAST-26DEC29HOULAL-HOUATHOMPSON1-4",
       "player": "Amen Thompson",
       "need": 4,
-      "got": 7,
+      "got": 8,
       "met": true,
       "pm": 46
      },
@@ -18463,23 +18463,23 @@
       "ticker": "KXNBASTL-26DEC29HOULAL-HOUATHOMPSON1-1",
       "player": "Amen Thompson",
       "need": 1,
-      "got": 0,
-      "met": false,
+      "got": 1,
+      "met": true,
       "pm": 65
      }
     ],
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4684740",
-    "ok": 1,
-    "min": "30",
+    "ok": 2,
+    "min": "34",
     "rank": 82
    },
    {
@@ -18711,7 +18711,7 @@
       "ticker": "KXNBAPTS-26DEC29HOULAL-HOUJSMITH10-10",
       "player": "Jabari Smith Jr.",
       "need": 10,
-      "got": 11,
+      "got": 13,
       "met": true,
       "pm": 79
      },
@@ -18752,15 +18752,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:00",
+    "clock": "6:08",
     "score": [
-     "83",
-     "102"
+     "95",
+     "111"
     ],
     "espn_event": "401910219",
     "player_id": "4432639",
     "ok": 2,
-    "min": "30",
+    "min": "33",
     "rank": 86
    },
    {
