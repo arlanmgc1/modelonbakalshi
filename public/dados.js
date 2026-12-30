@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T14:54:27",
- "updated_label": "30 Dec 2026 · 14:54",
+ "updated": "2026-12-30T15:04:30",
+ "updated_label": "30 Dec 2026 · 15:04",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -16144,11 +16144,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 58,
-   "stake": 29.0,
-   "ev_avg": 45.4,
-   "odd_avg": 12.55,
-   "ev_expected": 13.15,
+   "n": 59,
+   "stake": 29.5,
+   "ev_avg": 45.3,
+   "odd_avg": 12.58,
+   "ev_expected": 13.35,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -16156,7 +16156,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 26,
+   "aguardando": 27,
    "data": "2026-12-30"
   },
   "games": [
@@ -16255,9 +16255,9 @@ window.DADOS = {
     "home_color": "4e008e",
     "tip": "",
     "date": "",
-    "n": 4,
-    "ev_avg": 24.5,
-    "odd_avg": 11.77,
+    "n": 5,
+    "ev_avg": 27.6,
+    "odd_avg": 12.23,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -18163,6 +18163,79 @@ window.DADOS = {
     "rank": 24
    },
    {
+    "id": 59,
+    "player": "Landry Shamet",
+    "game": "26DEC30NYKUTA",
+    "odd": 14.07,
+    "ev": 39.9,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T15:03",
+    "resultado": null,
+    "pg": 6.54,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 20,
+      "ticker": "KXNBAPTS-26DEC30NYKUTA-NYKLSHAMET44-15",
+      "player": "Landry Shamet",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 69,
+      "ticker": "KXNBAREB-26DEC30NYKUTA-NYKLSHAMET44-2",
+      "player": "Landry Shamet",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 67
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 53,
+      "ticker": "KXNBAAST-26DEC30NYKUTA-NYKLSHAMET44-2",
+      "player": "Landry Shamet",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 50
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 61,
+      "ticker": "KXNBA3PT-26DEC30NYKUTA-NYKLSHAMET44-2",
+      "player": "Landry Shamet",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 72
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910224",
+    "player_id": "3914044",
+    "ok": 0,
+    "min": null,
+    "rank": 25
+   },
+   {
     "id": 53,
     "player": "Jaylen Brown",
     "game": "26DEC30PHIPHX",
@@ -18233,7 +18306,7 @@ window.DADOS = {
     "player_id": "3917376",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 32,
@@ -18295,7 +18368,7 @@ window.DADOS = {
     "player_id": "5124612",
     "ok": 2,
     "min": "30",
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 38,
@@ -18368,7 +18441,7 @@ window.DADOS = {
     "player_id": "4277905",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 39,
@@ -18441,7 +18514,7 @@ window.DADOS = {
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 5,
@@ -18514,7 +18587,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 3,
     "min": "33",
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 28,
@@ -18587,7 +18660,7 @@ window.DADOS = {
     "player_id": "2991230",
     "ok": 2,
     "min": "30",
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 29,
@@ -18660,7 +18733,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 1,
     "min": "33",
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 14,
@@ -18733,7 +18806,7 @@ window.DADOS = {
     "player_id": "5142620",
     "ok": 2,
     "min": "30",
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 51,
@@ -18806,7 +18879,7 @@ window.DADOS = {
     "player_id": "4433621",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 48,
@@ -18879,7 +18952,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 15,
@@ -18952,7 +19025,7 @@ window.DADOS = {
     "player_id": "4279888",
     "ok": 1,
     "min": "31",
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 45,
@@ -19025,7 +19098,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 24,
@@ -19098,7 +19171,7 @@ window.DADOS = {
     "player_id": "4066457",
     "ok": 2,
     "min": "35",
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 10,
@@ -19171,7 +19244,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 2,
     "min": "29",
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 19,
@@ -19244,7 +19317,7 @@ window.DADOS = {
     "player_id": "3059318",
     "ok": 2,
     "min": "28",
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 16,
@@ -19306,7 +19379,7 @@ window.DADOS = {
     "player_id": "3064514",
     "ok": 3,
     "min": "35",
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 31,
@@ -19379,7 +19452,7 @@ window.DADOS = {
     "player_id": "2990992",
     "ok": 2,
     "min": "16",
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 6,
@@ -19452,7 +19525,7 @@ window.DADOS = {
     "player_id": "1966",
     "ok": 3,
     "min": "23",
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 40,
@@ -19525,7 +19598,7 @@ window.DADOS = {
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 41,
@@ -19598,7 +19671,7 @@ window.DADOS = {
     "player_id": "4278402",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 58,
@@ -19671,7 +19744,7 @@ window.DADOS = {
     "player_id": "4278585",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 49,
@@ -19744,7 +19817,7 @@ window.DADOS = {
     "player_id": "4593841",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 20,
@@ -19817,7 +19890,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 2,
     "min": "33",
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 55,
@@ -19890,7 +19963,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 33,
@@ -19963,7 +20036,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 11,
@@ -20036,7 +20109,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 2,
     "min": "29",
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 34,
@@ -20109,7 +20182,7 @@ window.DADOS = {
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 57,
@@ -20182,7 +20255,7 @@ window.DADOS = {
     "player_id": "3078576",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 35,
@@ -20255,7 +20328,7 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 50,
@@ -20328,7 +20401,7 @@ window.DADOS = {
     "player_id": "4709138",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 42,
@@ -20401,7 +20474,7 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 52,
@@ -20474,7 +20547,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 54,
@@ -20547,7 +20620,7 @@ window.DADOS = {
     "player_id": "2595516",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    },
    {
     "id": 56,
@@ -20620,20 +20693,20 @@ window.DADOS = {
     "player_id": "4873138",
     "ok": 0,
     "min": null,
-    "rank": 58
+    "rank": 59
    }
   ],
   "modelo": {
-   "n": 115,
+   "n": 116,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 26,
+   "abertos": 27,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.61,
-   "ev_avg": 59.7,
+   "odd_avg": 12.62,
+   "ev_avg": 59.5,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -20659,8 +20732,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.55,
-     "ev_avg": 45.4,
+     "odd_avg": 12.58,
+     "ev_avg": 45.3,
      "cum": -6.02
     }
    ],
@@ -22883,6 +22956,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 6.51,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Landry Shamet",
+     "odd": 14.07,
+     "ev": 39.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 6.54,
      "pl": null
     }
    ],
