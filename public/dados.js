@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T20:05:19",
- "updated_label": "30 Dec 2026 · 20:05",
+ "updated": "2026-12-30T20:15:10",
+ "updated_label": "30 Dec 2026 · 20:15",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 189,
-  "stake": 93.0,
-  "ev_avg": 27.8,
+  "n": 190,
+  "stake": 93.4,
+  "ev_avg": 27.7,
   "odd_avg": 9.35,
-  "ev_expected": 25.82,
+  "ev_expected": 25.92,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 61,
+  "aguardando": 62,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -117,9 +117,9 @@ window.DADOS = {
    "home_color": "4e008e",
    "tip": "",
    "date": "",
-   "n": 10,
-   "ev_avg": 25.2,
-   "odd_avg": 10.03,
+   "n": 11,
+   "ev_avg": 24.9,
+   "odd_avg": 9.92,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -10827,6 +10827,75 @@ window.DADOS = {
    "rank": 153
   },
   {
+   "id": 190,
+   "player": "Jaxson Hayes",
+   "game": "26DEC30NYKUTA",
+   "odd": 8.82,
+   "ev": 21.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.44,
+   "data": "2026-12-30T20:12",
+   "resultado": null,
+   "pg": 3.44,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 81,
+     "ticker": "KXNBAPTS-26DEC30NYKUTA-UTAJHAYES11-5",
+     "player": "Jaxson Hayes",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 30,
+     "ticker": "KXNBAREB-26DEC30NYKUTA-UTAJHAYES11-8",
+     "player": "Jaxson Hayes",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 54,
+     "ticker": "KXNBAAST-26DEC30NYKUTA-UTAJHAYES11-2",
+     "player": "Jaxson Hayes",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "1+ blk",
+     "ask": 60,
+     "ticker": "KXNBABLK-26DEC30NYKUTA-UTAJHAYES11-1",
+     "player": "Jaxson Hayes",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910224",
+   "player_id": "4397077",
+   "ok": 0,
+   "min": null,
+   "rank": 154
+  },
+  {
    "id": 140,
    "player": "Alex Sarr",
    "game": "26DEC30WASTOR",
@@ -10893,7 +10962,7 @@ window.DADOS = {
    "player_id": "5160992",
    "ok": 0,
    "min": null,
-   "rank": 154
+   "rank": 155
   },
   {
    "id": 119,
@@ -10962,7 +11031,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 155
+   "rank": 156
   },
   {
    "id": 183,
@@ -11021,7 +11090,7 @@ window.DADOS = {
    "player_id": "4278129",
    "ok": 0,
    "min": null,
-   "rank": 156
+   "rank": 157
   },
   {
    "id": 77,
@@ -11090,7 +11159,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 157
+   "rank": 158
   },
   {
    "id": 133,
@@ -11149,7 +11218,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 158
+   "rank": 159
   },
   {
    "id": 71,
@@ -11218,7 +11287,7 @@ window.DADOS = {
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 159
+   "rank": 160
   },
   {
    "id": 144,
@@ -11287,7 +11356,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 160
+   "rank": 161
   },
   {
    "id": 174,
@@ -11356,7 +11425,7 @@ window.DADOS = {
    "player_id": "4432241",
    "ok": 0,
    "min": null,
-   "rank": 161
+   "rank": 162
   },
   {
    "id": 36,
@@ -11425,7 +11494,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 162
+   "rank": 163
   },
   {
    "id": 56,
@@ -11494,7 +11563,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 163
+   "rank": 164
   },
   {
    "id": 61,
@@ -11563,7 +11632,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 164
+   "rank": 165
   },
   {
    "id": 68,
@@ -11632,7 +11701,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 165
+   "rank": 166
   },
   {
    "id": 92,
@@ -11701,7 +11770,7 @@ window.DADOS = {
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 166
+   "rank": 167
   },
   {
    "id": 65,
@@ -11770,7 +11839,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 167
+   "rank": 168
   },
   {
    "id": 76,
@@ -11839,7 +11908,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 168
+   "rank": 169
   },
   {
    "id": 108,
@@ -11908,7 +11977,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 169
+   "rank": 170
   },
   {
    "id": 145,
@@ -11977,7 +12046,7 @@ window.DADOS = {
    "player_id": "4278402",
    "ok": 0,
    "min": null,
-   "rank": 170
+   "rank": 171
   },
   {
    "id": 179,
@@ -12036,7 +12105,7 @@ window.DADOS = {
    "player_id": "4278067",
    "ok": 0,
    "min": null,
-   "rank": 171
+   "rank": 172
   },
   {
    "id": 37,
@@ -12095,7 +12164,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 172
+   "rank": 173
   },
   {
    "id": 172,
@@ -12164,7 +12233,7 @@ window.DADOS = {
    "player_id": "4873138",
    "ok": 0,
    "min": null,
-   "rank": 173
+   "rank": 174
   },
   {
    "id": 38,
@@ -12223,7 +12292,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 174
+   "rank": 175
   },
   {
    "id": 80,
@@ -12292,7 +12361,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 175
+   "rank": 176
   },
   {
    "id": 60,
@@ -12361,7 +12430,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 176
+   "rank": 177
   },
   {
    "id": 134,
@@ -12420,7 +12489,7 @@ window.DADOS = {
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 177
+   "rank": 178
   },
   {
    "id": 158,
@@ -12489,7 +12558,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 178
+   "rank": 179
   },
   {
    "id": 97,
@@ -12558,7 +12627,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 179
+   "rank": 180
   },
   {
    "id": 168,
@@ -12627,7 +12696,7 @@ window.DADOS = {
    "player_id": "4888725",
    "ok": 0,
    "min": null,
-   "rank": 180
+   "rank": 181
   },
   {
    "id": 182,
@@ -12696,7 +12765,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 181
+   "rank": 182
   },
   {
    "id": 51,
@@ -12765,7 +12834,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 182
+   "rank": 183
   },
   {
    "id": 55,
@@ -12834,7 +12903,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 183
+   "rank": 184
   },
   {
    "id": 57,
@@ -12903,7 +12972,7 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 184
+   "rank": 185
   },
   {
    "id": 169,
@@ -12972,7 +13041,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 185
+   "rank": 186
   },
   {
    "id": 175,
@@ -13041,7 +13110,7 @@ window.DADOS = {
    "player_id": "5238230",
    "ok": 0,
    "min": null,
-   "rank": 186
+   "rank": 187
   },
   {
    "id": 159,
@@ -13110,7 +13179,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 187
+   "rank": 188
   },
   {
    "id": 176,
@@ -13179,7 +13248,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 188
+   "rank": 189
   },
   {
    "id": 150,
@@ -13248,15 +13317,15 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 189
+   "rank": 190
   }
  ],
  "nosso": {
-  "n": 219,
+  "n": 220,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 64,
+  "abertos": 65,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
@@ -13301,7 +13370,7 @@ window.DADOS = {
     "stake": 14.5,
     "lucro": -7.4,
     "odd_avg": 8.93,
-    "ev_avg": 27.3,
+    "ev_avg": 27.2,
     "cum": -7.72
    }
   ],
@@ -17356,6 +17425,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.44,
     "pg": 2.01,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Jaxson Hayes",
+    "odd": 8.82,
+    "ev": 21.7,
+    "res": null,
+    "unidade": 0.44,
+    "pg": 3.44,
     "pl": null
    }
   ]
