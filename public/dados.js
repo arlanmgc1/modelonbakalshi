@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T06:12:10",
- "updated_label": "30 Dec 2026 · 06:12",
+ "updated": "2026-12-30T06:22:10",
+ "updated_label": "30 Dec 2026 · 06:22",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 139,
-  "stake": 68.3,
+  "n": 140,
+  "stake": 68.8,
   "ev_avg": 28.4,
-  "odd_avg": 9.54,
-  "ev_expected": 19.46,
+  "odd_avg": 9.5,
+  "ev_expected": 19.56,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 11,
+  "aguardando": 12,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -90,9 +90,9 @@ window.DADOS = {
    "home_color": "d91244",
    "tip": "",
    "date": "",
-   "n": 3,
-   "ev_avg": 32.4,
-   "odd_avg": 11.14,
+   "n": 4,
+   "ev_avg": 29.7,
+   "odd_avg": 9.35,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -8391,6 +8391,75 @@ window.DADOS = {
    "rank": 118
   },
   {
+   "id": 140,
+   "player": "Alex Sarr",
+   "game": "26DEC30WASTOR",
+   "odd": 3.97,
+   "ev": 21.6,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T06:20",
+   "resultado": null,
+   "pg": 1.48,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 74,
+     "ticker": "KXNBAPTS-26DEC30WASTOR-WASASARR20-10",
+     "player": "Alex Sarr",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-26DEC30WASTOR-WASASARR20-6",
+     "player": "Alex Sarr",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 51,
+     "ticker": "KXNBAAST-26DEC30WASTOR-WASASARR20-2",
+     "player": "Alex Sarr",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 75,
+     "ticker": "KXNBA3PT-26DEC30WASTOR-WASASARR20-1",
+     "player": "Alex Sarr",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910221",
+   "player_id": "5160992",
+   "ok": 0,
+   "min": null,
+   "rank": 119
+  },
+  {
    "id": 119,
    "player": "Tyrese Maxey",
    "game": "26DEC29PHISAC",
@@ -8457,7 +8526,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 119
+   "rank": 120
   },
   {
    "id": 77,
@@ -8526,7 +8595,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 120
+   "rank": 121
   },
   {
    "id": 133,
@@ -8585,7 +8654,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 121
+   "rank": 122
   },
   {
    "id": 71,
@@ -8654,7 +8723,7 @@ window.DADOS = {
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 122
+   "rank": 123
   },
   {
    "id": 36,
@@ -8723,7 +8792,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 123
+   "rank": 124
   },
   {
    "id": 56,
@@ -8792,7 +8861,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 124
+   "rank": 125
   },
   {
    "id": 61,
@@ -8861,7 +8930,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 125
+   "rank": 126
   },
   {
    "id": 68,
@@ -8930,7 +8999,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 126
+   "rank": 127
   },
   {
    "id": 92,
@@ -8999,7 +9068,7 @@ window.DADOS = {
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 127
+   "rank": 128
   },
   {
    "id": 65,
@@ -9068,7 +9137,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 128
+   "rank": 129
   },
   {
    "id": 76,
@@ -9137,7 +9206,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 129
+   "rank": 130
   },
   {
    "id": 108,
@@ -9206,7 +9275,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 130
+   "rank": 131
   },
   {
    "id": 37,
@@ -9265,7 +9334,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 131
+   "rank": 132
   },
   {
    "id": 38,
@@ -9324,7 +9393,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 132
+   "rank": 133
   },
   {
    "id": 80,
@@ -9393,7 +9462,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 133
+   "rank": 134
   },
   {
    "id": 60,
@@ -9462,7 +9531,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 134
+   "rank": 135
   },
   {
    "id": 134,
@@ -9521,7 +9590,7 @@ window.DADOS = {
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 135
+   "rank": 136
   },
   {
    "id": 97,
@@ -9590,7 +9659,7 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 136
+   "rank": 137
   },
   {
    "id": 51,
@@ -9659,7 +9728,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 137
+   "rank": 138
   },
   {
    "id": 55,
@@ -9728,7 +9797,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 138
+   "rank": 139
   },
   {
    "id": 57,
@@ -9797,20 +9866,20 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 139
+   "rank": 140
   }
  ],
  "nosso": {
-  "n": 169,
+  "n": 170,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 14,
+  "abertos": 15,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.62,
-  "ev_avg": 27.9,
+  "odd_avg": 8.59,
+  "ev_avg": 27.8,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
   "hist": [
@@ -9849,8 +9918,8 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 9.07,
-    "ev_avg": 29.1,
+    "odd_avg": 8.94,
+    "ev_avg": 29.0,
     "cum": -7.72
    }
   ],
@@ -13406,6 +13475,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 0.81,
     "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Alex Sarr",
+    "odd": 3.97,
+    "ev": 21.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.48,
+    "pl": null
    }
   ]
  },
@@ -13417,11 +13496,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 40,
-   "stake": 20.0,
-   "ev_avg": 53.7,
-   "odd_avg": 11.23,
-   "ev_expected": 10.75,
+   "n": 42,
+   "stake": 21.0,
+   "ev_avg": 52.0,
+   "odd_avg": 11.67,
+   "ev_expected": 10.91,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -13429,7 +13508,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 8,
+   "aguardando": 10,
    "data": "2026-12-30"
   },
   "games": [
@@ -13486,6 +13565,33 @@ window.DADOS = {
      "0"
     ],
     "espn_event": "401910224"
+   },
+   {
+    "key": "26DEC30PHIPHX",
+    "slug": "",
+    "short": "PHI @ PHX",
+    "away": "Philadelphia 76ers",
+    "home": "Phoenix Suns",
+    "away_abbr": "PHI",
+    "home_abbr": "PHX",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "away_color": "1d428a",
+    "home_color": "29127a",
+    "tip": "",
+    "date": "",
+    "n": 2,
+    "ev_avg": 16.1,
+    "odd_avg": 20.39,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910223"
    },
    {
     "key": "26DEC30WASTOR",
@@ -16136,6 +16242,79 @@ window.DADOS = {
     "rank": 35
    },
    {
+    "id": 41,
+    "player": "Jordan Goodwin",
+    "game": "26DEC30PHIPHX",
+    "odd": 17.25,
+    "ev": 19.4,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:21",
+    "resultado": null,
+    "pg": 8.12,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "5+ pts",
+      "ask": 77,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXJGOODWIN23-5",
+      "player": "Jordan Goodwin",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 73
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 68,
+      "ticker": "KXNBAREB-26DEC30PHIPHX-PHXJGOODWIN23-4",
+      "player": "Jordan Goodwin",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 60
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 25,
+      "ticker": "KXNBAAST-26DEC30PHIPHX-PHXJGOODWIN23-4",
+      "player": "Jordan Goodwin",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 24
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 27,
+      "ticker": "KXNBASTL-26DEC30PHIPHX-PHXJGOODWIN23-2",
+      "player": "Jordan Goodwin",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 40
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910223",
+    "player_id": "4278402",
+    "ok": 0,
+    "min": null,
+    "rank": 36
+   },
+   {
     "id": 20,
     "player": "Jabari Smith Jr.",
     "game": "26DEC29HOULAL",
@@ -16206,7 +16385,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 2,
     "min": "33",
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 33,
@@ -16279,7 +16458,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 11,
@@ -16352,7 +16531,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 2,
     "min": "29",
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 34,
@@ -16425,7 +16604,7 @@ window.DADOS = {
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 35,
@@ -16498,20 +16677,93 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 41
+   },
+   {
+    "id": 42,
+    "player": "Dejounte Murray",
+    "game": "26DEC30PHIPHX",
+    "odd": 23.54,
+    "ev": 12.8,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T06:21",
+    "resultado": null,
+    "pg": 11.27,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 20,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXDMURRAY5-20",
+      "player": "Dejounte Murray",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 23
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 27,
+      "ticker": "KXNBAREB-26DEC30PHIPHX-PHXDMURRAY5-6",
+      "player": "Dejounte Murray",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 63,
+      "ticker": "KXNBAAST-26DEC30PHIPHX-PHXDMURRAY5-4",
+      "player": "Dejounte Murray",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 69,
+      "ticker": "KXNBA3PT-26DEC30PHIPHX-PHXDMURRAY5-1",
+      "player": "Dejounte Murray",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 72
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910223",
+    "player_id": "3907497",
+    "ok": 0,
+    "min": null,
+    "rank": 42
    }
   ],
   "modelo": {
-   "n": 97,
+   "n": 99,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 8,
+   "abertos": 10,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.08,
-   "ev_avg": 65.8,
+   "odd_avg": 12.25,
+   "ev_avg": 64.8,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -16537,8 +16789,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 11.23,
-     "ev_avg": 53.7,
+     "odd_avg": 11.67,
+     "ev_avg": 52.0,
      "cum": -6.02
     }
    ],
@@ -18581,6 +18833,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 5.77,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Jordan Goodwin",
+     "odd": 17.25,
+     "ev": 19.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 8.12,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Dejounte Murray",
+     "odd": 23.54,
+     "ev": 12.8,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 11.27,
      "pl": null
     }
    ],
