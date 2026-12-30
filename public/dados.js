@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T20:15:10",
- "updated_label": "30 Dec 2026 · 20:15",
+ "updated": "2026-12-30T20:25:03",
+ "updated_label": "30 Dec 2026 · 20:25",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -17447,11 +17447,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 65,
-   "stake": 32.5,
-   "ev_avg": 47.1,
-   "odd_avg": 12.31,
-   "ev_expected": 15.31,
+   "n": 66,
+   "stake": 33.0,
+   "ev_avg": 46.6,
+   "odd_avg": 12.21,
+   "ev_expected": 15.38,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -17459,7 +17459,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 33,
+   "aguardando": 34,
    "data": "2026-12-30"
   },
   "games": [
@@ -17531,9 +17531,9 @@ window.DADOS = {
     "home_color": "1d428a",
     "tip": "",
     "date": "",
-    "n": 8,
-    "ev_avg": 36.4,
-    "odd_avg": 9.38,
+    "n": 9,
+    "ev_avg": 33.9,
+    "odd_avg": 8.98,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -21842,6 +21842,79 @@ window.DADOS = {
     "rank": 57
    },
    {
+    "id": 66,
+    "player": "Ausar Thompson",
+    "game": "26DEC30NOPDET",
+    "odd": 5.84,
+    "ev": 13.9,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2026-12-30T20:23",
+    "resultado": null,
+    "pg": 2.42,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 67,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-DETATHOMPSON9-10",
+      "player": "Ausar Thompson",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 71
+     },
+     {
+      "stat": "REB",
+      "line": "10+ reb",
+      "ask": 31,
+      "ticker": "KXNBAREB-26DEC30NOPDET-DETATHOMPSON9-10",
+      "player": "Ausar Thompson",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 34
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 80,
+      "ticker": "KXNBAAST-26DEC30NOPDET-DETATHOMPSON9-4",
+      "player": "Ausar Thompson",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 81,
+      "ticker": "KXNBASTL-26DEC30NOPDET-DETATHOMPSON9-1",
+      "player": "Ausar Thompson",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 84
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "4684742",
+    "ok": 0,
+    "min": null,
+    "rank": 58
+   },
+   {
     "id": 35,
     "player": "Daniss Jenkins",
     "game": "26DEC30NOPDET",
@@ -21912,7 +21985,7 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 58
+    "rank": 59
    },
    {
     "id": 50,
@@ -21985,7 +22058,7 @@ window.DADOS = {
     "player_id": "4709138",
     "ok": 0,
     "min": null,
-    "rank": 59
+    "rank": 60
    },
    {
     "id": 42,
@@ -22058,7 +22131,7 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 60
+    "rank": 61
    },
    {
     "id": 63,
@@ -22131,7 +22204,7 @@ window.DADOS = {
     "player_id": "3934719",
     "ok": 0,
     "min": null,
-    "rank": 61
+    "rank": 62
    },
    {
     "id": 60,
@@ -22204,7 +22277,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 62
+    "rank": 63
    },
    {
     "id": 52,
@@ -22277,7 +22350,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 63
+    "rank": 64
    },
    {
     "id": 54,
@@ -22350,7 +22423,7 @@ window.DADOS = {
     "player_id": "2595516",
     "ok": 0,
     "min": null,
-    "rank": 64
+    "rank": 65
    },
    {
     "id": 56,
@@ -22423,20 +22496,20 @@ window.DADOS = {
     "player_id": "4873138",
     "ok": 0,
     "min": null,
-    "rank": 65
+    "rank": 66
    }
   ],
   "modelo": {
-   "n": 122,
+   "n": 123,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 33,
+   "abertos": 34,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.48,
-   "ev_avg": 59.8,
+   "odd_avg": 12.43,
+   "ev_avg": 59.4,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -22462,8 +22535,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.31,
-     "ev_avg": 47.1,
+     "odd_avg": 12.21,
+     "ev_avg": 46.6,
      "cum": -6.02
     }
    ],
@@ -24756,6 +24829,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 5.52,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Ausar Thompson",
+     "odd": 5.84,
+     "ev": 13.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.42,
      "pl": null
     }
    ],
