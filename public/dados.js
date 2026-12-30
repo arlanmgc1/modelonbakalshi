@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-30T10:15:17",
- "updated_label": "30 Dec 2026 · 10:15",
+ "updated": "2026-12-30T10:24:37",
+ "updated_label": "30 Dec 2026 · 10:24",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 166,
-  "stake": 81.8,
-  "ev_avg": 28.1,
-  "odd_avg": 9.25,
-  "ev_expected": 23.04,
+  "n": 169,
+  "stake": 83.3,
+  "ev_avg": 28.0,
+  "odd_avg": 9.38,
+  "ev_expected": 23.36,
   "liquidados": 125,
   "greens": 14,
   "reds": 111,
@@ -18,7 +18,7 @@ window.DADOS = {
   "stake_liq": 61.33,
   "roi": -17.4,
   "vivos": 0,
-  "aguardando": 38,
+  "aguardando": 41,
   "data": "2026-12-29–2026-12-30"
  },
  "games": [
@@ -36,9 +36,9 @@ window.DADOS = {
    "home_color": "ce1141",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 26.5,
-   "odd_avg": 9.21,
+   "n": 8,
+   "ev_avg": 26.1,
+   "odd_avg": 11.46,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -144,9 +144,9 @@ window.DADOS = {
    "home_color": "29127a",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 25.6,
-   "odd_avg": 5.77,
+   "n": 7,
+   "ev_avg": 24.1,
+   "odd_avg": 7.32,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -8176,6 +8176,75 @@ window.DADOS = {
    "rank": 114
   },
   {
+   "id": 167,
+   "player": "Derrick White",
+   "game": "26DEC30BOSCHI",
+   "odd": 27.2,
+   "ev": 23.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T10:21",
+   "resultado": null,
+   "pg": 13.1,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC30BOSCHI-BOSDWHITE9-20",
+     "player": "Derrick White",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 21,
+     "ticker": "KXNBAREB-26DEC30BOSCHI-BOSDWHITE9-6",
+     "player": "Derrick White",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 73,
+     "ticker": "KXNBAAST-26DEC30BOSCHI-BOSDWHITE9-4",
+     "player": "Derrick White",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 66,
+     "ticker": "KXNBA3PT-26DEC30BOSCHI-BOSDWHITE9-2",
+     "player": "Derrick White",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910222",
+   "player_id": "3078576",
+   "ok": 0,
+   "min": null,
+   "rank": 115
+  },
+  {
    "id": 126,
    "player": "Joel Embiid",
    "game": "26DEC29PHISAC",
@@ -8242,7 +8311,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 3,
    "min": "28",
-   "rank": 115
+   "rank": 116
   },
   {
    "id": 139,
@@ -8301,7 +8370,7 @@ window.DADOS = {
    "player_id": "4395628",
    "ok": 0,
    "min": null,
-   "rank": 116
+   "rank": 117
   },
   {
    "id": 30,
@@ -8370,7 +8439,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 3,
    "min": "35",
-   "rank": 117
+   "rank": 118
   },
   {
    "id": 31,
@@ -8439,7 +8508,7 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 2,
    "min": "30",
-   "rank": 118
+   "rank": 119
   },
   {
    "id": 32,
@@ -8508,7 +8577,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 1,
    "min": "18",
-   "rank": 119
+   "rank": 120
   },
   {
    "id": 78,
@@ -8577,7 +8646,7 @@ window.DADOS = {
    "player_id": "4065778",
    "ok": 4,
    "min": "31",
-   "rank": 120
+   "rank": 121
   },
   {
    "id": 155,
@@ -8636,7 +8705,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 121
+   "rank": 122
   },
   {
    "id": 161,
@@ -8705,7 +8774,7 @@ window.DADOS = {
    "player_id": "5093267",
    "ok": 0,
    "min": null,
-   "rank": 122
+   "rank": 123
   },
   {
    "id": 33,
@@ -8774,7 +8843,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 3,
    "min": "37",
-   "rank": 123
+   "rank": 124
   },
   {
    "id": 34,
@@ -8843,7 +8912,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 1,
    "min": "23",
-   "rank": 124
+   "rank": 125
   },
   {
    "id": 63,
@@ -8912,7 +8981,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 3,
    "min": "35",
-   "rank": 125
+   "rank": 126
   },
   {
    "id": 95,
@@ -8981,7 +9050,7 @@ window.DADOS = {
    "player_id": "4433083",
    "ok": 2,
    "min": "34",
-   "rank": 126
+   "rank": 127
   },
   {
    "id": 122,
@@ -9050,7 +9119,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 127
+   "rank": 128
   },
   {
    "id": 64,
@@ -9119,7 +9188,7 @@ window.DADOS = {
    "player_id": "3133603",
    "ok": 2,
    "min": "33",
-   "rank": 128
+   "rank": 129
   },
   {
    "id": 54,
@@ -9188,7 +9257,7 @@ window.DADOS = {
    "player_id": "4066320",
    "ok": 1,
    "min": "27",
-   "rank": 129
+   "rank": 130
   },
   {
    "id": 118,
@@ -9257,7 +9326,7 @@ window.DADOS = {
    "player_id": "4065732",
    "ok": 1,
    "min": "30",
-   "rank": 130
+   "rank": 131
   },
   {
    "id": 149,
@@ -9326,7 +9395,7 @@ window.DADOS = {
    "player_id": "5142718",
    "ok": 0,
    "min": null,
-   "rank": 131
+   "rank": 132
   },
   {
    "id": 163,
@@ -9395,7 +9464,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 132
+   "rank": 133
   },
   {
    "id": 70,
@@ -9464,7 +9533,7 @@ window.DADOS = {
    "player_id": "4431736",
    "ok": 3,
    "min": "37",
-   "rank": 133
+   "rank": 134
   },
   {
    "id": 165,
@@ -9533,7 +9602,7 @@ window.DADOS = {
    "player_id": "4711272",
    "ok": 0,
    "min": null,
-   "rank": 134
+   "rank": 135
   },
   {
    "id": 62,
@@ -9602,7 +9671,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 2,
    "min": "28",
-   "rank": 135
+   "rank": 136
   },
   {
    "id": 35,
@@ -9671,7 +9740,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 1,
    "min": "22",
-   "rank": 136
+   "rank": 137
   },
   {
    "id": 75,
@@ -9740,7 +9809,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 2,
    "min": "23",
-   "rank": 137
+   "rank": 138
   },
   {
    "id": 79,
@@ -9809,7 +9878,7 @@ window.DADOS = {
    "player_id": "4431679",
    "ok": 0,
    "min": "21",
-   "rank": 138
+   "rank": 139
   },
   {
    "id": 157,
@@ -9878,7 +9947,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 139
+   "rank": 140
   },
   {
    "id": 140,
@@ -9947,7 +10016,7 @@ window.DADOS = {
    "player_id": "5160992",
    "ok": 0,
    "min": null,
-   "rank": 140
+   "rank": 141
   },
   {
    "id": 119,
@@ -10016,7 +10085,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 141
+   "rank": 142
   },
   {
    "id": 77,
@@ -10085,7 +10154,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 2,
    "min": "33",
-   "rank": 142
+   "rank": 143
   },
   {
    "id": 133,
@@ -10144,7 +10213,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 143
+   "rank": 144
   },
   {
    "id": 71,
@@ -10213,7 +10282,7 @@ window.DADOS = {
    "player_id": "4432810",
    "ok": 3,
    "min": "17",
-   "rank": 144
+   "rank": 145
   },
   {
    "id": 144,
@@ -10282,7 +10351,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 145
+   "rank": 146
   },
   {
    "id": 36,
@@ -10351,7 +10420,7 @@ window.DADOS = {
    "player_id": "4903027",
    "ok": 4,
    "min": "34",
-   "rank": 146
+   "rank": 147
   },
   {
    "id": 56,
@@ -10420,7 +10489,7 @@ window.DADOS = {
    "player_id": "4683021",
    "ok": 3,
    "min": "36",
-   "rank": 147
+   "rank": 148
   },
   {
    "id": 61,
@@ -10489,7 +10558,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 148
+   "rank": 149
   },
   {
    "id": 68,
@@ -10558,7 +10627,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 2,
    "min": "32",
-   "rank": 149
+   "rank": 150
   },
   {
    "id": 92,
@@ -10627,7 +10696,7 @@ window.DADOS = {
    "player_id": "4592479",
    "ok": 2,
    "min": "28",
-   "rank": 150
+   "rank": 151
   },
   {
    "id": 65,
@@ -10696,7 +10765,7 @@ window.DADOS = {
    "player_id": "4278355",
    "ok": 3,
    "min": "21",
-   "rank": 151
+   "rank": 152
   },
   {
    "id": 76,
@@ -10765,7 +10834,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 1,
    "min": "35",
-   "rank": 152
+   "rank": 153
   },
   {
    "id": 108,
@@ -10834,7 +10903,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 2,
    "min": "37",
-   "rank": 153
+   "rank": 154
   },
   {
    "id": 145,
@@ -10903,7 +10972,7 @@ window.DADOS = {
    "player_id": "4278402",
    "ok": 0,
    "min": null,
-   "rank": 154
+   "rank": 155
   },
   {
    "id": 37,
@@ -10962,7 +11031,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 1,
    "min": "33",
-   "rank": 155
+   "rank": 156
   },
   {
    "id": 38,
@@ -11021,7 +11090,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 2,
    "min": "25",
-   "rank": 156
+   "rank": 157
   },
   {
    "id": 80,
@@ -11090,7 +11159,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 3,
    "min": "23",
-   "rank": 157
+   "rank": 158
   },
   {
    "id": 60,
@@ -11159,7 +11228,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 3,
    "min": "23",
-   "rank": 158
+   "rank": 159
   },
   {
    "id": 134,
@@ -11218,7 +11287,7 @@ window.DADOS = {
    "player_id": "4278562",
    "ok": 0,
    "min": null,
-   "rank": 159
+   "rank": 160
   },
   {
    "id": 158,
@@ -11287,7 +11356,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 160
+   "rank": 161
   },
   {
    "id": 97,
@@ -11356,7 +11425,76 @@ window.DADOS = {
    "player_id": "5041935",
    "ok": 1,
    "min": "25",
-   "rank": 161
+   "rank": 162
+  },
+  {
+   "id": 168,
+   "player": "Ryan Dunn",
+   "game": "26DEC30PHIPHX",
+   "odd": 6.02,
+   "ev": 20.3,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-30T10:21",
+   "resultado": null,
+   "pg": 2.51,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 63,
+     "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXRDUNN0-5",
+     "player": "Ryan Dunn",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-26DEC30PHIPHX-PHXRDUNN0-4",
+     "player": "Ryan Dunn",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 45,
+     "ticker": "KXNBAAST-26DEC30PHIPHX-PHXRDUNN0-2",
+     "player": "Ryan Dunn",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 61,
+     "ticker": "KXNBASTL-26DEC30PHIPHX-PHXRDUNN0-1",
+     "player": "Ryan Dunn",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910223",
+   "player_id": "4888725",
+   "ok": 0,
+   "min": null,
+   "rank": 163
   },
   {
    "id": 51,
@@ -11425,7 +11563,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 3,
    "min": "30",
-   "rank": 162
+   "rank": 164
   },
   {
    "id": 55,
@@ -11494,7 +11632,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 1,
    "min": "20",
-   "rank": 163
+   "rank": 165
   },
   {
    "id": 57,
@@ -11563,7 +11701,76 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 3,
    "min": "29",
-   "rank": 164
+   "rank": 166
+  },
+  {
+   "id": 169,
+   "player": "Jaylen Brown",
+   "game": "26DEC30PHIPHX",
+   "odd": 16.37,
+   "ev": 20.2,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-30T10:21",
+   "resultado": null,
+   "pg": 7.68,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-26DEC30PHIPHX-PHIJBROWN7-25",
+     "player": "Jaylen Brown",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 21,
+     "ticker": "KXNBAREB-26DEC30PHIPHX-PHIJBROWN7-8",
+     "player": "Jaylen Brown",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 85,
+     "ticker": "KXNBAAST-26DEC30PHIPHX-PHIJBROWN7-2",
+     "player": "Jaylen Brown",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 74,
+     "ticker": "KXNBASTL-26DEC30PHIPHX-PHIJBROWN7-1",
+     "player": "Jaylen Brown",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910223",
+   "player_id": "3917376",
+   "ok": 0,
+   "min": null,
+   "rank": 167
   },
   {
    "id": 159,
@@ -11632,7 +11839,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 165
+   "rank": 168
   },
   {
    "id": 150,
@@ -11701,20 +11908,20 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 166
+   "rank": 169
   }
  ],
  "nosso": {
-  "n": 196,
+  "n": 199,
   "liquidados": 155,
   "greens": 23,
   "reds": 132,
-  "abertos": 41,
+  "abertos": 44,
   "stake": 76.33,
   "lucro": -7.72,
   "roi": -10.1,
-  "odd_avg": 8.5,
-  "ev_avg": 27.7,
+  "odd_avg": 8.62,
+  "ev_avg": 27.6,
   "desde": "2026-12-28",
   "ate": "2026-12-30",
   "hist": [
@@ -11753,8 +11960,8 @@ window.DADOS = {
     "reds": 26,
     "stake": 14.5,
     "lucro": -7.4,
-    "odd_avg": 8.54,
-    "ev_avg": 28.1,
+    "odd_avg": 8.89,
+    "ev_avg": 27.8,
     "cum": -7.72
    }
   ],
@@ -15579,6 +15786,36 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.48,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Derrick White",
+    "odd": 27.2,
+    "ev": 23.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 13.1,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Ryan Dunn",
+    "odd": 6.02,
+    "ev": 20.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.51,
+    "pl": null
+   },
+   {
+    "data": "2026-12-30",
+    "player": "Jaylen Brown",
+    "odd": 16.37,
+    "ev": 20.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 7.68,
     "pl": null
    }
   ]
