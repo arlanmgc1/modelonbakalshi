@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-30T07:33:33",
- "updated_label": "30 Dec 2026 · 07:33",
+ "updated": "2026-12-30T07:43:55",
+ "updated_label": "30 Dec 2026 · 07:43",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -14959,11 +14959,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 50,
-   "stake": 25.0,
-   "ev_avg": 49.6,
-   "odd_avg": 12.31,
-   "ev_expected": 12.39,
+   "n": 52,
+   "stake": 26.0,
+   "ev_avg": 48.5,
+   "odd_avg": 12.16,
+   "ev_expected": 12.61,
    "liquidados": 32,
    "greens": 3,
    "reds": 29,
@@ -14971,7 +14971,7 @@ window.DADOS = {
    "stake_liq": 16.0,
    "roi": -27.6,
    "vivos": 0,
-   "aguardando": 18,
+   "aguardando": 20,
    "data": "2026-12-30"
   },
   "games": [
@@ -15043,9 +15043,9 @@ window.DADOS = {
     "home_color": "1d428a",
     "tip": "",
     "date": "",
-    "n": 7,
-    "ev_avg": 37.1,
-    "odd_avg": 9.25,
+    "n": 8,
+    "ev_avg": 36.4,
+    "odd_avg": 9.38,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -15097,9 +15097,9 @@ window.DADOS = {
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 16.1,
-    "odd_avg": 20.39,
+    "n": 3,
+    "ev_avg": 14.5,
+    "odd_avg": 15.75,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -17478,6 +17478,79 @@ window.DADOS = {
     "rank": 31
    },
    {
+    "id": 51,
+    "player": "Jalen Duren",
+    "game": "26DEC30NOPDET",
+    "odd": 10.26,
+    "ev": 31.9,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T07:43",
+    "resultado": null,
+    "pg": 4.63,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 29,
+      "ticker": "KXNBAPTS-26DEC30NOPDET-DETJDUREN0-15",
+      "player": "Jalen Duren",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 41
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 68,
+      "ticker": "KXNBAREB-26DEC30NOPDET-DETJDUREN0-6",
+      "player": "Jalen Duren",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 53,
+      "ticker": "KXNBAAST-26DEC30NOPDET-DETJDUREN0-2",
+      "player": "Jalen Duren",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 41
+     },
+     {
+      "stat": "BLK",
+      "line": "1+ blk",
+      "ask": 61,
+      "ticker": "KXNBABLK-26DEC30NOPDET-DETJDUREN0-1",
+      "player": "Jalen Duren",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 95
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910220",
+    "player_id": "4433621",
+    "ok": 0,
+    "min": null,
+    "rank": 32
+   },
+   {
     "id": 48,
     "player": "Jayson Tatum",
     "game": "26DEC30BOSCHI",
@@ -17548,7 +17621,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 15,
@@ -17621,7 +17694,7 @@ window.DADOS = {
     "player_id": "4279888",
     "ok": 1,
     "min": "31",
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 45,
@@ -17694,7 +17767,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 24,
@@ -17767,7 +17840,7 @@ window.DADOS = {
     "player_id": "4066457",
     "ok": 2,
     "min": "35",
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 10,
@@ -17840,7 +17913,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 2,
     "min": "29",
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 19,
@@ -17913,7 +17986,7 @@ window.DADOS = {
     "player_id": "3059318",
     "ok": 2,
     "min": "28",
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 16,
@@ -17975,7 +18048,7 @@ window.DADOS = {
     "player_id": "3064514",
     "ok": 3,
     "min": "35",
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 31,
@@ -18048,7 +18121,7 @@ window.DADOS = {
     "player_id": "2990992",
     "ok": 2,
     "min": "16",
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 6,
@@ -18121,7 +18194,7 @@ window.DADOS = {
     "player_id": "1966",
     "ok": 3,
     "min": "23",
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 40,
@@ -18194,7 +18267,7 @@ window.DADOS = {
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 41,
@@ -18267,7 +18340,7 @@ window.DADOS = {
     "player_id": "4278402",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 49,
@@ -18340,7 +18413,7 @@ window.DADOS = {
     "player_id": "4593841",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 20,
@@ -18413,7 +18486,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 2,
     "min": "33",
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 33,
@@ -18486,7 +18559,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 11,
@@ -18559,7 +18632,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 2,
     "min": "29",
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 34,
@@ -18632,7 +18705,7 @@ window.DADOS = {
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 35,
@@ -18705,7 +18778,7 @@ window.DADOS = {
     "player_id": "5107199",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 50,
@@ -18778,7 +18851,7 @@ window.DADOS = {
     "player_id": "4709138",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 42,
@@ -18851,20 +18924,93 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
+   },
+   {
+    "id": 52,
+    "player": "Miles Bridges",
+    "game": "26DEC30PHIPHX",
+    "odd": 6.45,
+    "ev": 11.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-30T07:43",
+    "resultado": null,
+    "pg": 2.72,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 88,
+      "ticker": "KXNBAPTS-26DEC30PHIPHX-PHXMBRIDGES22-10",
+      "player": "Miles Bridges",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 74
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 86,
+      "ticker": "KXNBAREB-26DEC30PHIPHX-PHXMBRIDGES22-4",
+      "player": "Miles Bridges",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 85
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 30,
+      "ticker": "KXNBAAST-26DEC30PHIPHX-PHXMBRIDGES22-4",
+      "player": "Miles Bridges",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 36
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 54,
+      "ticker": "KXNBA3PT-26DEC30PHIPHX-PHXMBRIDGES22-2",
+      "player": "Miles Bridges",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 59
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910223",
+    "player_id": "4066383",
+    "ok": 0,
+    "min": null,
+    "rank": 52
    }
   ],
   "modelo": {
-   "n": 107,
+   "n": 109,
    "liquidados": 89,
    "greens": 7,
    "reds": 82,
-   "abertos": 18,
+   "abertos": 20,
    "stake": 44.5,
    "lucro": -6.01,
    "roi": -13.5,
-   "odd_avg": 12.5,
-   "ev_avg": 62.7,
+   "odd_avg": 12.43,
+   "ev_avg": 62.0,
    "desde": "2026-12-29",
    "ate": "2026-12-30",
    "hist": [
@@ -18890,8 +19036,8 @@ window.DADOS = {
      "reds": 29,
      "stake": 16.0,
      "lucro": -4.42,
-     "odd_avg": 12.31,
-     "ev_avg": 49.6,
+     "odd_avg": 12.16,
+     "ev_avg": 48.5,
      "cum": -6.02
     }
    ],
@@ -21034,6 +21180,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 4.33,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Jalen Duren",
+     "odd": 10.26,
+     "ev": 31.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.63,
+     "pl": null
+    },
+    {
+     "data": "2026-12-30",
+     "player": "Miles Bridges",
+     "odd": 6.45,
+     "ev": 11.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.72,
      "pl": null
     }
    ],
