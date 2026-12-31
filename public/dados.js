@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T09:12:52",
- "updated_label": "31 Dec 2026 · 09:12",
+ "updated": "2026-12-31T09:22:57",
+ "updated_label": "31 Dec 2026 · 09:22",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 64,
-  "stake": 32.0,
-  "ev_avg": 25.9,
-  "odd_avg": 9.8,
-  "ev_expected": 8.29,
+  "n": 65,
+  "stake": 32.5,
+  "ev_avg": 25.8,
+  "odd_avg": 9.7,
+  "ev_expected": 8.4,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 64,
+  "aguardando": 65,
   "data": "2026-12-31"
  },
  "games": [
@@ -118,9 +118,9 @@ window.DADOS = {
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 23.4,
-   "odd_avg": 8.53,
+   "n": 3,
+   "ev_avg": 22.3,
+   "odd_avg": 6.82,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4299,6 +4299,76 @@ window.DADOS = {
    "rank": 59
   },
   {
+   "id": 65,
+   "player": "Luka Dončić",
+   "game": "26DEC31LALNOP",
+   "odd": 3.4,
+   "ev": 20.3,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-31T09:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.2,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "30+ pts",
+     "ask": 68,
+     "ticker": "KXNBAPTS-26DEC31LALNOP-LALLDONCIC77-30",
+     "player": "Luka Dončić",
+     "need": 30,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 64,
+     "ticker": "KXNBAREB-26DEC31LALNOP-LALLDONCIC77-6",
+     "player": "Luka Dončić",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 80,
+     "ticker": "KXNBAAST-26DEC31LALNOP-LALLDONCIC77-6",
+     "player": "Luka Dončić",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-26DEC31LALNOP-LALLDONCIC77-4",
+     "player": "Luka Dončić",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910232",
+   "player_id": "3945274",
+   "ok": 0,
+   "min": null,
+   "rank": 60
+  },
+  {
    "id": 11,
    "player": "Onyeka Okongwu",
    "game": "26DEC31MILATL",
@@ -4366,7 +4436,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 48,
@@ -4436,7 +4506,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 63,
@@ -4506,7 +4576,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 24,
@@ -4576,7 +4646,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 49,
@@ -4646,21 +4716,21 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   }
  ],
  "nosso": {
-  "n": 243,
+  "n": 244,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 64,
+  "abertos": 65,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.96,
-  "ev_avg": 26.8,
+  "odd_avg": 8.94,
+  "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
   "hist": [
@@ -4720,12 +4790,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 64,
+    "pendentes": 65,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.8,
-    "ev_avg": 25.9,
+    "odd_avg": 9.7,
+    "ev_avg": 25.8,
     "cum": -2.24
    }
   ],
@@ -4778,17 +4848,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 64,
+    "n": 65,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 64,
+    "pendentes": 65,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.8,
-    "ev_avg": 25.9
+    "odd_avg": 9.7,
+    "ev_avg": 25.8
    }
   ],
   "curva": [
@@ -9299,6 +9369,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 11.78,
     "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Luka Dončić",
+    "odd": 3.4,
+    "ev": 20.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.2,
+    "pl": null
    }
   ]
  },
@@ -9310,11 +9390,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 43,
-   "stake": 21.5,
-   "ev_avg": 27.6,
-   "odd_avg": 10.41,
-   "ev_expected": 5.94,
+   "n": 45,
+   "stake": 22.5,
+   "ev_avg": 26.9,
+   "odd_avg": 10.23,
+   "ev_expected": 6.04,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9323,7 +9403,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 43,
+   "aguardando": 45,
    "data": "2026-12-31"
   },
   "games": [
@@ -9341,9 +9421,9 @@ window.DADOS = {
     "home_color": "5a2d81",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 32.8,
-    "odd_avg": 10.48,
+    "n": 7,
+    "ev_avg": 29.5,
+    "odd_avg": 9.4,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -9395,9 +9475,9 @@ window.DADOS = {
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 5,
-    "ev_avg": 24.3,
-    "odd_avg": 5.89,
+    "n": 6,
+    "ev_avg": 22.2,
+    "odd_avg": 6.57,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12122,6 +12202,80 @@ window.DADOS = {
     "rank": 36
    },
    {
+    "id": 44,
+    "player": "Zion Williamson",
+    "game": "26DEC31LALNOP",
+    "odd": 9.93,
+    "ev": 11.6,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T09:22",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.46,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "25+ pts",
+      "ask": 30,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPZWILLIAMSON1-25",
+      "player": "Zion Williamson",
+      "need": 25,
+      "got": null,
+      "met": false,
+      "pm": 34
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 75,
+      "ticker": "KXNBAREB-26DEC31LALNOP-NOPZWILLIAMSON1-4",
+      "player": "Zion Williamson",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 82,
+      "ticker": "KXNBAAST-26DEC31LALNOP-NOPZWILLIAMSON1-2",
+      "player": "Zion Williamson",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 38,
+      "ticker": "KXNBASTL-26DEC31LALNOP-NOPZWILLIAMSON1-2",
+      "player": "Zion Williamson",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 39
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910232",
+    "player_id": "4395628",
+    "ok": 0,
+    "min": null,
+    "rank": 37
+   },
+   {
     "id": 8,
     "player": "Naz Reid",
     "game": "26DEC31SASCHA",
@@ -12193,7 +12347,7 @@ window.DADOS = {
     "player_id": "4396971",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 28,
@@ -12256,7 +12410,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 35,
@@ -12330,7 +12484,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 11,
@@ -12404,7 +12558,7 @@ window.DADOS = {
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 36,
@@ -12478,7 +12632,7 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 42,
@@ -12552,7 +12706,81 @@ window.DADOS = {
     "player_id": "4066328",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
+   },
+   {
+    "id": 45,
+    "player": "Trey Murphy III",
+    "game": "26DEC31BKNSAC",
+    "odd": 2.93,
+    "ev": 10.1,
+    "n": 4,
+    "fav": 4,
+    "unit": 0.5,
+    "data": "2026-12-31T09:22",
+    "resultado": null,
+    "motivo": null,
+    "pg": 0.97,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 87,
+      "ticker": "KXNBAPTS-26DEC31BKNSAC-BKNTMURPHY25-10",
+      "player": "Trey Murphy III",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 79
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 66,
+      "ticker": "KXNBAREB-26DEC31BKNSAC-BKNTMURPHY25-4",
+      "player": "Trey Murphy III",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 69,
+      "ticker": "KXNBAAST-26DEC31BKNSAC-BKNTMURPHY25-2",
+      "player": "Trey Murphy III",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 74,
+      "ticker": "KXNBASTL-26DEC31BKNSAC-BKNTMURPHY25-1",
+      "player": "Trey Murphy III",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 79
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910231",
+    "player_id": "4397688",
+    "ok": 0,
+    "min": null,
+    "rank": 44
    },
    {
     "id": 43,
@@ -12626,21 +12854,21 @@ window.DADOS = {
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 45
    }
   ],
   "modelo": {
-   "n": 101,
+   "n": 103,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 43,
+   "abertos": 45,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.86,
-   "ev_avg": 37.3,
+   "odd_avg": 11.75,
+   "ev_avg": 36.7,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -12684,12 +12912,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 43,
+     "pendentes": 45,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.41,
-     "ev_avg": 27.6,
+     "odd_avg": 10.23,
+     "ev_avg": 26.9,
      "cum": -15.84
     }
    ],
@@ -12727,17 +12955,17 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 43,
+     "n": 45,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 43,
+     "pendentes": 45,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.41,
-     "ev_avg": 27.6
+     "odd_avg": 10.23,
+     "ev_avg": 26.9
     }
    ],
    "curva": [
@@ -14435,6 +14663,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 4.74,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Zion Williamson",
+     "odd": 9.93,
+     "ev": 11.6,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.46,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Trey Murphy III",
+     "odd": 2.93,
+     "ev": 10.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 0.97,
      "pl": null
     }
    ],
