@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T03:20:42",
- "updated_label": "31 Dec 2026 · 03:20",
+ "updated": "2026-12-31T03:30:42",
+ "updated_label": "31 Dec 2026 · 03:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 7,
-  "stake": 3.5,
-  "ev_avg": 28.1,
-  "odd_avg": 7.19,
-  "ev_expected": 0.98,
+  "n": 9,
+  "stake": 4.5,
+  "ev_avg": 26.5,
+  "odd_avg": 6.5,
+  "ev_expected": 1.19,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 7,
+  "aguardando": 9,
   "data": "2026-12-31"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 29.0,
-   "odd_avg": 5.34,
+   "n": 4,
+   "ev_avg": 25.0,
+   "odd_avg": 4.72,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -548,20 +548,150 @@ window.DADOS = {
    "ok": 0,
    "min": null,
    "rank": 7
+  },
+  {
+   "id": 8,
+   "player": "Dyson Daniels",
+   "game": "26DEC31MILATL",
+   "odd": 3.27,
+   "ev": 21.3,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-31T03:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.14,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 64,
+     "ticker": "KXNBAPTS-26DEC31MILATL-ATLDDANIELS5-10",
+     "player": "Dyson Daniels",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 66,
+     "ticker": "KXNBAREB-26DEC31MILATL-ATLDDANIELS5-8",
+     "player": "Dyson Daniels",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 63,
+     "ticker": "KXNBAAST-26DEC31MILATL-ATLDDANIELS5-6",
+     "player": "Dyson Daniels",
+     "need": 6,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910227",
+   "player_id": "4869342",
+   "ok": 0,
+   "min": null,
+   "rank": 8
+  },
+  {
+   "id": 9,
+   "player": "Kel'el Ware",
+   "game": "26DEC31MILATL",
+   "odd": 4.92,
+   "ev": 20.8,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-31T03:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.96,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 61,
+     "ticker": "KXNBAPTS-26DEC31MILATL-MILKWARE9-15",
+     "player": "Kel'el Ware",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 64,
+     "ticker": "KXNBAREB-26DEC31MILATL-MILKWARE9-10",
+     "player": "Kel'el Ware",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 53,
+     "ticker": "KXNBAAST-26DEC31MILATL-MILKWARE9-2",
+     "player": "Kel'el Ware",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 75,
+     "ticker": "KXNBA3PT-26DEC31MILATL-MILKWARE9-1",
+     "player": "Kel'el Ware",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910227",
+   "player_id": "5105623",
+   "ok": 0,
+   "min": null,
+   "rank": 9
   }
  ],
  "nosso": {
-  "n": 186,
+  "n": 188,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 7,
+  "abertos": 9,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.6,
-  "ev_avg": 27.1,
+  "odd_avg": 8.56,
+  "ev_avg": 27.0,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
   "hist": [
@@ -621,12 +751,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 7,
+    "pendentes": 9,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.19,
-    "ev_avg": 28.1,
+    "odd_avg": 6.5,
+    "ev_avg": 26.5,
     "cum": -2.24
    }
   ],
@@ -679,17 +809,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 7,
+    "n": 9,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 7,
+    "pendentes": 9,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.19,
-    "ev_avg": 28.1
+    "odd_avg": 6.5,
+    "ev_avg": 26.5
    }
   ],
   "curva": [
@@ -4629,6 +4759,26 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 7.85,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Dyson Daniels",
+    "odd": 3.27,
+    "ev": 21.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.14,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Kel'el Ware",
+    "odd": 4.92,
+    "ev": 20.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.96,
     "pl": null
    }
   ]
