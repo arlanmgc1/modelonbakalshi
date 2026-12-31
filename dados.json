@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T07:31:24",
- "updated_label": "31 Dec 2026 · 07:31",
+ "updated": "2026-12-31T07:41:18",
+ "updated_label": "31 Dec 2026 · 07:41",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 58,
-  "stake": 29.0,
-  "ev_avg": 26.3,
-  "odd_avg": 9.7,
-  "ev_expected": 7.63,
+  "n": 61,
+  "stake": 30.5,
+  "ev_avg": 26.1,
+  "odd_avg": 9.71,
+  "ev_expected": 7.97,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 58,
+  "aguardando": 61,
   "data": "2026-12-31"
  },
  "games": [
@@ -91,9 +91,9 @@
    "home_color": "860038",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 24.1,
-   "odd_avg": 10.97,
+   "n": 6,
+   "ev_avg": 23.5,
+   "odd_avg": 11.33,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -145,9 +145,9 @@
    "home_color": "007ac1",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 26.1,
-   "odd_avg": 9.46,
+   "n": 9,
+   "ev_avg": 26.0,
+   "odd_avg": 9.92,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -199,9 +199,9 @@
    "home_color": "29127a",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 27.7,
-   "odd_avg": 12.7,
+   "n": 8,
+   "ev_avg": 26.8,
+   "odd_avg": 11.45,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2299,6 +2299,76 @@
    "rank": 30
   },
   {
+   "id": 59,
+   "player": "Isaiah Hartenstein",
+   "game": "26DEC31MIAOKC",
+   "odd": 13.6,
+   "ev": 24.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T07:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.3,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 51,
+     "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCIHARTENSTEIN55-10",
+     "player": "Isaiah Hartenstein",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-26DEC31MIAOKC-OKCIHARTENSTEIN55-10",
+     "player": "Isaiah Hartenstein",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-26DEC31MIAOKC-OKCIHARTENSTEIN55-6",
+     "player": "Isaiah Hartenstein",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 64,
+     "ticker": "KXNBASTL-26DEC31MIAOKC-OKCIHARTENSTEIN55-1",
+     "player": "Isaiah Hartenstein",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910233",
+   "player_id": "4222252",
+   "ok": 0,
+   "min": null,
+   "rank": 31
+  },
+  {
    "id": 22,
    "player": "Dejounte Murray",
    "game": "26DEC31NYKPHX",
@@ -2366,7 +2436,7 @@
    "player_id": "3907497",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 39,
@@ -2436,7 +2506,7 @@
    "player_id": "3908809",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 40,
@@ -2506,7 +2576,7 @@
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 23,
@@ -2576,7 +2646,7 @@
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 41,
@@ -2646,7 +2716,7 @@
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 14,
@@ -2716,7 +2786,7 @@
    "player_id": "4397475",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 53,
@@ -2786,7 +2856,7 @@
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 54,
@@ -2856,7 +2926,7 @@
    "player_id": "4683778",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 42,
@@ -2926,7 +2996,7 @@
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 43,
@@ -2996,7 +3066,7 @@
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 44,
@@ -3066,7 +3136,7 @@
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 6,
@@ -3136,7 +3206,7 @@
    "player_id": "5149077",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 55,
@@ -3206,7 +3276,7 @@
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 7,
@@ -3276,7 +3346,7 @@
    "player_id": "3135045",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 10,
@@ -3346,7 +3416,7 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 45,
@@ -3416,7 +3486,7 @@
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 3,
@@ -3486,7 +3556,7 @@
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 8,
@@ -3546,7 +3616,7 @@
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 56,
@@ -3616,7 +3686,7 @@
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 57,
@@ -3686,7 +3756,7 @@
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 58,
@@ -3756,7 +3826,77 @@
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
+  },
+  {
+   "id": 60,
+   "player": "Josh Hart",
+   "game": "26DEC31NYKPHX",
+   "odd": 2.7,
+   "ev": 20.9,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-31T07:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 0.85,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 82,
+     "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJHART3-5",
+     "player": "Josh Hart",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 71,
+     "ticker": "KXNBAREB-26DEC31NYKPHX-NYKJHART3-6",
+     "player": "Josh Hart",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 78,
+     "ticker": "KXNBAAST-26DEC31NYKPHX-NYKJHART3-4",
+     "player": "Josh Hart",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 71,
+     "ticker": "KXNBASTL-26DEC31NYKPHX-NYKJHART3-1",
+     "player": "Josh Hart",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910234",
+   "player_id": "3062679",
+   "ok": 0,
+   "min": null,
+   "rank": 53
   },
   {
    "id": 9,
@@ -3826,7 +3966,77 @@
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 54
+  },
+  {
+   "id": 61,
+   "player": "Jarrett Allen",
+   "game": "26DEC31LACCLE",
+   "odd": 13.15,
+   "ev": 20.6,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T07:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.08,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 75,
+     "ticker": "KXNBAPTS-26DEC31LACCLE-CLEJALLEN31-10",
+     "player": "Jarrett Allen",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "12+ reb",
+     "ask": 20,
+     "ticker": "KXNBAREB-26DEC31LACCLE-CLEJALLEN31-12",
+     "player": "Jarrett Allen",
+     "need": 12,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 53,
+     "ticker": "KXNBAAST-26DEC31LACCLE-CLEJALLEN31-2",
+     "player": "Jarrett Allen",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "1+ blk",
+     "ask": 62,
+     "ticker": "KXNBABLK-26DEC31LACCLE-CLEJALLEN31-1",
+     "player": "Jarrett Allen",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910228",
+   "player_id": "4066328",
+   "ok": 0,
+   "min": null,
+   "rank": 55
   },
   {
    "id": 46,
@@ -3896,7 +4106,7 @@
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 56
   },
   {
    "id": 47,
@@ -3956,7 +4166,7 @@
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 57
   },
   {
    "id": 11,
@@ -4026,7 +4236,7 @@
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 58
   },
   {
    "id": 48,
@@ -4096,7 +4306,7 @@
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 59
   },
   {
    "id": 24,
@@ -4166,7 +4376,7 @@
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 60
   },
   {
    "id": 49,
@@ -4236,21 +4446,21 @@
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 61
   }
  ],
  "nosso": {
-  "n": 237,
+  "n": 240,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 58,
+  "abertos": 61,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.91,
-  "ev_avg": 26.9,
+  "odd_avg": 8.93,
+  "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
   "hist": [
@@ -4310,12 +4520,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 58,
+    "pendentes": 61,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.7,
-    "ev_avg": 26.3,
+    "odd_avg": 9.71,
+    "ev_avg": 26.1,
     "cum": -2.24
    }
   ],
@@ -4368,17 +4578,17 @@
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 58,
+    "n": 61,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 58,
+    "pendentes": 61,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.7,
-    "ev_avg": 26.3
+    "odd_avg": 9.71,
+    "ev_avg": 26.1
    }
   ],
   "curva": [
@@ -8828,6 +9038,36 @@
     "res": null,
     "unidade": 0.5,
     "pg": 1.02,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Isaiah Hartenstein",
+    "odd": 13.6,
+    "ev": 24.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.3,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Josh Hart",
+    "odd": 2.7,
+    "ev": 20.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.85,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Jarrett Allen",
+    "odd": 13.15,
+    "ev": 20.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.08,
     "pl": null
    }
   ]
