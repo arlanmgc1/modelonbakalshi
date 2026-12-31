@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T08:52:08",
- "updated_label": "31 Dec 2026 · 08:52",
+ "updated": "2026-12-31T09:02:49",
+ "updated_label": "31 Dec 2026 · 09:02",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 63,
-  "stake": 31.5,
-  "ev_avg": 26.0,
-  "odd_avg": 9.57,
-  "ev_expected": 8.19,
+  "n": 64,
+  "stake": 32.0,
+  "ev_avg": 25.9,
+  "odd_avg": 9.8,
+  "ev_expected": 8.29,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 63,
+  "aguardando": 64,
   "data": "2026-12-31"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "5a2d81",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 28.7,
-   "odd_avg": 13.71,
+   "n": 8,
+   "ev_avg": 27.8,
+   "odd_avg": 15.07,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3549,6 +3549,76 @@ window.DADOS = {
    "rank": 48
   },
   {
+   "id": 64,
+   "player": "Domantas Sabonis",
+   "game": "26DEC31BKNSAC",
+   "odd": 24.56,
+   "ev": 21.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T09:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 11.78,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 79,
+     "ticker": "KXNBAPTS-26DEC31BKNSAC-SACDSABONIS11-10",
+     "player": "Domantas Sabonis",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-26DEC31BKNSAC-SACDSABONIS11-10",
+     "player": "Domantas Sabonis",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 21,
+     "ticker": "KXNBAAST-26DEC31BKNSAC-SACDSABONIS11-6",
+     "player": "Domantas Sabonis",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 20,
+     "ticker": "KXNBASTL-26DEC31BKNSAC-SACDSABONIS11-2",
+     "player": "Domantas Sabonis",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910231",
+   "player_id": "3155942",
+   "ok": 0,
+   "min": null,
+   "rank": 49
+  },
+  {
    "id": 3,
    "player": "Dylan Harper",
    "game": "26DEC31SASCHA",
@@ -3616,7 +3686,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 8,
@@ -3676,7 +3746,7 @@ window.DADOS = {
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 56,
@@ -3746,7 +3816,7 @@ window.DADOS = {
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 57,
@@ -3816,7 +3886,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 58,
@@ -3886,7 +3956,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 60,
@@ -3956,7 +4026,7 @@ window.DADOS = {
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 9,
@@ -4026,7 +4096,7 @@ window.DADOS = {
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 61,
@@ -4096,7 +4166,7 @@ window.DADOS = {
    "player_id": "4066328",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 46,
@@ -4166,7 +4236,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 47,
@@ -4226,7 +4296,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 11,
@@ -4296,7 +4366,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 48,
@@ -4366,7 +4436,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 63,
@@ -4436,7 +4506,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 24,
@@ -4506,7 +4576,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 49,
@@ -4576,20 +4646,20 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   }
  ],
  "nosso": {
-  "n": 242,
+  "n": 243,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 63,
+  "abertos": 64,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.9,
+  "odd_avg": 8.96,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -4650,12 +4720,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 63,
+    "pendentes": 64,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.57,
-    "ev_avg": 26.0,
+    "odd_avg": 9.8,
+    "ev_avg": 25.9,
     "cum": -2.24
    }
   ],
@@ -4708,17 +4778,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 63,
+    "n": 64,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 63,
+    "pendentes": 64,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.57,
-    "ev_avg": 26.0
+    "odd_avg": 9.8,
+    "ev_avg": 25.9
    }
   ],
   "curva": [
@@ -9219,6 +9289,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 2.29,
     "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Domantas Sabonis",
+    "odd": 24.56,
+    "ev": 21.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 11.78,
+    "pl": null
    }
   ]
  },
@@ -9230,11 +9310,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 40,
-   "stake": 20.0,
-   "ev_avg": 28.9,
-   "odd_avg": 10.61,
-   "ev_expected": 5.77,
+   "n": 42,
+   "stake": 21.0,
+   "ev_avg": 28.0,
+   "odd_avg": 10.41,
+   "ev_expected": 5.89,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9243,7 +9323,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 40,
+   "aguardando": 42,
    "data": "2026-12-31"
   },
   "games": [
@@ -9288,9 +9368,9 @@ window.DADOS = {
     "home_color": "860038",
     "tip": "",
     "date": "",
-    "n": 5,
-    "ev_avg": 21.6,
-    "odd_avg": 10.34,
+    "n": 6,
+    "ev_avg": 19.8,
+    "odd_avg": 10.13,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -9315,9 +9395,9 @@ window.DADOS = {
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 4,
-    "ev_avg": 27.4,
-    "odd_avg": 6.43,
+    "n": 5,
+    "ev_avg": 24.3,
+    "odd_avg": 5.89,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -11979,6 +12059,69 @@ window.DADOS = {
     "rank": 35
    },
    {
+    "id": 41,
+    "player": "Jalen Green",
+    "game": "26DEC31LALNOP",
+    "odd": 3.76,
+    "ev": 11.7,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T09:02",
+    "resultado": null,
+    "motivo": null,
+    "pg": 1.38,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 80,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJGREEN4-10",
+      "player": "Jalen Green",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 83,
+      "ticker": "KXNBAREB-26DEC31LALNOP-NOPJGREEN4-2",
+      "player": "Jalen Green",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 82
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 36,
+      "ticker": "KXNBAAST-26DEC31LALNOP-NOPJGREEN4-4",
+      "player": "Jalen Green",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 41
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910232",
+    "player_id": "4437244",
+    "ok": 0,
+    "min": null,
+    "rank": 36
+   },
+   {
     "id": 8,
     "player": "Naz Reid",
     "game": "26DEC31SASCHA",
@@ -12050,7 +12193,7 @@ window.DADOS = {
     "player_id": "4396971",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 28,
@@ -12113,7 +12256,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 35,
@@ -12187,7 +12330,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 11,
@@ -12261,7 +12404,7 @@ window.DADOS = {
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 36,
@@ -12335,21 +12478,95 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 41
+   },
+   {
+    "id": 42,
+    "player": "Jarrett Allen",
+    "game": "26DEC31LACCLE",
+    "odd": 9.1,
+    "ev": 10.8,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T09:02",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.05,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 74,
+      "ticker": "KXNBAPTS-26DEC31LACCLE-CLEJALLEN31-10",
+      "player": "Jarrett Allen",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 68
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 80,
+      "ticker": "KXNBAREB-26DEC31LACCLE-CLEJALLEN31-6",
+      "player": "Jarrett Allen",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 53,
+      "ticker": "KXNBAAST-26DEC31LACCLE-CLEJALLEN31-2",
+      "player": "Jarrett Allen",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 51
+     },
+     {
+      "stat": "BLK",
+      "line": "2+ blk",
+      "ask": 25,
+      "ticker": "KXNBABLK-26DEC31LACCLE-CLEJALLEN31-2",
+      "player": "Jarrett Allen",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 32
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910228",
+    "player_id": "4066328",
+    "ok": 0,
+    "min": null,
+    "rank": 42
    }
   ],
   "modelo": {
-   "n": 98,
+   "n": 100,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 40,
+   "abertos": 42,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.98,
-   "ev_avg": 38.1,
+   "odd_avg": 11.87,
+   "ev_avg": 37.5,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -12393,12 +12610,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 40,
+     "pendentes": 42,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.61,
-     "ev_avg": 28.9,
+     "odd_avg": 10.41,
+     "ev_avg": 28.0,
      "cum": -15.84
     }
    ],
@@ -12436,17 +12653,17 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 40,
+     "n": 42,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 40,
+     "pendentes": 42,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.61,
-     "ev_avg": 28.9
+     "odd_avg": 10.41,
+     "ev_avg": 28.0
     }
    ],
    "curva": [
@@ -14114,6 +14331,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 4.73,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Jalen Green",
+     "odd": 3.76,
+     "ev": 11.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 1.38,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Jarrett Allen",
+     "odd": 9.1,
+     "ev": 10.8,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.05,
      "pl": null
     }
    ],
