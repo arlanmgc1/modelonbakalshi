@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T02:30:54",
- "updated_label": "31 Dec 2026 · 02:30",
+ "updated": "2026-12-31T02:40:52",
+ "updated_label": "31 Dec 2026 · 02:40",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 2,
-  "stake": 1.0,
-  "ev_avg": 31.0,
-  "odd_avg": 7.16,
-  "ev_expected": 0.31,
+  "n": 3,
+  "stake": 1.5,
+  "ev_avg": 27.9,
+  "odd_avg": 5.68,
+  "ev_expected": 0.42,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 2,
+  "aguardando": 3,
   "data": "2026-12-31"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "008ca8",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 31.0,
-   "odd_avg": 7.16,
+   "n": 3,
+   "ev_avg": 27.9,
+   "odd_avg": 5.68,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -191,19 +191,89 @@ window.DADOS = {
    "ok": 0,
    "min": null,
    "rank": 2
+  },
+  {
+   "id": 3,
+   "player": "Dylan Harper",
+   "game": "26DEC31SASCHA",
+   "odd": 2.71,
+   "ev": 21.7,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-31T02:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 0.86,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 74,
+     "ticker": "KXNBAPTS-26DEC31SASCHA-SASDHARPER2-15",
+     "player": "Dylan Harper",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-26DEC31SASCHA-SASDHARPER2-4",
+     "player": "Dylan Harper",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 81,
+     "ticker": "KXNBAAST-26DEC31SASCHA-SASDHARPER2-4",
+     "player": "Dylan Harper",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 74,
+     "ticker": "KXNBA3PT-26DEC31SASCHA-SASDHARPER2-1",
+     "player": "Dylan Harper",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910226",
+   "player_id": "5037871",
+   "ok": 0,
+   "min": null,
+   "rank": 3
   }
  ],
  "nosso": {
-  "n": 181,
+  "n": 182,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 2,
+  "abertos": 3,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.64,
+  "odd_avg": 8.61,
   "ev_avg": 27.1,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -264,12 +334,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 2,
+    "pendentes": 3,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.16,
-    "ev_avg": 31.0,
+    "odd_avg": 5.68,
+    "ev_avg": 27.9,
     "cum": -2.24
    }
   ],
@@ -322,17 +392,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 2,
+    "n": 3,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 2,
+    "pendentes": 3,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.16,
-    "ev_avg": 31.0
+    "odd_avg": 5.68,
+    "ev_avg": 27.9
    }
   ],
   "curva": [
@@ -4222,6 +4292,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 2.77,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Dylan Harper",
+    "odd": 2.71,
+    "ev": 21.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.86,
     "pl": null
    }
   ]
