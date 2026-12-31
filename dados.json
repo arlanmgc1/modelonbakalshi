@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T11:42:01",
- "updated_label": "31 Dec 2026 · 11:42",
+ "updated": "2026-12-31T11:51:37",
+ "updated_label": "31 Dec 2026 · 11:51",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9710,11 +9710,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 50,
-   "stake": 25.0,
-   "ev_avg": 25.6,
-   "odd_avg": 10.26,
-   "ev_expected": 6.39,
+   "n": 52,
+   "stake": 26.0,
+   "ev_avg": 25.0,
+   "odd_avg": 10.31,
+   "ev_expected": 6.49,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9723,7 +9723,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 50,
+   "aguardando": 52,
    "data": "2026-12-31"
   },
   "games": [
@@ -9755,6 +9755,33 @@
     "espn_event": "401910231"
    },
    {
+    "key": "26DEC31DENMIN",
+    "slug": "",
+    "short": "DEN @ MIN",
+    "away": "Denver Nuggets",
+    "home": "Minnesota Timberwolves",
+    "away_abbr": "DEN",
+    "home_abbr": "MIN",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "away_color": "0e2240",
+    "home_color": "266092",
+    "tip": "",
+    "date": "",
+    "n": 1,
+    "ev_avg": 10.2,
+    "odd_avg": 7.37,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910230"
+   },
+   {
     "key": "26DEC31LACCLE",
     "slug": "",
     "short": "LAC @ CLE",
@@ -9768,9 +9795,9 @@
     "home_color": "860038",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 19.8,
-    "odd_avg": 10.13,
+    "n": 7,
+    "ev_avg": 18.5,
+    "odd_avg": 10.9,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13166,6 +13193,80 @@
     "rank": 45
    },
    {
+    "id": 51,
+    "player": "Donovan Mitchell",
+    "game": "26DEC31LACCLE",
+    "odd": 15.51,
+    "ev": 10.8,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T11:51",
+    "resultado": null,
+    "motivo": null,
+    "pg": 7.25,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 80,
+      "ticker": "KXNBAPTS-26DEC31LACCLE-CLEDMITCHELL45-20",
+      "player": "Donovan Mitchell",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 72
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 60,
+      "ticker": "KXNBAREB-26DEC31LACCLE-CLEDMITCHELL45-4",
+      "player": "Donovan Mitchell",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 42,
+      "ticker": "KXNBAAST-26DEC31LACCLE-CLEDMITCHELL45-6",
+      "player": "Donovan Mitchell",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 44
+     },
+     {
+      "stat": "STL",
+      "line": "3+ stl",
+      "ask": 20,
+      "ticker": "KXNBASTL-26DEC31LACCLE-CLEDMITCHELL45-3",
+      "player": "Donovan Mitchell",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 23
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910228",
+    "player_id": "3908809",
+    "ok": 0,
+    "min": null,
+    "rank": 46
+   },
+   {
     "id": 47,
     "player": "OG Anunoby",
     "game": "26DEC31NYKPHX",
@@ -13237,7 +13338,7 @@
     "player_id": "3934719",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 49,
@@ -13311,7 +13412,7 @@
     "player_id": "3133603",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 50,
@@ -13385,7 +13486,81 @@
     "player_id": "4278585",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
+   },
+   {
+    "id": 52,
+    "player": "Christian Braun",
+    "game": "26DEC31DENMIN",
+    "odd": 7.37,
+    "ev": 10.2,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2026-12-31T11:51",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.19,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 30,
+      "ticker": "KXNBAPTS-26DEC31DENMIN-DENCBRAUN0-15",
+      "player": "Christian Braun",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 36
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 66,
+      "ticker": "KXNBAREB-26DEC31DENMIN-DENCBRAUN0-4",
+      "player": "Christian Braun",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 71,
+      "ticker": "KXNBAAST-26DEC31DENMIN-DENCBRAUN0-2",
+      "player": "Christian Braun",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 64
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 70,
+      "ticker": "KXNBASTL-26DEC31DENMIN-DENCBRAUN0-1",
+      "player": "Christian Braun",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 77
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910230",
+    "player_id": "4431767",
+    "ok": 0,
+    "min": null,
+    "rank": 50
    },
    {
     "id": 45,
@@ -13459,7 +13634,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 51
    },
    {
     "id": 43,
@@ -13533,21 +13708,21 @@
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 52
    }
   ],
   "modelo": {
-   "n": 108,
+   "n": 110,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 50,
+   "abertos": 52,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.7,
-   "ev_avg": 35.7,
+   "odd_avg": 11.69,
+   "ev_avg": 35.2,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -13591,12 +13766,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 50,
+     "pendentes": 52,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.26,
-     "ev_avg": 25.6,
+     "odd_avg": 10.31,
+     "ev_avg": 25.0,
      "cum": -15.84
     }
    ],
@@ -13634,17 +13809,17 @@
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 50,
+     "n": 52,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 50,
+     "pendentes": 52,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.26,
-     "ev_avg": 25.6
+     "odd_avg": 10.31,
+     "ev_avg": 25.0
     }
    ],
    "curva": [
@@ -15412,6 +15587,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 6.01,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Donovan Mitchell",
+     "odd": 15.51,
+     "ev": 10.8,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 7.25,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Christian Braun",
+     "odd": 7.37,
+     "ev": 10.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.19,
      "pl": null
     }
    ],
