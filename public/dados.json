@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T07:41:18",
- "updated_label": "31 Dec 2026 · 07:41",
+ "updated": "2026-12-31T07:51:37",
+ "updated_label": "31 Dec 2026 · 07:51",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 61,
-  "stake": 30.5,
+  "n": 62,
+  "stake": 31.0,
   "ev_avg": 26.1,
-  "odd_avg": 9.71,
-  "ev_expected": 7.97,
+  "odd_avg": 9.63,
+  "ev_expected": 8.08,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 61,
+  "aguardando": 62,
   "data": "2026-12-31"
  },
  "games": [
@@ -172,9 +172,9 @@
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 25.7,
-   "odd_avg": 6.33,
+   "n": 8,
+   "ev_avg": 25.4,
+   "odd_avg": 6.16,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2719,6 +2719,66 @@
    "rank": 36
   },
   {
+   "id": 62,
+   "player": "CJ McCollum",
+   "game": "26DEC31MILATL",
+   "odd": 4.95,
+   "ev": 23.8,
+   "n": 3,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T07:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.97,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-26DEC31MILATL-ATLCMCCOLLUM3-15",
+     "player": "CJ McCollum",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-26DEC31MILATL-ATLCMCCOLLUM3-2",
+     "player": "CJ McCollum",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 80,
+     "ticker": "KXNBAAST-26DEC31MILATL-ATLCMCCOLLUM3-2",
+     "player": "CJ McCollum",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910227",
+   "player_id": "2490149",
+   "ok": 0,
+   "min": null,
+   "rank": 37
+  },
+  {
    "id": 14,
    "player": "AJ Green",
    "game": "26DEC31MILATL",
@@ -2786,7 +2846,7 @@
    "player_id": "4397475",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 53,
@@ -2856,7 +2916,7 @@
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 54,
@@ -2926,7 +2986,7 @@
    "player_id": "4683778",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 42,
@@ -2996,7 +3056,7 @@
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 43,
@@ -3066,7 +3126,7 @@
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 44,
@@ -3136,7 +3196,7 @@
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 6,
@@ -3206,7 +3266,7 @@
    "player_id": "5149077",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 55,
@@ -3276,7 +3336,7 @@
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 7,
@@ -3346,7 +3406,7 @@
    "player_id": "3135045",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 10,
@@ -3416,7 +3476,7 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 45,
@@ -3486,7 +3546,7 @@
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 3,
@@ -3556,7 +3616,7 @@
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 8,
@@ -3616,7 +3676,7 @@
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 56,
@@ -3686,7 +3746,7 @@
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 57,
@@ -3756,7 +3816,7 @@
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 58,
@@ -3826,7 +3886,7 @@
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 60,
@@ -3896,7 +3956,7 @@
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 9,
@@ -3966,7 +4026,7 @@
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 61,
@@ -4036,7 +4096,7 @@
    "player_id": "4066328",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 46,
@@ -4106,7 +4166,7 @@
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 47,
@@ -4166,7 +4226,7 @@
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 11,
@@ -4236,7 +4296,7 @@
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 48,
@@ -4306,7 +4366,7 @@
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 24,
@@ -4376,7 +4436,7 @@
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 49,
@@ -4446,20 +4506,20 @@
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   }
  ],
  "nosso": {
-  "n": 240,
+  "n": 241,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 61,
+  "abertos": 62,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.93,
+  "odd_avg": 8.91,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -4520,11 +4580,11 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 61,
+    "pendentes": 62,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.71,
+    "odd_avg": 9.63,
     "ev_avg": 26.1,
     "cum": -2.24
    }
@@ -4578,16 +4638,16 @@
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 61,
+    "n": 62,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 61,
+    "pendentes": 62,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.71,
+    "odd_avg": 9.63,
     "ev_avg": 26.1
    }
   ],
@@ -9069,6 +9129,16 @@
     "unidade": 0.5,
     "pg": 6.08,
     "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "CJ McCollum",
+    "odd": 4.95,
+    "ev": 23.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.97,
+    "pl": null
    }
   ]
  },
@@ -9080,11 +9150,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 36,
-   "stake": 18.0,
-   "ev_avg": 30.3,
-   "odd_avg": 10.41,
-   "ev_expected": 5.46,
+   "n": 38,
+   "stake": 19.0,
+   "ev_avg": 29.5,
+   "odd_avg": 10.72,
+   "ev_expected": 5.6,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9093,7 +9163,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 36,
+   "aguardando": 38,
    "data": "2026-12-31"
   },
   "games": [
@@ -9165,9 +9235,9 @@
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 32.2,
-    "odd_avg": 6.49,
+    "n": 4,
+    "ev_avg": 27.4,
+    "odd_avg": 6.43,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -9192,9 +9262,9 @@
     "home_color": "007ac1",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 25.4,
-    "odd_avg": 12.36,
+    "n": 7,
+    "ev_avg": 23.9,
+    "odd_avg": 14.36,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -11248,6 +11318,80 @@
     "rank": 27
    },
    {
+    "id": 37,
+    "player": "Isaiah Hartenstein",
+    "game": "26DEC31MIAOKC",
+    "odd": 26.37,
+    "ev": 15.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T07:51",
+    "resultado": null,
+    "motivo": null,
+    "pg": 12.69,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 20,
+      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCIHARTENSTEIN55-15",
+      "player": "Isaiah Hartenstein",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 22
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 86,
+      "ticker": "KXNBAREB-26DEC31MIAOKC-OKCIHARTENSTEIN55-8",
+      "player": "Isaiah Hartenstein",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 78
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 20,
+      "ticker": "KXNBAAST-26DEC31MIAOKC-OKCIHARTENSTEIN55-6",
+      "player": "Isaiah Hartenstein",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 25
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 64,
+      "ticker": "KXNBASTL-26DEC31MIAOKC-OKCIHARTENSTEIN55-1",
+      "player": "Isaiah Hartenstein",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 58
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910233",
+    "player_id": "4222252",
+    "ok": 0,
+    "min": null,
+    "rank": 28
+   },
+   {
     "id": 25,
     "player": "Wendell Carter Jr.",
     "game": "26DEC31ORLIND",
@@ -11319,7 +11463,7 @@
     "player_id": "4277847",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 26,
@@ -11393,7 +11537,81 @@
     "player_id": "4066320",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
+   },
+   {
+    "id": 38,
+    "player": "Jeremiah Fears",
+    "game": "26DEC31LALNOP",
+    "odd": 6.25,
+    "ev": 13.2,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T07:51",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.62,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 80,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-10",
+      "player": "Jeremiah Fears",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 83
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 55,
+      "ticker": "KXNBAREB-26DEC31LALNOP-NOPJFEARS0-4",
+      "player": "Jeremiah Fears",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 79,
+      "ticker": "KXNBAAST-26DEC31LALNOP-NOPJFEARS0-4",
+      "player": "Jeremiah Fears",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 71
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 35,
+      "ticker": "KXNBA3PT-26DEC31LALNOP-NOPJFEARS0-2",
+      "player": "Jeremiah Fears",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 38
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910232",
+    "player_id": "5144091",
+    "ok": 0,
+    "min": null,
+    "rank": 31
    },
    {
     "id": 34,
@@ -11456,7 +11674,7 @@
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 32
    },
    {
     "id": 27,
@@ -11530,7 +11748,7 @@
     "player_id": "4702382",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 33
    },
    {
     "id": 8,
@@ -11604,7 +11822,7 @@
     "player_id": "4396971",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 34
    },
    {
     "id": 28,
@@ -11667,7 +11885,7 @@
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 35
    },
    {
     "id": 35,
@@ -11741,7 +11959,7 @@
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 36
    },
    {
     "id": 11,
@@ -11815,7 +12033,7 @@
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 37
    },
    {
     "id": 36,
@@ -11889,21 +12107,21 @@
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 38
    }
   ],
   "modelo": {
-   "n": 94,
+   "n": 96,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 36,
+   "abertos": 38,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.97,
-   "ev_avg": 39.0,
+   "odd_avg": 12.06,
+   "ev_avg": 38.5,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -11947,12 +12165,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 36,
+     "pendentes": 38,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.41,
-     "ev_avg": 30.3,
+     "odd_avg": 10.72,
+     "ev_avg": 29.5,
      "cum": -15.84
     }
    ],
@@ -11990,17 +12208,17 @@
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 36,
+     "n": 38,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 36,
+     "pendentes": 38,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.41,
-     "ev_avg": 30.3
+     "odd_avg": 10.72,
+     "ev_avg": 29.5
     }
    ],
    "curva": [
@@ -13628,6 +13846,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 4.26,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Isaiah Hartenstein",
+     "odd": 26.37,
+     "ev": 15.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 12.69,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Jeremiah Fears",
+     "odd": 6.25,
+     "ev": 13.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.62,
      "pl": null
     }
    ],
