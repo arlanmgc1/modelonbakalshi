@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T20:00:56",
- "updated_label": "31 Dec 2026 · 20:00",
+ "updated": "2026-12-31T20:10:56",
+ "updated_label": "31 Dec 2026 · 20:10",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 82,
-  "stake": 41.0,
+  "n": 83,
+  "stake": 41.5,
   "ev_avg": 25.8,
-  "odd_avg": 10.28,
-  "ev_expected": 10.57,
+  "odd_avg": 10.34,
+  "ev_expected": 10.69,
   "liquidados": 34,
   "greens": 5,
   "reds": 29,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 17.0,
   "roi": -37.3,
   "vivos": 10,
-  "aguardando": 38,
+  "aguardando": 39,
   "data": "2026-12-31"
  },
  "games": [
@@ -69,11 +69,11 @@ window.DADOS = {
    "odd_avg": 10.49,
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "period": 4,
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230"
   },
@@ -91,9 +91,9 @@ window.DADOS = {
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 11,
-   "ev_avg": 25.3,
-   "odd_avg": 10.23,
+   "n": 12,
+   "ev_avg": 25.4,
+   "odd_avg": 10.64,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -980,8 +980,8 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-DENJSTRAWTHER1-10",
      "player": "Julian Strawther",
      "need": 10,
-     "got": 7,
-     "met": false
+     "got": 14,
+     "met": true
     },
     {
      "stat": "REB",
@@ -990,7 +990,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-DENJSTRAWTHER1-2",
      "player": "Julian Strawther",
      "need": 2,
-     "got": 3,
+     "got": 2,
      "met": true
     },
     {
@@ -1010,22 +1010,22 @@ window.DADOS = {
      "ticker": "KXNBA3PT-26DEC31DENMIN-DENJSTRAWTHER1-3",
      "player": "Julian Strawther",
      "need": 3,
-     "got": 1,
+     "got": 2,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "4432181",
-   "ok": 1,
-   "min": "16",
+   "ok": 2,
+   "min": "20",
    "rank": 11
   },
   {
@@ -1460,7 +1460,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-DENCJOHNSON23-10",
      "player": "Cameron Johnson",
      "need": 10,
-     "got": 23,
+     "got": 25,
      "met": true
     },
     {
@@ -1497,15 +1497,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "3138196",
    "ok": 3,
-   "min": "26",
+   "min": "30",
    "rank": 18
   },
   {
@@ -1750,7 +1750,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-MINRGOBERT27-16",
      "player": "Rudy Gobert",
      "need": 16,
-     "got": 9,
+     "got": 10,
      "met": false
     },
     {
@@ -1760,8 +1760,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-MINRGOBERT27-2",
      "player": "Rudy Gobert",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 3,
+     "met": true
     },
     {
      "stat": "STL",
@@ -1777,15 +1777,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "3032976",
-   "ok": 1,
-   "min": "30",
+   "ok": 2,
+   "min": "33",
    "rank": 22
   },
   {
@@ -2070,7 +2070,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-MINLBALL1-15",
      "player": "LaMelo Ball",
      "need": 15,
-     "got": 19,
+     "got": 20,
      "met": true
     },
     {
@@ -2080,8 +2080,8 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-MINLBALL1-4",
      "player": "LaMelo Ball",
      "need": 4,
-     "got": 4,
-     "met": true
+     "got": 3,
+     "met": false
     },
     {
      "stat": "AST",
@@ -2090,7 +2090,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-MINLBALL1-10",
      "player": "LaMelo Ball",
      "need": 10,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -2107,15 +2107,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "4432816",
-   "ok": 3,
-   "min": "24",
+   "ok": 2,
+   "min": "27",
    "rank": 27
   },
   {
@@ -2329,6 +2329,76 @@ window.DADOS = {
    "rank": 30
   },
   {
+   "id": 83,
+   "player": "Collin Sexton",
+   "game": "26DEC31LALNOP",
+   "odd": 15.12,
+   "ev": 26.3,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.48,
+   "data": "2026-12-31T20:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.78,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-15",
+     "player": "Collin Sexton",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 54,
+     "ticker": "KXNBAREB-26DEC31LALNOP-LALCSEXTON10-2",
+     "player": "Collin Sexton",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 61,
+     "ticker": "KXNBAAST-26DEC31LALNOP-LALCSEXTON10-2",
+     "player": "Collin Sexton",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 61,
+     "ticker": "KXNBA3PT-26DEC31LALNOP-LALCSEXTON10-1",
+     "player": "Collin Sexton",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910232",
+   "player_id": "4277811",
+   "ok": 0,
+   "min": null,
+   "rank": 31
+  },
+  {
    "id": 36,
    "player": "Ivica Zubac",
    "game": "26DEC31ORLIND",
@@ -2386,7 +2456,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 3,
    "min": "27",
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 13,
@@ -2446,7 +2516,7 @@ window.DADOS = {
    "player_id": "4396971",
    "ok": 2,
    "min": "40",
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 20,
@@ -2516,7 +2586,7 @@ window.DADOS = {
    "player_id": "6475",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 37,
@@ -2586,7 +2656,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 21,
@@ -2656,7 +2726,7 @@ window.DADOS = {
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 76,
@@ -2680,7 +2750,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-MINCWILLIAMS5-5",
      "player": "Cody Williams",
      "need": 5,
-     "got": 12,
+     "got": 17,
      "met": true
     },
     {
@@ -2710,23 +2780,23 @@ window.DADOS = {
      "ticker": "KXNBA3PT-26DEC31DENMIN-MINCWILLIAMS5-2",
      "player": "Cody Williams",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     }
    ],
    "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "4895758",
    "ok": 4,
-   "min": "22",
-   "rank": 36
+   "min": "26",
+   "rank": 37
   },
   {
    "id": 67,
@@ -2796,7 +2866,7 @@ window.DADOS = {
    "player_id": "4601025",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 38,
@@ -2856,7 +2926,7 @@ window.DADOS = {
    "player_id": "2530530",
    "ok": 2,
    "min": "17",
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 59,
@@ -2926,7 +2996,7 @@ window.DADOS = {
    "player_id": "4222252",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 22,
@@ -2996,7 +3066,7 @@ window.DADOS = {
    "player_id": "3907497",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 39,
@@ -3066,7 +3136,7 @@ window.DADOS = {
    "player_id": "3908809",
    "ok": 3,
    "min": "35",
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 40,
@@ -3090,7 +3160,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-DENCBRAUN0-10",
      "player": "Christian Braun",
      "need": 10,
-     "got": 11,
+     "got": 14,
      "met": true
     },
     {
@@ -3100,7 +3170,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-DENCBRAUN0-4",
      "player": "Christian Braun",
      "need": 4,
-     "got": 4,
+     "got": 5,
      "met": true
     },
     {
@@ -3127,16 +3197,16 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "4431767",
    "ok": 3,
-   "min": "29",
-   "rank": 42
+   "min": "30",
+   "rank": 43
   },
   {
    "id": 23,
@@ -3197,16 +3267,16 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "3112335",
    "ok": 0,
    "min": "24",
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 41,
@@ -3276,7 +3346,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 2,
    "min": "25",
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 79,
@@ -3346,7 +3416,7 @@ window.DADOS = {
    "player_id": "4592691",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 62,
@@ -3406,7 +3476,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 1,
    "min": "18",
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 14,
@@ -3476,7 +3546,7 @@ window.DADOS = {
    "player_id": "4397475",
    "ok": 1,
    "min": "29",
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 53,
@@ -3546,7 +3616,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 80,
@@ -3616,7 +3686,7 @@ window.DADOS = {
    "player_id": "5164559",
    "ok": 2,
    "min": "26",
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 54,
@@ -3686,7 +3756,7 @@ window.DADOS = {
    "player_id": "4683778",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 42,
@@ -3756,7 +3826,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 43,
@@ -3826,7 +3896,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 44,
@@ -3896,7 +3966,7 @@ window.DADOS = {
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 6,
@@ -3966,7 +4036,7 @@ window.DADOS = {
    "player_id": "5149077",
    "ok": 3,
    "min": "31",
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 55,
@@ -4036,7 +4106,7 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 2,
    "min": "36",
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 7,
@@ -4106,7 +4176,7 @@ window.DADOS = {
    "player_id": "3135045",
    "ok": 1,
    "min": "29",
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 10,
@@ -4176,7 +4246,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 2,
    "min": "37",
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 69,
@@ -4210,7 +4280,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-DENKDUNN8-6",
      "player": "Kris Dunn",
      "need": 6,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -4220,8 +4290,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-DENKDUNN8-6",
      "player": "Kris Dunn",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 6,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -4237,16 +4307,16 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "2991139",
-   "ok": 0,
-   "min": "25",
-   "rank": 58
+   "ok": 1,
+   "min": "29",
+   "rank": 59
   },
   {
    "id": 45,
@@ -4316,7 +4386,7 @@ window.DADOS = {
    "player_id": "4396907",
    "ok": 1,
    "min": "28",
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 82,
@@ -4386,7 +4456,7 @@ window.DADOS = {
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 64,
@@ -4456,7 +4526,7 @@ window.DADOS = {
    "player_id": "3155942",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 3,
@@ -4526,7 +4596,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 2,
    "min": "31",
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 75,
@@ -4596,7 +4666,7 @@ window.DADOS = {
    "player_id": "4397014",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 8,
@@ -4656,7 +4726,7 @@ window.DADOS = {
    "player_id": "4869342",
    "ok": 2,
    "min": "36",
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 56,
@@ -4726,7 +4796,7 @@ window.DADOS = {
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 57,
@@ -4796,7 +4866,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 2,
    "min": "31",
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 58,
@@ -4866,7 +4936,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 60,
@@ -4936,7 +5006,7 @@ window.DADOS = {
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 9,
@@ -5006,7 +5076,7 @@ window.DADOS = {
    "player_id": "5105623",
    "ok": 4,
    "min": "36",
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 61,
@@ -5076,7 +5146,7 @@ window.DADOS = {
    "player_id": "4066328",
    "ok": 2,
    "min": "30",
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 46,
@@ -5146,7 +5216,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 71,
@@ -5216,7 +5286,7 @@ window.DADOS = {
    "player_id": "4432158",
    "ok": 4,
    "min": "32",
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 77,
@@ -5286,7 +5356,7 @@ window.DADOS = {
    "player_id": "4278580",
    "ok": 0,
    "min": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 47,
@@ -5346,7 +5416,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 65,
@@ -5416,7 +5486,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 70,
@@ -5486,7 +5556,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 2,
    "min": "24",
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 81,
@@ -5556,7 +5626,7 @@ window.DADOS = {
    "player_id": "4437244",
    "ok": 0,
    "min": null,
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 11,
@@ -5626,7 +5696,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 3,
    "min": "32",
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 48,
@@ -5696,7 +5766,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 79
+   "rank": 80
   },
   {
    "id": 63,
@@ -5757,16 +5827,16 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "3936299",
    "ok": 2,
-   "min": "30",
-   "rank": 80
+   "min": "31",
+   "rank": 81
   },
   {
    "id": 24,
@@ -5827,16 +5897,16 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "10:27",
+   "clock": "6:43",
    "score": [
-    "92",
-    "86"
+    "105",
+    "96"
    ],
    "espn_event": "401910230",
    "player_id": "4397002",
    "ok": 2,
-   "min": "23",
-   "rank": 81
+   "min": "26",
+   "rank": 82
   },
   {
    "id": 49,
@@ -5906,20 +5976,20 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 2,
    "min": "26",
-   "rank": 82
+   "rank": 83
   }
  ],
  "nosso": {
-  "n": 261,
+  "n": 262,
   "liquidados": 213,
   "greens": 33,
   "reds": 174,
   "voids": 6,
-  "abertos": 48,
+  "abertos": 49,
   "stake": 103.02,
   "lucro": -8.59,
   "roi": -8.3,
-  "odd_avg": 9.17,
+  "odd_avg": 9.19,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -5980,11 +6050,11 @@ window.DADOS = {
     "greens": 5,
     "reds": 29,
     "voids": 0,
-    "pendentes": 48,
+    "pendentes": 49,
     "stake": 17.0,
     "lucro": -6.35,
     "roi": -37.4,
-    "odd_avg": 10.28,
+    "odd_avg": 10.34,
     "ev_avg": 25.8,
     "cum": -8.59
    }
@@ -6038,16 +6108,16 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 82,
+    "n": 83,
     "liquidados": 34,
     "greens": 5,
     "reds": 29,
     "voids": 0,
-    "pendentes": 48,
+    "pendentes": 49,
     "stake": 17.0,
     "lucro": -6.35,
     "roi": -37.4,
-    "odd_avg": 10.28,
+    "odd_avg": 10.34,
     "ev_avg": 25.8
    }
   ],
@@ -11147,6 +11217,16 @@ window.DADOS = {
     "unidade": 0.49,
     "pg": 4.23,
     "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Collin Sexton",
+    "odd": 15.12,
+    "ev": 26.3,
+    "res": null,
+    "unidade": 0.48,
+    "pg": 6.78,
+    "pl": null
    }
   ]
  },
@@ -11158,11 +11238,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 62,
-   "stake": 31.0,
-   "ev_avg": 26.4,
+   "n": 63,
+   "stake": 31.5,
+   "ev_avg": 26.2,
    "odd_avg": 10.67,
-   "ev_expected": 8.18,
+   "ev_expected": 8.27,
    "liquidados": 27,
    "greens": 1,
    "reds": 26,
@@ -11171,7 +11251,7 @@ window.DADOS = {
    "stake_liq": 13.5,
    "roi": -80.6,
    "vivos": 2,
-   "aguardando": 33,
+   "aguardando": 34,
    "data": "2026-12-31"
   },
   "games": [
@@ -11221,11 +11301,11 @@ window.DADOS = {
     "odd_avg": 12.26,
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:27",
+    "clock": "6:43",
     "period": 4,
     "score": [
-     "92",
-     "86"
+     "105",
+     "96"
     ],
     "espn_event": "401910230"
    },
@@ -11243,9 +11323,9 @@ window.DADOS = {
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 11,
-    "ev_avg": 35.5,
-    "odd_avg": 9.3,
+    "n": 12,
+    "ev_avg": 33.9,
+    "odd_avg": 9.45,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13723,6 +13803,80 @@ window.DADOS = {
     "rank": 32
    },
    {
+    "id": 63,
+    "player": "Collin Sexton",
+    "game": "26DEC31LALNOP",
+    "odd": 11.06,
+    "ev": 16.5,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T20:10",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.03,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "5+ pts",
+      "ask": 86,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-LALCSEXTON10-5",
+      "player": "Collin Sexton",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 87
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 54,
+      "ticker": "KXNBAREB-26DEC31LALNOP-LALCSEXTON10-2",
+      "player": "Collin Sexton",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 53
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 22,
+      "ticker": "KXNBAAST-26DEC31LALNOP-LALCSEXTON10-4",
+      "player": "Collin Sexton",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 61,
+      "ticker": "KXNBA3PT-26DEC31LALNOP-LALCSEXTON10-1",
+      "player": "Collin Sexton",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 58
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910232",
+    "player_id": "4277811",
+    "ok": 0,
+    "min": null,
+    "rank": 33
+   },
+   {
     "id": 60,
     "player": "Aaron Nesmith",
     "game": "26DEC31ORLIND",
@@ -13794,7 +13948,7 @@ window.DADOS = {
     "player_id": "4396909",
     "ok": 1,
     "min": "25",
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 24,
@@ -13868,7 +14022,7 @@ window.DADOS = {
     "player_id": "4397140",
     "ok": 2,
     "min": "23",
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 54,
@@ -13933,16 +14087,16 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:27",
+    "clock": "6:43",
     "score": [
-     "92",
-     "86"
+     "105",
+     "96"
     ],
     "espn_event": "401910230",
     "player_id": "3936299",
     "ok": 2,
-    "min": "30",
-    "rank": 35
+    "min": "31",
+    "rank": 36
    },
    {
     "id": 33,
@@ -14005,7 +14159,7 @@ window.DADOS = {
     "player_id": "2530530",
     "ok": 2,
     "min": "17",
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 37,
@@ -14079,7 +14233,7 @@ window.DADOS = {
     "player_id": "4222252",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 40,
@@ -14153,7 +14307,7 @@ window.DADOS = {
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 25,
@@ -14227,7 +14381,7 @@ window.DADOS = {
     "player_id": "4277847",
     "ok": 3,
     "min": "25",
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 26,
@@ -14301,7 +14455,7 @@ window.DADOS = {
     "player_id": "4066320",
     "ok": 3,
     "min": "25",
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 38,
@@ -14375,7 +14529,7 @@ window.DADOS = {
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 61,
@@ -14449,7 +14603,7 @@ window.DADOS = {
     "player_id": "3934672",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 59,
@@ -14523,7 +14677,7 @@ window.DADOS = {
     "player_id": "4278355",
     "ok": 2,
     "min": "18",
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 34,
@@ -14586,7 +14740,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 27,
@@ -14660,7 +14814,7 @@ window.DADOS = {
     "player_id": "4702382",
     "ok": 2,
     "min": "27",
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 41,
@@ -14723,7 +14877,7 @@ window.DADOS = {
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 53,
@@ -14797,7 +14951,7 @@ window.DADOS = {
     "player_id": "3136193",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 44,
@@ -14871,7 +15025,7 @@ window.DADOS = {
     "player_id": "4395628",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 8,
@@ -14945,7 +15099,7 @@ window.DADOS = {
     "player_id": "4396971",
     "ok": 1,
     "min": "40",
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 28,
@@ -15008,7 +15162,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 35,
@@ -15082,7 +15236,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 2,
     "min": "28",
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 11,
@@ -15156,7 +15310,7 @@ window.DADOS = {
     "player_id": "4432158",
     "ok": 3,
     "min": "32",
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 36,
@@ -15230,7 +15384,7 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 1,
     "min": "18",
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 48,
@@ -15304,7 +15458,7 @@ window.DADOS = {
     "player_id": "4397014",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 42,
@@ -15378,7 +15532,7 @@ window.DADOS = {
     "player_id": "4066328",
     "ok": 2,
     "min": "30",
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 51,
@@ -15452,7 +15606,7 @@ window.DADOS = {
     "player_id": "3908809",
     "ok": 2,
     "min": "35",
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 47,
@@ -15526,7 +15680,7 @@ window.DADOS = {
     "player_id": "3934719",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    },
    {
     "id": 49,
@@ -15600,7 +15754,7 @@ window.DADOS = {
     "player_id": "3133603",
     "ok": 2,
     "min": "26",
-    "rank": 58
+    "rank": 59
    },
    {
     "id": 50,
@@ -15674,7 +15828,7 @@ window.DADOS = {
     "player_id": "4278585",
     "ok": 0,
     "min": null,
-    "rank": 59
+    "rank": 60
    },
    {
     "id": 52,
@@ -15698,7 +15852,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31DENMIN-DENCBRAUN0-15",
       "player": "Christian Braun",
       "need": 15,
-      "got": 11,
+      "got": 14,
       "met": false,
       "pm": 36
      },
@@ -15709,7 +15863,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31DENMIN-DENCBRAUN0-4",
       "player": "Christian Braun",
       "need": 4,
-      "got": 4,
+      "got": 5,
       "met": true,
       "pm": 62
      },
@@ -15739,16 +15893,16 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "10:27",
+    "clock": "6:43",
     "score": [
-     "92",
-     "86"
+     "105",
+     "96"
     ],
     "espn_event": "401910230",
     "player_id": "4431767",
     "ok": 3,
-    "min": "29",
-    "rank": 60
+    "min": "30",
+    "rank": 61
    },
    {
     "id": 45,
@@ -15822,7 +15976,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 61
+    "rank": 62
    },
    {
     "id": 43,
@@ -15896,21 +16050,21 @@ window.DADOS = {
     "player_id": "4395712",
     "ok": 1,
     "min": "24",
-    "rank": 62
+    "rank": 63
    }
   ],
   "modelo": {
-   "n": 120,
+   "n": 121,
    "liquidados": 85,
    "greens": 5,
    "reds": 79,
    "voids": 1,
-   "abertos": 35,
+   "abertos": 36,
    "stake": 42.0,
    "lucro": -26.73,
    "roi": -63.6,
    "odd_avg": 11.76,
-   "ev_avg": 35.1,
+   "ev_avg": 35.0,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -15954,12 +16108,12 @@ window.DADOS = {
      "greens": 1,
      "reds": 26,
      "voids": 0,
-     "pendentes": 35,
+     "pendentes": 36,
      "stake": 13.5,
      "lucro": -10.88,
      "roi": -80.6,
      "odd_avg": 10.67,
-     "ev_avg": 26.4,
+     "ev_avg": 26.2,
      "cum": -26.72
     }
    ],
@@ -15997,17 +16151,17 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 62,
+     "n": 63,
      "liquidados": 27,
      "greens": 1,
      "reds": 26,
      "voids": 0,
-     "pendentes": 35,
+     "pendentes": 36,
      "stake": 13.5,
      "lucro": -10.88,
      "roi": -80.6,
      "odd_avg": 10.67,
-     "ev_avg": 26.4
+     "ev_avg": 26.2
     }
    ],
    "curva": [
@@ -18219,6 +18373,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 7.7,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Collin Sexton",
+     "odd": 11.06,
+     "ev": 16.5,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.03,
      "pl": null
     }
    ],
