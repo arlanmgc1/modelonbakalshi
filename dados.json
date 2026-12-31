@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T12:21:34",
- "updated_label": "31 Dec 2026 · 12:21",
+ "updated": "2026-12-31T12:31:53",
+ "updated_label": "31 Dec 2026 · 12:31",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9790,11 +9790,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 53,
-   "stake": 26.5,
-   "ev_avg": 24.7,
-   "odd_avg": 10.38,
-   "ev_expected": 6.55,
+   "n": 54,
+   "stake": 27.0,
+   "ev_avg": 24.6,
+   "odd_avg": 10.5,
+   "ev_expected": 6.63,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9803,7 +9803,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 53,
+   "aguardando": 54,
    "data": "2026-12-31"
   },
   "games": [
@@ -9848,9 +9848,9 @@
     "home_color": "266092",
     "tip": "",
     "date": "",
-    "n": 1,
-    "ev_avg": 10.2,
-    "odd_avg": 7.37,
+    "n": 2,
+    "ev_avg": 13.2,
+    "odd_avg": 12.26,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12059,6 +12059,80 @@
     "rank": 28
    },
    {
+    "id": 54,
+    "player": "Jamal Murray",
+    "game": "26DEC31DENMIN",
+    "odd": 17.15,
+    "ev": 16.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T12:31",
+    "resultado": null,
+    "motivo": null,
+    "pg": 8.08,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "30+ pts",
+      "ask": 36,
+      "ticker": "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-30",
+      "player": "Jamal Murray",
+      "need": 30,
+      "got": null,
+      "met": false,
+      "pm": 37
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 62,
+      "ticker": "KXNBAREB-26DEC31DENMIN-DENJMURRAY27-4",
+      "player": "Jamal Murray",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 55
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 80,
+      "ticker": "KXNBAAST-26DEC31DENMIN-DENJMURRAY27-4",
+      "player": "Jamal Murray",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "3PT",
+      "line": "5+ 3pt",
+      "ask": 20,
+      "ticker": "KXNBA3PT-26DEC31DENMIN-DENJMURRAY27-5",
+      "player": "Jamal Murray",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 29
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910230",
+    "player_id": "3936299",
+    "ok": 0,
+    "min": null,
+    "rank": 29
+   },
+   {
     "id": 33,
     "player": "T.J. McConnell",
     "game": "26DEC31ORLIND",
@@ -12119,7 +12193,7 @@
     "player_id": "2530530",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 37,
@@ -12193,7 +12267,7 @@
     "player_id": "4222252",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 40,
@@ -12267,7 +12341,7 @@
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 25,
@@ -12341,7 +12415,7 @@
     "player_id": "4277847",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 26,
@@ -12415,7 +12489,7 @@
     "player_id": "4066320",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 38,
@@ -12489,7 +12563,7 @@
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 34,
@@ -12552,7 +12626,7 @@
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 27,
@@ -12626,7 +12700,7 @@
     "player_id": "4702382",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 41,
@@ -12689,7 +12763,7 @@
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 53,
@@ -12763,7 +12837,7 @@
     "player_id": "3136193",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 44,
@@ -12837,7 +12911,7 @@
     "player_id": "4395628",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 8,
@@ -12911,7 +12985,7 @@
     "player_id": "4396971",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 28,
@@ -12974,7 +13048,7 @@
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 35,
@@ -13048,7 +13122,7 @@
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 11,
@@ -13122,7 +13196,7 @@
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 36,
@@ -13196,7 +13270,7 @@
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 48,
@@ -13270,7 +13344,7 @@
     "player_id": "4397014",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 42,
@@ -13344,7 +13418,7 @@
     "player_id": "4066328",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 51,
@@ -13418,7 +13492,7 @@
     "player_id": "3908809",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 47,
@@ -13492,7 +13566,7 @@
     "player_id": "3934719",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 49,
@@ -13566,7 +13640,7 @@
     "player_id": "3133603",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 50,
@@ -13640,7 +13714,7 @@
     "player_id": "4278585",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 52,
@@ -13714,7 +13788,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 45,
@@ -13788,7 +13862,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 43,
@@ -13862,21 +13936,21 @@
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    }
   ],
   "modelo": {
-   "n": 111,
+   "n": 112,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 53,
+   "abertos": 54,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.71,
-   "ev_avg": 35.0,
+   "odd_avg": 11.76,
+   "ev_avg": 34.8,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -13920,12 +13994,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 53,
+     "pendentes": 54,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.38,
-     "ev_avg": 24.7,
+     "odd_avg": 10.5,
+     "ev_avg": 24.6,
      "cum": -15.84
     }
    ],
@@ -13963,17 +14037,17 @@
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 53,
+     "n": 54,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 53,
+     "pendentes": 54,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.38,
-     "ev_avg": 24.7
+     "odd_avg": 10.5,
+     "ev_avg": 24.6
     }
    ],
    "curva": [
@@ -15771,6 +15845,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 6.42,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Jamal Murray",
+     "odd": 17.15,
+     "ev": 16.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 8.08,
      "pl": null
     }
    ],
