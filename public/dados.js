@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-31T16:21:18",
- "updated_label": "31 Dec 2026 · 16:21",
+ "updated": "2026-12-31T16:31:18",
+ "updated_label": "31 Dec 2026 · 16:31",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -257,12 +257,12 @@ window.DADOS = {
    "ev_avg": 28.0,
    "odd_avg": 7.93,
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
-   "period": 2,
+   "desc": "In Progress",
+   "clock": "9:40",
+   "period": 3,
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226"
   }
@@ -676,16 +676,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "4845367",
    "ok": 2,
-   "min": "16",
+   "min": "18",
    "rank": 6
   },
   {
@@ -946,11 +946,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "6440",
@@ -1076,16 +1076,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "3032979",
    "ok": 0,
-   "min": "14",
+   "min": "16",
    "rank": 12
   },
   {
@@ -1146,16 +1146,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "4395630",
    "ok": 2,
-   "min": "14",
+   "min": "16",
    "rank": 13
   },
   {
@@ -2220,7 +2220,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-SASVWEMBANYAMA1-10",
      "player": "Victor Wembanyama",
      "need": 10,
-     "got": 5,
+     "got": 8,
      "met": false
     },
     {
@@ -2246,16 +2246,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "5104157",
    "ok": 0,
-   "min": "14",
+   "min": "16",
    "rank": 29
   },
   {
@@ -2436,16 +2436,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "4396971",
    "ok": 1,
-   "min": "18",
+   "min": "20",
    "rank": 32
   },
   {
@@ -4026,16 +4026,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "3135045",
    "ok": 1,
-   "min": "14",
+   "min": "16",
    "rank": 55
   },
   {
@@ -4060,7 +4060,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-CHABMILLER24-25",
      "player": "Brandon Miller",
      "need": 25,
-     "got": 10,
+     "got": 12,
      "met": false
     },
     {
@@ -4070,7 +4070,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-CHABMILLER24-4",
      "player": "Brandon Miller",
      "need": 4,
-     "got": 5,
+     "got": 6,
      "met": true
     },
     {
@@ -4096,16 +4096,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "4433287",
    "ok": 1,
-   "min": "17",
+   "min": "19",
    "rank": 56
   },
   {
@@ -4350,7 +4350,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-SASDHARPER2-4",
      "player": "Dylan Harper",
      "need": 4,
-     "got": 2,
+     "got": 3,
      "met": false
     },
     {
@@ -4376,16 +4376,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "9:40",
    "score": [
-    "55",
-    "58"
+    "57",
+    "60"
    ],
    "espn_event": "401910226",
    "player_id": "5037871",
    "ok": 1,
-   "min": "15",
+   "min": "17",
    "rank": 60
   },
   {
@@ -10761,12 +10761,12 @@ window.DADOS = {
     "ev_avg": 44.6,
     "odd_avg": 10.59,
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
-    "period": 2,
+    "desc": "In Progress",
+    "clock": "9:40",
+    "period": 3,
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226"
    }
@@ -10908,11 +10908,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "6440",
@@ -11101,7 +11101,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31SASCHA-SASVWEMBANYAMA1-14",
       "player": "Victor Wembanyama",
       "need": 14,
-      "got": 5,
+      "got": 8,
       "met": false,
       "pm": 35
      },
@@ -11130,16 +11130,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "5104157",
     "ok": 1,
-    "min": "14",
+    "min": "16",
     "rank": 5
    },
    {
@@ -11426,16 +11426,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "3135045",
     "ok": 1,
-    "min": "14",
+    "min": "16",
     "rank": 9
    },
    {
@@ -11545,7 +11545,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31SASCHA-CHAMDIABATE14-12",
       "player": "Moussa Diabaté",
       "need": 12,
-      "got": 2,
+      "got": 4,
       "met": false,
       "pm": 31
      },
@@ -11556,23 +11556,23 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31SASCHA-CHAMDIABATE14-2",
       "player": "Moussa Diabaté",
       "need": 2,
-      "got": 2,
+      "got": 3,
       "met": true,
       "pm": 72
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "4433249",
     "ok": 2,
-    "min": "14",
+    "min": "16",
     "rank": 11
    },
    {
@@ -11785,16 +11785,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "4592479",
     "ok": 1,
-    "min": "21",
+    "min": "23",
     "rank": 14
    },
    {
@@ -11859,16 +11859,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "4845367",
     "ok": 2,
-    "min": "16",
+    "min": "18",
     "rank": 15
    },
    {
@@ -11922,16 +11922,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "4395630",
     "ok": 1,
-    "min": "14",
+    "min": "16",
     "rank": 16
    },
    {
@@ -14065,16 +14065,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "9:40",
     "score": [
-     "55",
-     "58"
+     "57",
+     "60"
     ],
     "espn_event": "401910226",
     "player_id": "4396971",
     "ok": 1,
-    "min": "18",
+    "min": "20",
     "rank": 46
    },
    {
