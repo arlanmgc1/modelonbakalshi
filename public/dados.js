@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T05:11:04",
- "updated_label": "31 Dec 2026 · 05:11",
+ "updated": "2026-12-31T05:21:10",
+ "updated_label": "31 Dec 2026 · 05:21",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 13,
-  "stake": 6.5,
-  "ev_avg": 26.2,
-  "odd_avg": 7.15,
-  "ev_expected": 1.7,
+  "n": 14,
+  "stake": 7.0,
+  "ev_avg": 26.0,
+  "odd_avg": 7.28,
+  "ev_expected": 1.82,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 13,
+  "aguardando": 14,
   "data": "2026-12-31"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 24.0,
-   "odd_avg": 5.67,
+   "n": 6,
+   "ev_avg": 23.9,
+   "odd_avg": 6.21,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -470,6 +470,76 @@ window.DADOS = {
    "rank": 6
   },
   {
+   "id": 14,
+   "player": "AJ Green",
+   "game": "26DEC31MILATL",
+   "odd": 8.95,
+   "ev": 23.5,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T05:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.98,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 53,
+     "ticker": "KXNBAPTS-26DEC31MILATL-MILAGREEN20-10",
+     "player": "AJ Green",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 30,
+     "ticker": "KXNBAREB-26DEC31MILATL-MILAGREEN20-4",
+     "player": "AJ Green",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 62,
+     "ticker": "KXNBAAST-26DEC31MILATL-MILAGREEN20-2",
+     "player": "AJ Green",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 78,
+     "ticker": "KXNBA3PT-26DEC31MILATL-MILAGREEN20-2",
+     "player": "AJ Green",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910227",
+   "player_id": "4397475",
+   "ok": 0,
+   "min": null,
+   "rank": 7
+  },
+  {
    "id": 6,
    "player": "Kingston Flemings",
    "game": "26DEC31MILATL",
@@ -537,7 +607,7 @@ window.DADOS = {
    "player_id": "5149077",
    "ok": 0,
    "min": null,
-   "rank": 7
+   "rank": 8
   },
   {
    "id": 7,
@@ -607,7 +677,7 @@ window.DADOS = {
    "player_id": "3135045",
    "ok": 0,
    "min": null,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": 10,
@@ -677,7 +747,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 9
+   "rank": 10
   },
   {
    "id": 3,
@@ -747,7 +817,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 10
+   "rank": 11
   },
   {
    "id": 8,
@@ -807,7 +877,7 @@ window.DADOS = {
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 11
+   "rank": 12
   },
   {
    "id": 9,
@@ -877,7 +947,7 @@ window.DADOS = {
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 13
   },
   {
    "id": 11,
@@ -947,16 +1017,16 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 14
   }
  ],
  "nosso": {
-  "n": 192,
+  "n": 193,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 13,
+  "abertos": 14,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
@@ -1021,12 +1091,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 13,
+    "pendentes": 14,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.15,
-    "ev_avg": 26.2,
+    "odd_avg": 7.28,
+    "ev_avg": 26.0,
     "cum": -2.24
    }
   ],
@@ -1079,17 +1149,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 13,
+    "n": 14,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 13,
+    "pendentes": 14,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.15,
-    "ev_avg": 26.2
+    "odd_avg": 7.28,
+    "ev_avg": 26.0
    }
   ],
   "curva": [
@@ -5089,6 +5159,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.01,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "AJ Green",
+    "odd": 8.95,
+    "ev": 23.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.98,
     "pl": null
    }
   ]
