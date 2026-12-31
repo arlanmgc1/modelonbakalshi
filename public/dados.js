@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T03:50:55",
- "updated_label": "31 Dec 2026 · 03:50",
+ "updated": "2026-12-31T04:00:54",
+ "updated_label": "31 Dec 2026 · 04:00",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 10,
-  "stake": 5.0,
-  "ev_avg": 26.1,
-  "odd_avg": 7.08,
-  "ev_expected": 1.31,
+  "n": 11,
+  "stake": 5.5,
+  "ev_avg": 25.6,
+  "odd_avg": 7.3,
+  "ev_expected": 1.41,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 10,
+  "aguardando": 11,
   "data": "2026-12-31"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "c8102e",
    "tip": "",
    "date": "",
-   "n": 4,
-   "ev_avg": 25.0,
-   "odd_avg": 4.72,
+   "n": 5,
+   "ev_avg": 24.0,
+   "odd_avg": 5.67,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -748,15 +748,85 @@ window.DADOS = {
    "ok": 0,
    "min": null,
    "rank": 10
+  },
+  {
+   "id": 11,
+   "player": "Onyeka Okongwu",
+   "game": "26DEC31MILATL",
+   "odd": 9.46,
+   "ev": 20.1,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-31T04:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.23,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 85,
+     "ticker": "KXNBAPTS-26DEC31MILATL-ATLOOKONGWU17-10",
+     "player": "Onyeka Okongwu",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 60,
+     "ticker": "KXNBAREB-26DEC31MILATL-ATLOOKONGWU17-8",
+     "player": "Onyeka Okongwu",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 77,
+     "ticker": "KXNBAAST-26DEC31MILATL-ATLOOKONGWU17-2",
+     "player": "Onyeka Okongwu",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 20,
+     "ticker": "KXNBA3PT-26DEC31MILATL-ATLOOKONGWU17-4",
+     "player": "Onyeka Okongwu",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910227",
+   "player_id": "4431680",
+   "ok": 0,
+   "min": null,
+   "rank": 11
   }
  ],
  "nosso": {
-  "n": 189,
+  "n": 190,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 10,
+  "abertos": 11,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
@@ -821,12 +891,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 10,
+    "pendentes": 11,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.08,
-    "ev_avg": 26.1,
+    "odd_avg": 7.3,
+    "ev_avg": 25.6,
     "cum": -2.24
    }
   ],
@@ -879,17 +949,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 10,
+    "n": 11,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 10,
+    "pendentes": 11,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.08,
-    "ev_avg": 26.1
+    "odd_avg": 7.3,
+    "ev_avg": 25.6
    }
   ],
   "curva": [
@@ -4859,6 +4929,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 5.64,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Onyeka Okongwu",
+    "odd": 9.46,
+    "ev": 20.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.23,
     "pl": null
    }
   ]
