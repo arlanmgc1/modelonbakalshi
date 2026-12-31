@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-31T10:22:12",
- "updated_label": "31 Dec 2026 · 10:22",
+ "updated": "2026-12-31T10:32:01",
+ "updated_label": "31 Dec 2026 · 10:32",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9630,11 +9630,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 45,
-   "stake": 22.5,
+   "n": 46,
+   "stake": 23.0,
    "ev_avg": 26.9,
-   "odd_avg": 10.23,
-   "ev_expected": 6.04,
+   "odd_avg": 10.15,
+   "ev_expected": 6.18,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9643,7 +9643,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 45,
+   "aguardando": 46,
    "data": "2026-12-31"
   },
   "games": [
@@ -9823,9 +9823,9 @@ window.DADOS = {
     "home_color": "0c2340",
     "tip": "",
     "date": "",
-    "n": 7,
-    "ev_avg": 16.8,
-    "odd_avg": 9.49,
+    "n": 8,
+    "ev_avg": 18.0,
+    "odd_avg": 9.12,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -11102,6 +11102,69 @@ window.DADOS = {
     "rank": 17
    },
    {
+    "id": 46,
+    "player": "Pascal Siakam",
+    "game": "26DEC31ORLIND",
+    "odd": 6.52,
+    "ev": 26.3,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T10:31",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.76,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 82,
+      "ticker": "KXNBAPTS-26DEC31ORLIND-INDPSIAKAM43-15",
+      "player": "Pascal Siakam",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 77
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 20,
+      "ticker": "KXNBAREB-26DEC31ORLIND-INDPSIAKAM43-8",
+      "player": "Pascal Siakam",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 26
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 82,
+      "ticker": "KXNBAAST-26DEC31ORLIND-INDPSIAKAM43-2",
+      "player": "Pascal Siakam",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 87
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910229",
+    "player_id": "3149673",
+    "ok": 0,
+    "min": null,
+    "rank": 18
+   },
+   {
     "id": 19,
     "player": "Davion Mitchell",
     "game": "26DEC31MIAOKC",
@@ -11173,7 +11236,7 @@ window.DADOS = {
     "player_id": "4278053",
     "ok": 0,
     "min": null,
-    "rank": 18
+    "rank": 19
    },
    {
     "id": 20,
@@ -11236,7 +11299,7 @@ window.DADOS = {
     "player_id": "3913176",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 31,
@@ -11310,7 +11373,7 @@ window.DADOS = {
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 21,
@@ -11373,7 +11436,7 @@ window.DADOS = {
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 39,
@@ -11447,7 +11510,7 @@ window.DADOS = {
     "player_id": "3064514",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 22,
@@ -11510,7 +11573,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 23,
@@ -11584,7 +11647,7 @@ window.DADOS = {
     "player_id": "5107173",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 10,
@@ -11658,7 +11721,7 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 32,
@@ -11732,7 +11795,7 @@ window.DADOS = {
     "player_id": "4278073",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 24,
@@ -11806,7 +11869,7 @@ window.DADOS = {
     "player_id": "4397140",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 33,
@@ -11869,7 +11932,7 @@ window.DADOS = {
     "player_id": "2530530",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 37,
@@ -11943,7 +12006,7 @@ window.DADOS = {
     "player_id": "4222252",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 40,
@@ -12017,7 +12080,7 @@ window.DADOS = {
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 25,
@@ -12091,7 +12154,7 @@ window.DADOS = {
     "player_id": "4277847",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 26,
@@ -12165,7 +12228,7 @@ window.DADOS = {
     "player_id": "4066320",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 38,
@@ -12239,7 +12302,7 @@ window.DADOS = {
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 34,
@@ -12302,7 +12365,7 @@ window.DADOS = {
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 27,
@@ -12376,7 +12439,7 @@ window.DADOS = {
     "player_id": "4702382",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 41,
@@ -12439,7 +12502,7 @@ window.DADOS = {
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 44,
@@ -12513,7 +12576,7 @@ window.DADOS = {
     "player_id": "4395628",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 8,
@@ -12587,7 +12650,7 @@ window.DADOS = {
     "player_id": "4396971",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 28,
@@ -12650,7 +12713,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 35,
@@ -12724,7 +12787,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 11,
@@ -12798,7 +12861,7 @@ window.DADOS = {
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 36,
@@ -12872,7 +12935,7 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 42,
@@ -12946,7 +13009,7 @@ window.DADOS = {
     "player_id": "4066328",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 45,
@@ -13020,7 +13083,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 43,
@@ -13094,21 +13157,21 @@ window.DADOS = {
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    }
   ],
   "modelo": {
-   "n": 103,
+   "n": 104,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 45,
+   "abertos": 46,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.75,
-   "ev_avg": 36.7,
+   "odd_avg": 11.7,
+   "ev_avg": 36.6,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -13152,11 +13215,11 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 45,
+     "pendentes": 46,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.23,
+     "odd_avg": 10.15,
      "ev_avg": 26.9,
      "cum": -15.84
     }
@@ -13195,16 +13258,16 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 45,
+     "n": 46,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 45,
+     "pendentes": 46,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.23,
+     "odd_avg": 10.15,
      "ev_avg": 26.9
     }
    ],
@@ -14923,6 +14986,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 0.97,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Pascal Siakam",
+     "odd": 6.52,
+     "ev": 26.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.76,
      "pl": null
     }
    ],
