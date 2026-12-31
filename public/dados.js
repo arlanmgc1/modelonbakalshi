@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T14:11:17",
- "updated_label": "31 Dec 2026 · 14:11",
+ "updated": "2026-12-31T14:21:16",
+ "updated_label": "31 Dec 2026 · 14:21",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 74,
-  "stake": 37.0,
+  "n": 75,
+  "stake": 37.5,
   "ev_avg": 26.0,
-  "odd_avg": 10.12,
-  "ev_expected": 9.63,
+  "odd_avg": 10.14,
+  "ev_expected": 9.74,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 74,
+  "aguardando": 75,
   "data": "2026-12-31"
  },
  "games": [
@@ -118,9 +118,9 @@ window.DADOS = {
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 27.0,
-   "odd_avg": 10.54,
+   "n": 7,
+   "ev_avg": 26.2,
+   "odd_avg": 10.62,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4179,6 +4179,76 @@ window.DADOS = {
    "rank": 57
   },
   {
+   "id": 75,
+   "player": "Quentin Grimes",
+   "game": "26DEC31LALNOP",
+   "odd": 11.06,
+   "ev": 21.4,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T14:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 5.03,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-15",
+     "player": "Quentin Grimes",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 78,
+     "ticker": "KXNBAREB-26DEC31LALNOP-LALQGRIMES5-2",
+     "player": "Quentin Grimes",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 32,
+     "ticker": "KXNBAAST-26DEC31LALNOP-LALQGRIMES5-4",
+     "player": "Quentin Grimes",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 80,
+     "ticker": "KXNBA3PT-26DEC31LALNOP-LALQGRIMES5-1",
+     "player": "Quentin Grimes",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910232",
+   "player_id": "4397014",
+   "ok": 0,
+   "min": null,
+   "rank": 58
+  },
+  {
    "id": 8,
    "player": "Dyson Daniels",
    "game": "26DEC31MILATL",
@@ -4236,7 +4306,7 @@ window.DADOS = {
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 56,
@@ -4306,7 +4376,7 @@ window.DADOS = {
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 57,
@@ -4376,7 +4446,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 58,
@@ -4446,7 +4516,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 60,
@@ -4516,7 +4586,7 @@ window.DADOS = {
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 9,
@@ -4586,7 +4656,7 @@ window.DADOS = {
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 61,
@@ -4656,7 +4726,7 @@ window.DADOS = {
    "player_id": "4066328",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 46,
@@ -4726,7 +4796,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 71,
@@ -4796,7 +4866,7 @@ window.DADOS = {
    "player_id": "4432158",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 47,
@@ -4856,7 +4926,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 65,
@@ -4926,7 +4996,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 70,
@@ -4996,7 +5066,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 11,
@@ -5066,7 +5136,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 48,
@@ -5136,7 +5206,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 63,
@@ -5206,7 +5276,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 24,
@@ -5276,7 +5346,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 49,
@@ -5346,20 +5416,20 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 74
+   "rank": 75
   }
  ],
  "nosso": {
-  "n": 253,
+  "n": 254,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 74,
+  "abertos": 75,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 9.09,
+  "odd_avg": 9.1,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -5420,11 +5490,11 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 74,
+    "pendentes": 75,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.12,
+    "odd_avg": 10.14,
     "ev_avg": 26.0,
     "cum": -2.24
    }
@@ -5478,16 +5548,16 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 74,
+    "n": 75,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 74,
+    "pendentes": 75,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.12,
+    "odd_avg": 10.14,
     "ev_avg": 26.0
    }
   ],
@@ -10098,6 +10168,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 10.68,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Quentin Grimes",
+    "odd": 11.06,
+    "ev": 21.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.03,
     "pl": null
    }
   ]
