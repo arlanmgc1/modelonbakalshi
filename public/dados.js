@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T16:01:42",
- "updated_label": "31 Dec 2026 · 16:01",
+ "updated": "2026-12-31T16:11:16",
+ "updated_label": "31 Dec 2026 · 16:11",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 76,
-  "stake": 38.0,
-  "ev_avg": 26.0,
-  "odd_avg": 10.22,
-  "ev_expected": 9.87,
+  "n": 77,
+  "stake": 38.5,
+  "ev_avg": 25.9,
+  "odd_avg": 10.23,
+  "ev_expected": 9.97,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 9,
-  "aguardando": 67,
+  "aguardando": 68,
   "data": "2026-12-31"
  },
  "games": [
@@ -118,8 +118,8 @@ window.DADOS = {
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 26.2,
+   "n": 8,
+   "ev_avg": 25.5,
    "odd_avg": 10.62,
    "state": "pre",
    "desc": "Scheduled",
@@ -257,12 +257,12 @@ window.DADOS = {
    "ev_avg": 28.0,
    "odd_avg": 7.93,
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "period": 2,
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226"
   }
@@ -640,7 +640,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-15",
      "player": "Stephon Castle",
      "need": 15,
-     "got": 16,
+     "got": 17,
      "met": true
     },
     {
@@ -660,7 +660,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-6",
      "player": "Stephon Castle",
      "need": 6,
-     "got": 6,
+     "got": 7,
      "met": true
     },
     {
@@ -676,16 +676,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "4845367",
    "ok": 2,
-   "min": "15",
+   "min": "16",
    "rank": 6
   },
   {
@@ -910,7 +910,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-SASTHARRIS23-10",
      "player": "Tobias Harris",
      "need": 10,
-     "got": 2,
+     "got": 6,
      "met": false
     },
     {
@@ -920,7 +920,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-SASTHARRIS23-4",
      "player": "Tobias Harris",
      "need": 4,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -946,16 +946,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "6440",
    "ok": 0,
-   "min": "6",
+   "min": "11",
    "rank": 10
   },
   {
@@ -1076,16 +1076,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "3032979",
    "ok": 0,
-   "min": "13",
+   "min": "15",
    "rank": 12
   },
   {
@@ -1110,7 +1110,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-10",
      "player": "Devin Vassell",
      "need": 10,
-     "got": 0,
+     "got": 3,
      "met": false
     },
     {
@@ -1120,7 +1120,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-SASDVASSELL24-2",
      "player": "Devin Vassell",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -1130,7 +1130,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31SASCHA-SASDVASSELL24-4",
      "player": "Devin Vassell",
      "need": 4,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -1140,22 +1140,22 @@ window.DADOS = {
      "ticker": "KXNBASTL-26DEC31SASCHA-SASDVASSELL24-1",
      "player": "Devin Vassell",
      "need": 1,
-     "got": 0,
-     "met": false
+     "got": 1,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "4395630",
-   "ok": 1,
-   "min": "9",
+   "ok": 2,
+   "min": "14",
    "rank": 13
   },
   {
@@ -2140,7 +2140,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-25",
      "player": "Victor Wembanyama",
      "need": 25,
-     "got": 16,
+     "got": 18,
      "met": false
     },
     {
@@ -2176,11 +2176,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "5104157",
@@ -2340,7 +2340,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-15",
      "player": "Naz Reid",
      "need": 15,
-     "got": 7,
+     "got": 9,
      "met": false
     },
     {
@@ -2350,7 +2350,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-8",
      "player": "Naz Reid",
      "need": 8,
-     "got": 2,
+     "got": 4,
      "met": false
     },
     {
@@ -2366,16 +2366,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "4396971",
    "ok": 1,
-   "min": "15",
+   "min": "18",
    "rank": 31
   },
   {
@@ -3886,16 +3886,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "3135045",
    "ok": 1,
-   "min": "12",
+   "min": "14",
    "rank": 53
   },
   {
@@ -3920,7 +3920,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31SASCHA-CHABMILLER24-25",
      "player": "Brandon Miller",
      "need": 25,
-     "got": 8,
+     "got": 10,
      "met": false
     },
     {
@@ -3930,7 +3930,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-CHABMILLER24-4",
      "player": "Brandon Miller",
      "need": 4,
-     "got": 4,
+     "got": 5,
      "met": true
     },
     {
@@ -3956,16 +3956,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "4433287",
    "ok": 1,
-   "min": "12",
+   "min": "16",
    "rank": 54
   },
   {
@@ -4210,7 +4210,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31SASCHA-SASDHARPER2-4",
      "player": "Dylan Harper",
      "need": 4,
-     "got": 0,
+     "got": 2,
      "met": false
     },
     {
@@ -4220,8 +4220,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31SASCHA-SASDHARPER2-4",
      "player": "Dylan Harper",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 5,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -4236,16 +4236,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:12",
+   "desc": "Halftime",
+   "clock": "12:00",
    "score": [
-    "42",
-    "47"
+    "55",
+    "58"
    ],
    "espn_event": "401910226",
    "player_id": "5037871",
-   "ok": 0,
-   "min": "10",
+   "ok": 1,
+   "min": "15",
    "rank": 58
   },
   {
@@ -4939,6 +4939,76 @@ window.DADOS = {
    "rank": 68
   },
   {
+   "id": 77,
+   "player": "Sandro Mamukelashvili",
+   "game": "26DEC31LALNOP",
+   "odd": 10.62,
+   "ev": 20.5,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T16:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.81,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 70,
+     "ticker": "KXNBAPTS-26DEC31LALNOP-LALSMAMUKELASHVILI54-5",
+     "player": "Sandro Mamukelashvili",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 65,
+     "ticker": "KXNBAREB-26DEC31LALNOP-LALSMAMUKELASHVILI54-4",
+     "player": "Sandro Mamukelashvili",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 42,
+     "ticker": "KXNBAAST-26DEC31LALNOP-LALSMAMUKELASHVILI54-2",
+     "player": "Sandro Mamukelashvili",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-26DEC31LALNOP-LALSMAMUKELASHVILI54-2",
+     "player": "Sandro Mamukelashvili",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910232",
+   "player_id": "4278580",
+   "ok": 0,
+   "min": null,
+   "rank": 69
+  },
+  {
    "id": 47,
    "player": "OG Anunoby",
    "game": "26DEC31NYKPHX",
@@ -4996,7 +5066,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 65,
@@ -5066,7 +5136,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 70,
@@ -5136,7 +5206,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 11,
@@ -5206,7 +5276,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 48,
@@ -5276,7 +5346,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 63,
@@ -5346,7 +5416,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 24,
@@ -5416,7 +5486,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 49,
@@ -5486,20 +5556,20 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 76
+   "rank": 77
   }
  ],
  "nosso": {
-  "n": 255,
+  "n": 256,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 76,
+  "abertos": 77,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 9.12,
+  "odd_avg": 9.13,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -5560,12 +5630,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 76,
+    "pendentes": 77,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.22,
-    "ev_avg": 26.0,
+    "odd_avg": 10.23,
+    "ev_avg": 25.9,
     "cum": -2.24
    }
   ],
@@ -5618,17 +5688,17 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 76,
+    "n": 77,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 76,
+    "pendentes": 77,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.22,
-    "ev_avg": 26.0
+    "odd_avg": 10.23,
+    "ev_avg": 25.9
    }
   ],
   "curva": [
@@ -10259,6 +10329,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 7.73,
     "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Sandro Mamukelashvili",
+    "odd": 10.62,
+    "ev": 20.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.81,
+    "pl": null
    }
   ]
  },
@@ -10521,12 +10601,12 @@ window.DADOS = {
     "ev_avg": 44.6,
     "odd_avg": 10.59,
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "period": 2,
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226"
    }
@@ -10628,7 +10708,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31SASCHA-SASTHARRIS23-10",
       "player": "Tobias Harris",
       "need": 10,
-      "got": 2,
+      "got": 6,
       "met": false,
       "pm": 61
      },
@@ -10639,7 +10719,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31SASCHA-SASTHARRIS23-6",
       "player": "Tobias Harris",
       "need": 6,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 72
      },
@@ -10668,16 +10748,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "6440",
     "ok": 0,
-    "min": "6",
+    "min": "11",
     "rank": 2
    },
    {
@@ -10850,7 +10930,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-35",
       "player": "Victor Wembanyama",
       "need": 35,
-      "got": 16,
+      "got": 18,
       "met": false,
       "pm": 35
      },
@@ -10890,11 +10970,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "5104157",
@@ -11186,16 +11266,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "3135045",
     "ok": 1,
-    "min": "12",
+    "min": "14",
     "rank": 9
    },
    {
@@ -11305,7 +11385,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31SASCHA-CHAMDIABATE14-12",
       "player": "Moussa Diabaté",
       "need": 12,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 31
      },
@@ -11323,11 +11403,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "4433249",
@@ -11545,16 +11625,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "4592479",
     "ok": 1,
-    "min": "16",
+    "min": "21",
     "rank": 14
    },
    {
@@ -11579,7 +11659,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-15",
       "player": "Stephon Castle",
       "need": 15,
-      "got": 16,
+      "got": 17,
       "met": true,
       "pm": 67
      },
@@ -11601,7 +11681,7 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-6",
       "player": "Stephon Castle",
       "need": 6,
-      "got": 6,
+      "got": 7,
       "met": true,
       "pm": 58
      },
@@ -11619,16 +11699,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "4845367",
     "ok": 2,
-    "min": "15",
+    "min": "16",
     "rank": 15
    },
    {
@@ -11653,7 +11733,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31SASCHA-SASDVASSELL24-15",
       "player": "Devin Vassell",
       "need": 15,
-      "got": 0,
+      "got": 3,
       "met": false,
       "pm": 34
      },
@@ -11664,7 +11744,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31SASCHA-SASDVASSELL24-2",
       "player": "Devin Vassell",
       "need": 2,
-      "got": 2,
+      "got": 3,
       "met": true,
       "pm": 95
      },
@@ -11675,23 +11755,23 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31SASCHA-SASDVASSELL24-2",
       "player": "Devin Vassell",
       "need": 2,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 73
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "4395630",
     "ok": 1,
-    "min": "9",
+    "min": "14",
     "rank": 16
    },
    {
@@ -13785,7 +13865,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-20",
       "player": "Naz Reid",
       "need": 20,
-      "got": 7,
+      "got": 9,
       "met": false,
       "pm": 39
      },
@@ -13796,7 +13876,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-10",
       "player": "Naz Reid",
       "need": 10,
-      "got": 2,
+      "got": 4,
       "met": false,
       "pm": 37
      },
@@ -13825,16 +13905,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:12",
+    "desc": "Halftime",
+    "clock": "12:00",
     "score": [
-     "42",
-     "47"
+     "55",
+     "58"
     ],
     "espn_event": "401910226",
     "player_id": "4396971",
     "ok": 1,
-    "min": "15",
+    "min": "18",
     "rank": 46
    },
    {
