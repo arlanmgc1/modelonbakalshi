@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-31T10:41:56",
- "updated_label": "31 Dec 2026 · 10:41",
+ "updated": "2026-12-31T10:52:06",
+ "updated_label": "31 Dec 2026 · 10:52",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9630,11 +9630,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 46,
-   "stake": 23.0,
-   "ev_avg": 26.9,
-   "odd_avg": 10.15,
-   "ev_expected": 6.18,
+   "n": 47,
+   "stake": 23.5,
+   "ev_avg": 26.5,
+   "odd_avg": 10.12,
+   "ev_expected": 6.23,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9643,7 +9643,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 46,
+   "aguardando": 47,
    "data": "2026-12-31"
   },
   "games": [
@@ -9796,9 +9796,9 @@ window.DADOS = {
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 16.2,
-    "odd_avg": 10.48,
+    "n": 4,
+    "ev_avg": 14.8,
+    "odd_avg": 9.98,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13012,6 +13012,80 @@ window.DADOS = {
     "rank": 44
    },
    {
+    "id": 47,
+    "player": "OG Anunoby",
+    "game": "26DEC31NYKPHX",
+    "odd": 8.51,
+    "ev": 10.6,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2026-12-31T10:52",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.76,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 83,
+      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKOANUNOBY8-10",
+      "player": "OG Anunoby",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 86
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 74,
+      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKOANUNOBY8-4",
+      "player": "OG Anunoby",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 74
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 65,
+      "ticker": "KXNBAAST-26DEC31NYKPHX-NYKOANUNOBY8-2",
+      "player": "OG Anunoby",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "BLK",
+      "line": "2+ blk",
+      "ask": 22,
+      "ticker": "KXNBABLK-26DEC31NYKPHX-NYKOANUNOBY8-2",
+      "player": "OG Anunoby",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 26
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910234",
+    "player_id": "3934719",
+    "ok": 0,
+    "min": null,
+    "rank": 45
+   },
+   {
     "id": 45,
     "player": "Trey Murphy III",
     "game": "26DEC31BKNSAC",
@@ -13083,7 +13157,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 43,
@@ -13157,21 +13231,21 @@ window.DADOS = {
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    }
   ],
   "modelo": {
-   "n": 104,
+   "n": 105,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 46,
+   "abertos": 47,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.7,
-   "ev_avg": 36.6,
+   "odd_avg": 11.67,
+   "ev_avg": 36.4,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -13215,12 +13289,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 46,
+     "pendentes": 47,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.15,
-     "ev_avg": 26.9,
+     "odd_avg": 10.12,
+     "ev_avg": 26.5,
      "cum": -15.84
     }
    ],
@@ -13258,17 +13332,17 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 46,
+     "n": 47,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 46,
+     "pendentes": 47,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.15,
-     "ev_avg": 26.9
+     "odd_avg": 10.12,
+     "ev_avg": 26.5
     }
    ],
    "curva": [
@@ -14996,6 +15070,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 2.76,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "OG Anunoby",
+     "odd": 8.51,
+     "ev": 10.6,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.76,
      "pl": null
     }
    ],
