@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T08:01:40",
- "updated_label": "31 Dec 2026 · 08:01",
+ "updated": "2026-12-31T08:11:52",
+ "updated_label": "31 Dec 2026 · 08:11",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9150,11 +9150,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 38,
-   "stake": 19.0,
-   "ev_avg": 29.5,
-   "odd_avg": 10.72,
-   "ev_expected": 5.6,
+   "n": 40,
+   "stake": 20.0,
+   "ev_avg": 28.9,
+   "odd_avg": 10.61,
+   "ev_expected": 5.77,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9163,7 +9163,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 38,
+   "aguardando": 40,
    "data": "2026-12-31"
   },
   "games": [
@@ -9181,9 +9181,9 @@
     "home_color": "5a2d81",
     "tip": "",
     "date": "",
-    "n": 4,
-    "ev_avg": 40.4,
-    "odd_avg": 11.53,
+    "n": 6,
+    "ev_avg": 32.8,
+    "odd_avg": 10.48,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -10896,6 +10896,80 @@
     "rank": 21
    },
    {
+    "id": 39,
+    "player": "Julius Randle",
+    "game": "26DEC31BKNSAC",
+    "odd": 6.31,
+    "ev": 20.3,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2026-12-31T08:11",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.65,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 88,
+      "ticker": "KXNBAPTS-26DEC31BKNSAC-BKNJRANDLE30-15",
+      "player": "Julius Randle",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 88,
+      "ticker": "KXNBAREB-26DEC31BKNSAC-BKNJRANDLE30-4",
+      "player": "Julius Randle",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 88
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 64,
+      "ticker": "KXNBAAST-26DEC31BKNSAC-BKNJRANDLE30-4",
+      "player": "Julius Randle",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 26,
+      "ticker": "KXNBA3PT-26DEC31BKNSAC-BKNJRANDLE30-3",
+      "player": "Julius Randle",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 35
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910231",
+    "player_id": "3064514",
+    "ok": 0,
+    "min": null,
+    "rank": 22
+   },
+   {
     "id": 22,
     "player": "Karl-Anthony Towns",
     "game": "26DEC31NYKPHX",
@@ -10956,7 +11030,7 @@
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 23,
@@ -11030,7 +11104,7 @@
     "player_id": "5107173",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 10,
@@ -11104,7 +11178,7 @@
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 32,
@@ -11178,7 +11252,7 @@
     "player_id": "4278073",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 24,
@@ -11252,7 +11326,7 @@
     "player_id": "4397140",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 33,
@@ -11315,7 +11389,7 @@
     "player_id": "2530530",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 37,
@@ -11389,7 +11463,81 @@
     "player_id": "4222252",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
+   },
+   {
+    "id": 40,
+    "player": "Darius Acuff Jr.",
+    "game": "26DEC31BKNSAC",
+    "odd": 10.47,
+    "ev": 15.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T08:11",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.73,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "30+ pts",
+      "ask": 25,
+      "ticker": "KXNBAPTS-26DEC31BKNSAC-SACDACUFF5-30",
+      "player": "Darius Acuff Jr.",
+      "need": 30,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 40,
+      "ticker": "KXNBAREB-26DEC31BKNSAC-SACDACUFF5-4",
+      "player": "Darius Acuff Jr.",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 41
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 90,
+      "ticker": "KXNBAAST-26DEC31BKNSAC-SACDACUFF5-4",
+      "player": "Darius Acuff Jr.",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 87
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 76,
+      "ticker": "KXNBA3PT-26DEC31BKNSAC-SACDACUFF5-2",
+      "player": "Darius Acuff Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 80
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910231",
+    "player_id": "5142620",
+    "ok": 0,
+    "min": null,
+    "rank": 30
    },
    {
     "id": 25,
@@ -11463,7 +11611,7 @@
     "player_id": "4277847",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 31
    },
    {
     "id": 26,
@@ -11537,7 +11685,7 @@
     "player_id": "4066320",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 32
    },
    {
     "id": 38,
@@ -11611,7 +11759,7 @@
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 33
    },
    {
     "id": 34,
@@ -11674,7 +11822,7 @@
     "player_id": "4066383",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 34
    },
    {
     "id": 27,
@@ -11748,7 +11896,7 @@
     "player_id": "4702382",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 35
    },
    {
     "id": 8,
@@ -11822,7 +11970,7 @@
     "player_id": "4396971",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 36
    },
    {
     "id": 28,
@@ -11885,7 +12033,7 @@
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 37
    },
    {
     "id": 35,
@@ -11959,7 +12107,7 @@
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 38
    },
    {
     "id": 11,
@@ -12033,7 +12181,7 @@
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 39
    },
    {
     "id": 36,
@@ -12107,21 +12255,21 @@
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 40
    }
   ],
   "modelo": {
-   "n": 96,
+   "n": 98,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 38,
+   "abertos": 40,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 12.06,
-   "ev_avg": 38.5,
+   "odd_avg": 11.98,
+   "ev_avg": 38.1,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -12165,12 +12313,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 38,
+     "pendentes": 40,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.72,
-     "ev_avg": 29.5,
+     "odd_avg": 10.61,
+     "ev_avg": 28.9,
      "cum": -15.84
     }
    ],
@@ -12208,17 +12356,17 @@
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 38,
+     "n": 40,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 38,
+     "pendentes": 40,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.72,
-     "ev_avg": 29.5
+     "odd_avg": 10.61,
+     "ev_avg": 28.9
     }
    ],
    "curva": [
@@ -13866,6 +14014,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 2.62,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Julius Randle",
+     "odd": 6.31,
+     "ev": 20.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.65,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Darius Acuff Jr.",
+     "odd": 10.47,
+     "ev": 15.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.73,
      "pl": null
     }
    ],
