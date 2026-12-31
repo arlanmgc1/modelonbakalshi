@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-31T06:51:01",
- "updated_label": "31 Dec 2026 · 06:51",
+ "updated": "2026-12-31T07:01:34",
+ "updated_label": "31 Dec 2026 · 07:01",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -5261,11 +5261,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 7,
-   "stake": 3.5,
-   "ev_avg": 49.4,
-   "odd_avg": 10.63,
-   "ev_expected": 1.73,
+   "n": 8,
+   "stake": 4.0,
+   "ev_avg": 44.6,
+   "odd_avg": 10.59,
+   "ev_expected": 1.79,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -5274,7 +5274,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 7,
+   "aguardando": 8,
    "data": "2026-12-31"
   },
   "games": [
@@ -5292,9 +5292,9 @@ window.DADOS = {
     "home_color": "008ca8",
     "tip": "",
     "date": "",
-    "n": 7,
-    "ev_avg": 49.4,
-    "odd_avg": 10.63,
+    "n": 8,
+    "ev_avg": 44.6,
+    "odd_avg": 10.59,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -5802,20 +5802,94 @@ window.DADOS = {
     "ok": 0,
     "min": null,
     "rank": 7
+   },
+   {
+    "id": 8,
+    "player": "Naz Reid",
+    "game": "26DEC31SASCHA",
+    "odd": 10.28,
+    "ev": 11.4,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T07:01",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.64,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 37,
+      "ticker": "KXNBAPTS-26DEC31SASCHA-CHANREID0-20",
+      "player": "Naz Reid",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 39
+     },
+     {
+      "stat": "REB",
+      "line": "10+ reb",
+      "ask": 35,
+      "ticker": "KXNBAREB-26DEC31SASCHA-CHANREID0-10",
+      "player": "Naz Reid",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 37
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 73,
+      "ticker": "KXNBAAST-26DEC31SASCHA-CHANREID0-2",
+      "player": "Naz Reid",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 68,
+      "ticker": "KXNBA3PT-26DEC31SASCHA-CHANREID0-2",
+      "player": "Naz Reid",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 74
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910226",
+    "player_id": "4396971",
+    "ok": 0,
+    "min": null,
+    "rank": 8
    }
   ],
   "modelo": {
-   "n": 65,
+   "n": 66,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 7,
+   "abertos": 8,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 12.69,
-   "ev_avg": 45.0,
+   "odd_avg": 12.65,
+   "ev_avg": 44.4,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -5859,12 +5933,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 7,
+     "pendentes": 8,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.63,
-     "ev_avg": 49.4,
+     "odd_avg": 10.59,
+     "ev_avg": 44.6,
      "cum": -15.84
     }
    ],
@@ -5902,17 +5976,17 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 7,
+     "n": 8,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 7,
+     "pendentes": 8,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.63,
-     "ev_avg": 49.4
+     "odd_avg": 10.59,
+     "ev_avg": 44.6
     }
    ],
    "curva": [
@@ -7250,6 +7324,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 3.6,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Naz Reid",
+     "odd": 10.28,
+     "ev": 11.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.64,
      "pl": null
     }
    ],
