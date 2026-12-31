@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T11:02:07",
- "updated_label": "31 Dec 2026 · 11:02",
+ "updated": "2026-12-31T11:11:58",
+ "updated_label": "31 Dec 2026 · 11:11",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 68,
-  "stake": 34.0,
-  "ev_avg": 26.0,
-  "odd_avg": 9.75,
-  "ev_expected": 8.83,
+  "n": 69,
+  "stake": 34.5,
+  "ev_avg": 25.9,
+  "odd_avg": 10.0,
+  "ev_expected": 8.94,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 68,
+  "aguardando": 69,
   "data": "2026-12-31"
  },
  "games": [
@@ -64,9 +64,9 @@
    "home_color": "266092",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 25.6,
-   "odd_avg": 7.69,
+   "n": 9,
+   "ev_avg": 25.3,
+   "odd_avg": 9.83,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3689,6 +3689,76 @@
    "rank": 50
   },
   {
+   "id": 69,
+   "player": "Kris Dunn",
+   "game": "26DEC31DENMIN",
+   "odd": 26.96,
+   "ev": 22.6,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T11:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 12.98,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-26DEC31DENMIN-DENKDUNN8-5",
+     "player": "Kris Dunn",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 22,
+     "ticker": "KXNBAREB-26DEC31DENMIN-DENKDUNN8-6",
+     "player": "Kris Dunn",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 21,
+     "ticker": "KXNBAAST-26DEC31DENMIN-DENKDUNN8-6",
+     "player": "Kris Dunn",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 60,
+     "ticker": "KXNBA3PT-26DEC31DENMIN-DENKDUNN8-1",
+     "player": "Kris Dunn",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910230",
+   "player_id": "2991139",
+   "ok": 0,
+   "min": null,
+   "rank": 51
+  },
+  {
    "id": 45,
    "player": "Darius Garland",
    "game": "26DEC31LACCLE",
@@ -3756,7 +3826,7 @@
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 64,
@@ -3826,7 +3896,7 @@
    "player_id": "3155942",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 3,
@@ -3896,7 +3966,7 @@
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 8,
@@ -3956,7 +4026,7 @@
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 56,
@@ -4026,7 +4096,7 @@
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 57,
@@ -4096,7 +4166,7 @@
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 58,
@@ -4166,7 +4236,7 @@
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 60,
@@ -4236,7 +4306,7 @@
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 9,
@@ -4306,7 +4376,7 @@
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 61,
@@ -4376,7 +4446,7 @@
    "player_id": "4066328",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 46,
@@ -4446,7 +4516,7 @@
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 47,
@@ -4506,7 +4576,7 @@
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 65,
@@ -4576,7 +4646,7 @@
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 11,
@@ -4646,7 +4716,7 @@
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 48,
@@ -4716,7 +4786,7 @@
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 63,
@@ -4786,7 +4856,7 @@
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 24,
@@ -4856,7 +4926,7 @@
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 49,
@@ -4926,20 +4996,20 @@
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   }
  ],
  "nosso": {
-  "n": 247,
+  "n": 248,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 68,
+  "abertos": 69,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.96,
+  "odd_avg": 9.03,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -5000,12 +5070,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 68,
+    "pendentes": 69,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.75,
-    "ev_avg": 26.0,
+    "odd_avg": 10.0,
+    "ev_avg": 25.9,
     "cum": -2.24
    }
   ],
@@ -5058,17 +5128,17 @@
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 68,
+    "n": 69,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 68,
+    "pendentes": 69,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.75,
-    "ev_avg": 26.0
+    "odd_avg": 10.0,
+    "ev_avg": 25.9
    }
   ],
   "curva": [
@@ -9619,6 +9689,16 @@
     "unidade": 0.5,
     "pg": 2.94,
     "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Kris Dunn",
+    "odd": 26.96,
+    "ev": 22.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 12.98,
+    "pl": null
    }
   ]
  },
@@ -9630,11 +9710,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 47,
-   "stake": 23.5,
-   "ev_avg": 26.5,
-   "odd_avg": 10.12,
-   "ev_expected": 6.23,
+   "n": 49,
+   "stake": 24.5,
+   "ev_avg": 25.9,
+   "odd_avg": 10.21,
+   "ev_expected": 6.34,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9643,7 +9723,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 47,
+   "aguardando": 49,
    "data": "2026-12-31"
   },
   "games": [
@@ -9715,9 +9795,9 @@
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 22.2,
-    "odd_avg": 6.57,
+    "n": 7,
+    "ev_avg": 20.6,
+    "odd_avg": 7.58,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -9823,9 +9903,9 @@
     "home_color": "0c2340",
     "tip": "",
     "date": "",
-    "n": 8,
-    "ev_avg": 18.0,
-    "odd_avg": 9.12,
+    "n": 9,
+    "ev_avg": 17.2,
+    "odd_avg": 9.33,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12938,6 +13018,80 @@
     "rank": 43
    },
    {
+    "id": 48,
+    "player": "Quentin Grimes",
+    "game": "26DEC31LALNOP",
+    "odd": 13.65,
+    "ev": 11.1,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T11:11",
+    "resultado": null,
+    "motivo": null,
+    "pg": 6.33,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 64,
+      "ticker": "KXNBAPTS-26DEC31LALNOP-LALQGRIMES5-10",
+      "player": "Quentin Grimes",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 57
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 76,
+      "ticker": "KXNBAREB-26DEC31LALNOP-LALQGRIMES5-2",
+      "player": "Quentin Grimes",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 35,
+      "ticker": "KXNBAAST-26DEC31LALNOP-LALQGRIMES5-4",
+      "player": "Quentin Grimes",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 42
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 27,
+      "ticker": "KXNBA3PT-26DEC31LALNOP-LALQGRIMES5-3",
+      "player": "Quentin Grimes",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 32
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910232",
+    "player_id": "4397014",
+    "ok": 0,
+    "min": null,
+    "rank": 44
+   },
+   {
     "id": 42,
     "player": "Jarrett Allen",
     "game": "26DEC31LACCLE",
@@ -13009,7 +13163,7 @@
     "player_id": "4066328",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 47,
@@ -13083,7 +13237,81 @@
     "player_id": "3934719",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
+   },
+   {
+    "id": 49,
+    "player": "Kelly Oubre Jr.",
+    "game": "26DEC31ORLIND",
+    "odd": 11.01,
+    "ev": 10.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T11:11",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.0,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 74,
+      "ticker": "KXNBAPTS-26DEC31ORLIND-INDKOUBRE10-10",
+      "player": "Kelly Oubre Jr.",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 90,
+      "ticker": "KXNBAREB-26DEC31ORLIND-INDKOUBRE10-2",
+      "player": "Kelly Oubre Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 85
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 33,
+      "ticker": "KXNBAAST-26DEC31ORLIND-INDKOUBRE10-2",
+      "player": "Kelly Oubre Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 38
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 29,
+      "ticker": "KXNBASTL-26DEC31ORLIND-INDKOUBRE10-2",
+      "player": "Kelly Oubre Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 31
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910229",
+    "player_id": "3133603",
+    "ok": 0,
+    "min": null,
+    "rank": 47
    },
    {
     "id": 45,
@@ -13157,7 +13385,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 48
    },
    {
     "id": 43,
@@ -13231,21 +13459,21 @@
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 49
    }
   ],
   "modelo": {
-   "n": 105,
+   "n": 107,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 47,
+   "abertos": 49,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.67,
-   "ev_avg": 36.4,
+   "odd_avg": 11.69,
+   "ev_avg": 35.9,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -13289,12 +13517,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 47,
+     "pendentes": 49,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.12,
-     "ev_avg": 26.5,
+     "odd_avg": 10.21,
+     "ev_avg": 25.9,
      "cum": -15.84
     }
    ],
@@ -13332,17 +13560,17 @@
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 47,
+     "n": 49,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 47,
+     "pendentes": 49,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.12,
-     "ev_avg": 26.5
+     "odd_avg": 10.21,
+     "ev_avg": 25.9
     }
    ],
    "curva": [
@@ -15080,6 +15308,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 3.76,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Quentin Grimes",
+     "odd": 13.65,
+     "ev": 11.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 6.33,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Kelly Oubre Jr.",
+     "odd": 11.01,
+     "ev": 10.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.0,
      "pl": null
     }
    ],
