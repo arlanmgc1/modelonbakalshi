@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T12:41:50",
- "updated_label": "31 Dec 2026 · 12:41",
+ "updated": "2026-12-31T12:51:48",
+ "updated_label": "31 Dec 2026 · 12:51",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 70,
-  "stake": 35.0,
+  "n": 71,
+  "stake": 35.5,
   "ev_avg": 25.8,
-  "odd_avg": 10.09,
-  "ev_expected": 9.04,
+  "odd_avg": 10.0,
+  "ev_expected": 9.15,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 70,
+  "aguardando": 71,
   "data": "2026-12-31"
  },
  "games": [
@@ -91,9 +91,9 @@ window.DADOS = {
    "home_color": "860038",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 23.5,
-   "odd_avg": 11.33,
+   "n": 7,
+   "ev_avg": 23.1,
+   "odd_avg": 10.26,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4519,6 +4519,76 @@ window.DADOS = {
    "rank": 62
   },
   {
+   "id": 71,
+   "player": "Evan Mobley",
+   "game": "26DEC31LACCLE",
+   "odd": 3.82,
+   "ev": 20.5,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2026-12-31T12:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.41,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 66,
+     "ticker": "KXNBAPTS-26DEC31LACCLE-CLEEMOBLEY4-15",
+     "player": "Evan Mobley",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-26DEC31LACCLE-CLEEMOBLEY4-8",
+     "player": "Evan Mobley",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 84,
+     "ticker": "KXNBAAST-26DEC31LACCLE-CLEEMOBLEY4-2",
+     "player": "Evan Mobley",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "1+ blk",
+     "ask": 62,
+     "ticker": "KXNBABLK-26DEC31LACCLE-CLEEMOBLEY4-1",
+     "player": "Evan Mobley",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910228",
+   "player_id": "4432158",
+   "ok": 0,
+   "min": null,
+   "rank": 63
+  },
+  {
    "id": 47,
    "player": "OG Anunoby",
    "game": "26DEC31NYKPHX",
@@ -4576,7 +4646,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 65,
@@ -4646,7 +4716,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 70,
@@ -4716,7 +4786,7 @@ window.DADOS = {
    "player_id": "4997526",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 11,
@@ -4786,7 +4856,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 48,
@@ -4856,7 +4926,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 63,
@@ -4926,7 +4996,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 24,
@@ -4996,7 +5066,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 49,
@@ -5066,20 +5136,20 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   }
  ],
  "nosso": {
-  "n": 249,
+  "n": 250,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 70,
+  "abertos": 71,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 9.06,
+  "odd_avg": 9.04,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -5140,11 +5210,11 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 70,
+    "pendentes": 71,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.09,
+    "odd_avg": 10.0,
     "ev_avg": 25.8,
     "cum": -2.24
    }
@@ -5198,16 +5268,16 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 70,
+    "n": 71,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 70,
+    "pendentes": 71,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.09,
+    "odd_avg": 10.0,
     "ev_avg": 25.8
    }
   ],
@@ -9778,6 +9848,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 7.68,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Evan Mobley",
+    "odd": 3.82,
+    "ev": 20.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.41,
     "pl": null
    }
   ]
