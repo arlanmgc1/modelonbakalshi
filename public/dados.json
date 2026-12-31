@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T15:51:28",
- "updated_label": "31 Dec 2026 · 15:51",
+ "updated": "2026-12-31T16:01:42",
+ "updated_label": "31 Dec 2026 · 16:01",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -258,11 +258,11 @@
    "odd_avg": 7.93,
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "period": 2,
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226"
   }
@@ -640,8 +640,8 @@
      "ticker": "KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-15",
      "player": "Stephon Castle",
      "need": 15,
-     "got": 13,
-     "met": false
+     "got": 16,
+     "met": true
     },
     {
      "stat": "REB",
@@ -650,7 +650,7 @@
      "ticker": "KXNBAREB-26DEC31SASCHA-SASSCASTLE5-4",
      "player": "Stephon Castle",
      "need": 4,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -660,8 +660,8 @@
      "ticker": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-6",
      "player": "Stephon Castle",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 6,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -677,15 +677,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "4845367",
-   "ok": 0,
-   "min": "13",
+   "ok": 2,
+   "min": "15",
    "rank": 6
   },
   {
@@ -947,15 +947,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "6440",
    "ok": 0,
-   "min": "5",
+   "min": "6",
    "rank": 10
   },
   {
@@ -1070,22 +1070,22 @@
      "ticker": "KXNBAAST-26DEC31SASCHA-CHADSCHRODERPG-4",
      "player": "Dennis Schröder",
      "need": 4,
-     "got": 0,
+     "got": 2,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "3032979",
    "ok": 0,
-   "min": "10",
+   "min": "13",
    "rank": 12
   },
   {
@@ -1147,15 +1147,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "4395630",
    "ok": 1,
-   "min": "8",
+   "min": "9",
    "rank": 13
   },
   {
@@ -2140,7 +2140,7 @@
      "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-25",
      "player": "Victor Wembanyama",
      "need": 25,
-     "got": 14,
+     "got": 16,
      "met": false
     },
     {
@@ -2177,15 +2177,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "5104157",
    "ok": 0,
-   "min": "11",
+   "min": "14",
    "rank": 28
   },
   {
@@ -2367,15 +2367,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "4396971",
    "ok": 1,
-   "min": "13",
+   "min": "15",
    "rank": 31
   },
   {
@@ -3850,7 +3850,7 @@
      "ticker": "KXNBAPTS-26DEC31SASCHA-CHAGALLEN8-20",
      "player": "Grayson Allen",
      "need": 20,
-     "got": 8,
+     "got": 11,
      "met": false
     },
     {
@@ -3870,7 +3870,7 @@
      "ticker": "KXNBAAST-26DEC31SASCHA-CHAGALLEN8-4",
      "player": "Grayson Allen",
      "need": 4,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -3880,22 +3880,22 @@
      "ticker": "KXNBA3PT-26DEC31SASCHA-CHAGALLEN8-2",
      "player": "Grayson Allen",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "3135045",
-   "ok": 0,
-   "min": "8",
+   "ok": 1,
+   "min": "12",
    "rank": 53
   },
   {
@@ -3957,10 +3957,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "4433287",
@@ -4237,15 +4237,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:43",
+   "clock": "5:12",
    "score": [
-    "34",
-    "37"
+    "42",
+    "47"
    ],
    "espn_event": "401910226",
    "player_id": "5037871",
    "ok": 0,
-   "min": "9",
+   "min": "10",
    "rank": 58
   },
   {
@@ -10522,11 +10522,11 @@
     "odd_avg": 10.59,
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "period": 2,
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226"
    }
@@ -10669,15 +10669,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "6440",
     "ok": 0,
-    "min": "5",
+    "min": "6",
     "rank": 2
    },
    {
@@ -10850,7 +10850,7 @@
       "ticker": "KXNBAPTS-26DEC31SASCHA-SASVWEMBANYAMA1-35",
       "player": "Victor Wembanyama",
       "need": 35,
-      "got": 14,
+      "got": 16,
       "met": false,
       "pm": 35
      },
@@ -10891,15 +10891,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "5104157",
     "ok": 1,
-    "min": "11",
+    "min": "14",
     "rank": 5
    },
    {
@@ -11146,7 +11146,7 @@
       "ticker": "KXNBAPTS-26DEC31SASCHA-CHAGALLEN8-20",
       "player": "Grayson Allen",
       "need": 20,
-      "got": 8,
+      "got": 11,
       "met": false,
       "pm": 28
      },
@@ -11168,8 +11168,8 @@
       "ticker": "KXNBAAST-26DEC31SASCHA-CHAGALLEN8-2",
       "player": "Grayson Allen",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 78
      },
      {
@@ -11179,7 +11179,7 @@
       "ticker": "KXNBA3PT-26DEC31SASCHA-CHAGALLEN8-4",
       "player": "Grayson Allen",
       "need": 4,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 35
      }
@@ -11187,15 +11187,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "3135045",
-    "ok": 0,
-    "min": "8",
+    "ok": 1,
+    "min": "12",
     "rank": 9
    },
    {
@@ -11294,7 +11294,7 @@
       "ticker": "KXNBAPTS-26DEC31SASCHA-CHAMDIABATE14-5",
       "player": "Moussa Diabaté",
       "need": 5,
-      "got": 6,
+      "got": 8,
       "met": true,
       "pm": 82
      },
@@ -11324,15 +11324,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "4433249",
     "ok": 2,
-    "min": "11",
+    "min": "14",
     "rank": 11
    },
    {
@@ -11527,8 +11527,8 @@
       "ticker": "KXNBAAST-26DEC31SASCHA-SASJCHAMPAGNIE30-2",
       "player": "Julian Champagnie",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 57
      },
      {
@@ -11546,15 +11546,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "4592479",
-    "ok": 0,
-    "min": "13",
+    "ok": 1,
+    "min": "16",
     "rank": 14
    },
    {
@@ -11579,8 +11579,8 @@
       "ticker": "KXNBAPTS-26DEC31SASCHA-SASSCASTLE5-15",
       "player": "Stephon Castle",
       "need": 15,
-      "got": 13,
-      "met": false,
+      "got": 16,
+      "met": true,
       "pm": 67
      },
      {
@@ -11590,7 +11590,7 @@
       "ticker": "KXNBAREB-26DEC31SASCHA-SASSCASTLE5-6",
       "player": "Stephon Castle",
       "need": 6,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 40
      },
@@ -11601,8 +11601,8 @@
       "ticker": "KXNBAAST-26DEC31SASCHA-SASSCASTLE5-6",
       "player": "Stephon Castle",
       "need": 6,
-      "got": 5,
-      "met": false,
+      "got": 6,
+      "met": true,
       "pm": 58
      },
      {
@@ -11620,15 +11620,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "4845367",
-    "ok": 0,
-    "min": "13",
+    "ok": 2,
+    "min": "15",
     "rank": 15
    },
    {
@@ -11683,15 +11683,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "4395630",
     "ok": 1,
-    "min": "8",
+    "min": "9",
     "rank": 16
    },
    {
@@ -13826,15 +13826,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:43",
+    "clock": "5:12",
     "score": [
-     "34",
-     "37"
+     "42",
+     "47"
     ],
     "espn_event": "401910226",
     "player_id": "4396971",
     "ok": 1,
-    "min": "13",
+    "min": "15",
     "rank": 46
    },
    {
