@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-31T09:02:49",
- "updated_label": "31 Dec 2026 · 09:02",
+ "updated": "2026-12-31T09:12:52",
+ "updated_label": "31 Dec 2026 · 09:12",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9310,11 +9310,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 42,
-   "stake": 21.0,
-   "ev_avg": 28.0,
+   "n": 43,
+   "stake": 21.5,
+   "ev_avg": 27.6,
    "odd_avg": 10.41,
-   "ev_expected": 5.89,
+   "ev_expected": 5.94,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9323,7 +9323,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 42,
+   "aguardando": 43,
    "data": "2026-12-31"
   },
   "games": [
@@ -9503,9 +9503,9 @@ window.DADOS = {
     "home_color": "0c2340",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 18.0,
-    "odd_avg": 9.33,
+    "n": 7,
+    "ev_avg": 16.8,
+    "odd_avg": 9.49,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12553,20 +12553,94 @@ window.DADOS = {
     "ok": 0,
     "min": null,
     "rank": 42
+   },
+   {
+    "id": 43,
+    "player": "Andrew Nembhard",
+    "game": "26DEC31ORLIND",
+    "odd": 10.47,
+    "ev": 10.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2026-12-31T09:12",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.74,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 70,
+      "ticker": "KXNBAPTS-26DEC31ORLIND-INDANEMBHARD2-10",
+      "player": "Andrew Nembhard",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 70
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 76,
+      "ticker": "KXNBAREB-26DEC31ORLIND-INDANEMBHARD2-2",
+      "player": "Andrew Nembhard",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 75
+     },
+     {
+      "stat": "AST",
+      "line": "8+ ast",
+      "ask": 51,
+      "ticker": "KXNBAAST-26DEC31ORLIND-INDANEMBHARD2-8",
+      "player": "Andrew Nembhard",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 50
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 24,
+      "ticker": "KXNBA3PT-26DEC31ORLIND-INDANEMBHARD2-3",
+      "player": "Andrew Nembhard",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 28
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910229",
+    "player_id": "4395712",
+    "ok": 0,
+    "min": null,
+    "rank": 43
    }
   ],
   "modelo": {
-   "n": 100,
+   "n": 101,
    "liquidados": 58,
    "greens": 4,
    "reds": 53,
    "voids": 1,
-   "abertos": 42,
+   "abertos": 43,
    "stake": 28.5,
    "lucro": -15.84,
    "roi": -55.6,
-   "odd_avg": 11.87,
-   "ev_avg": 37.5,
+   "odd_avg": 11.86,
+   "ev_avg": 37.3,
    "desde": "2026-12-29",
    "ate": "2026-12-31",
    "hist": [
@@ -12610,12 +12684,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 42,
+     "pendentes": 43,
      "stake": 0,
      "lucro": 0,
      "roi": null,
      "odd_avg": 10.41,
-     "ev_avg": 28.0,
+     "ev_avg": 27.6,
      "cum": -15.84
     }
    ],
@@ -12653,17 +12727,17 @@ window.DADOS = {
     {
      "date": "2026-12-31",
      "datebr": "31/12",
-     "n": 42,
+     "n": 43,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 42,
+     "pendentes": 43,
      "stake": 0,
      "lucro": 0,
      "roi": null,
      "odd_avg": 10.41,
-     "ev_avg": 28.0
+     "ev_avg": 27.6
     }
    ],
    "curva": [
@@ -14351,6 +14425,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 4.05,
+     "pl": null
+    },
+    {
+     "data": "2026-12-31",
+     "player": "Andrew Nembhard",
+     "odd": 10.47,
+     "ev": 10.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.74,
      "pl": null
     }
    ],
