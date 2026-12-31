@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T08:11:52",
- "updated_label": "31 Dec 2026 · 08:11",
+ "updated": "2026-12-31T08:21:48",
+ "updated_label": "31 Dec 2026 · 08:21",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 62,
-  "stake": 31.0,
-  "ev_avg": 26.1,
-  "odd_avg": 9.63,
-  "ev_expected": 8.08,
+  "n": 63,
+  "stake": 31.5,
+  "ev_avg": 26.0,
+  "odd_avg": 9.57,
+  "ev_expected": 8.19,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 62,
+  "aguardando": 63,
   "data": "2026-12-31"
  },
  "games": [
@@ -64,9 +64,9 @@
    "home_color": "266092",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 25.3,
-   "odd_avg": 8.17,
+   "n": 7,
+   "ev_avg": 24.5,
+   "odd_avg": 7.8,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4369,6 +4369,76 @@
    "rank": 60
   },
   {
+   "id": 63,
+   "player": "Jamal Murray",
+   "game": "26DEC31DENMIN",
+   "odd": 5.58,
+   "ev": 20.1,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2026-12-31T08:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.29,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 79,
+     "ticker": "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-20",
+     "player": "Jamal Murray",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 31,
+     "ticker": "KXNBAREB-26DEC31DENMIN-DENJMURRAY27-6",
+     "player": "Jamal Murray",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 81,
+     "ticker": "KXNBAAST-26DEC31DENMIN-DENJMURRAY27-4",
+     "player": "Jamal Murray",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 72,
+     "ticker": "KXNBASTL-26DEC31DENMIN-DENJMURRAY27-1",
+     "player": "Jamal Murray",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910230",
+   "player_id": "3936299",
+   "ok": 0,
+   "min": null,
+   "rank": 61
+  },
+  {
    "id": 24,
    "player": "Ayo Dosunmu",
    "game": "26DEC31DENMIN",
@@ -4436,7 +4506,7 @@
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 49,
@@ -4506,20 +4576,20 @@
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   }
  ],
  "nosso": {
-  "n": 241,
+  "n": 242,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 62,
+  "abertos": 63,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.91,
+  "odd_avg": 8.9,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
@@ -4580,12 +4650,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 62,
+    "pendentes": 63,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.63,
-    "ev_avg": 26.1,
+    "odd_avg": 9.57,
+    "ev_avg": 26.0,
     "cum": -2.24
    }
   ],
@@ -4638,17 +4708,17 @@
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 62,
+    "n": 63,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 62,
+    "pendentes": 63,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.63,
-    "ev_avg": 26.1
+    "odd_avg": 9.57,
+    "ev_avg": 26.0
    }
   ],
   "curva": [
@@ -9138,6 +9208,16 @@
     "res": null,
     "unidade": 0.5,
     "pg": 1.97,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Jamal Murray",
+    "odd": 5.58,
+    "ev": 20.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.29,
     "pl": null
    }
   ]
