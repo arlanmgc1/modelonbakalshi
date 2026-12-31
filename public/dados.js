@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2026-12-31T09:33:03",
- "updated_label": "31 Dec 2026 · 09:33",
+ "updated": "2026-12-31T09:42:15",
+ "updated_label": "31 Dec 2026 · 09:42",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 66,
-  "stake": 33.0,
+  "n": 67,
+  "stake": 33.5,
   "ev_avg": 25.9,
-  "odd_avg": 9.71,
-  "ev_expected": 8.54,
+  "odd_avg": 9.79,
+  "ev_expected": 8.66,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 66,
+  "aguardando": 67,
   "data": "2026-12-31"
  },
  "games": [
@@ -145,9 +145,9 @@ window.DADOS = {
    "home_color": "007ac1",
    "tip": "",
    "date": "",
-   "n": 9,
-   "ev_avg": 26.0,
-   "odd_avg": 9.92,
+   "n": 10,
+   "ev_avg": 25.9,
+   "odd_avg": 10.42,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2309,6 +2309,76 @@ window.DADOS = {
    "rank": 30
   },
   {
+   "id": 67,
+   "player": "Pelle Larsson",
+   "game": "26DEC31MIAOKC",
+   "odd": 14.97,
+   "ev": 24.9,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2026-12-31T09:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.99,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 21,
+     "ticker": "KXNBAPTS-26DEC31MIAOKC-MIAPLARSSON9-15",
+     "player": "Pelle Larsson",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 40,
+     "ticker": "KXNBAREB-26DEC31MIAOKC-MIAPLARSSON9-4",
+     "player": "Pelle Larsson",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 71,
+     "ticker": "KXNBAAST-26DEC31MIAOKC-MIAPLARSSON9-2",
+     "player": "Pelle Larsson",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-26DEC31MIAOKC-MIAPLARSSON9-1",
+     "player": "Pelle Larsson",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910233",
+   "player_id": "4601025",
+   "ok": 0,
+   "min": null,
+   "rank": 31
+  },
+  {
    "id": 38,
    "player": "T.J. McConnell",
    "game": "26DEC31ORLIND",
@@ -2366,7 +2436,7 @@ window.DADOS = {
    "player_id": "2530530",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 59,
@@ -2436,7 +2506,7 @@ window.DADOS = {
    "player_id": "4222252",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 22,
@@ -2506,7 +2576,7 @@ window.DADOS = {
    "player_id": "3907497",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 39,
@@ -2576,7 +2646,7 @@ window.DADOS = {
    "player_id": "3908809",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 40,
@@ -2646,7 +2716,7 @@ window.DADOS = {
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 23,
@@ -2716,7 +2786,7 @@ window.DADOS = {
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 41,
@@ -2786,7 +2856,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 62,
@@ -2846,7 +2916,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 14,
@@ -2916,7 +2986,7 @@ window.DADOS = {
    "player_id": "4397475",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 53,
@@ -2986,7 +3056,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 54,
@@ -3056,7 +3126,7 @@ window.DADOS = {
    "player_id": "4683778",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 42,
@@ -3126,7 +3196,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 43,
@@ -3196,7 +3266,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 44,
@@ -3266,7 +3336,7 @@ window.DADOS = {
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 6,
@@ -3336,7 +3406,7 @@ window.DADOS = {
    "player_id": "5149077",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 55,
@@ -3406,7 +3476,7 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 7,
@@ -3476,7 +3546,7 @@ window.DADOS = {
    "player_id": "3135045",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 10,
@@ -3546,7 +3616,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 45,
@@ -3616,7 +3686,7 @@ window.DADOS = {
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 64,
@@ -3686,7 +3756,7 @@ window.DADOS = {
    "player_id": "3155942",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 3,
@@ -3756,7 +3826,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 8,
@@ -3816,7 +3886,7 @@ window.DADOS = {
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 56,
@@ -3886,7 +3956,7 @@ window.DADOS = {
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 57,
@@ -3956,7 +4026,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 58,
@@ -4026,7 +4096,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 60,
@@ -4096,7 +4166,7 @@ window.DADOS = {
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 9,
@@ -4166,7 +4236,7 @@ window.DADOS = {
    "player_id": "5105623",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 61,
@@ -4236,7 +4306,7 @@ window.DADOS = {
    "player_id": "4066328",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 46,
@@ -4306,7 +4376,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 47,
@@ -4366,7 +4436,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 65,
@@ -4436,7 +4506,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 11,
@@ -4506,7 +4576,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 48,
@@ -4576,7 +4646,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 63,
@@ -4646,7 +4716,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 24,
@@ -4716,7 +4786,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 49,
@@ -4786,21 +4856,21 @@ window.DADOS = {
    "player_id": "4712849",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   }
  ],
  "nosso": {
-  "n": 245,
+  "n": 246,
   "liquidados": 179,
   "greens": 28,
   "reds": 145,
   "voids": 6,
-  "abertos": 66,
+  "abertos": 67,
   "stake": 86.02,
   "lucro": -2.24,
   "roi": -2.6,
-  "odd_avg": 8.94,
-  "ev_avg": 26.8,
+  "odd_avg": 8.97,
+  "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2026-12-31",
   "hist": [
@@ -4860,11 +4930,11 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 66,
+    "pendentes": 67,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.71,
+    "odd_avg": 9.79,
     "ev_avg": 25.9,
     "cum": -2.24
    }
@@ -4918,16 +4988,16 @@ window.DADOS = {
    {
     "date": "2026-12-31",
     "datebr": "31/12",
-    "n": 66,
+    "n": 67,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 66,
+    "pendentes": 67,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.71,
+    "odd_avg": 9.79,
     "ev_avg": 25.9
    }
   ],
@@ -9458,6 +9528,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 4.64,
+    "pl": null
+   },
+   {
+    "data": "2026-12-31",
+    "player": "Pelle Larsson",
+    "odd": 14.97,
+    "ev": 24.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.99,
     "pl": null
    }
   ]
