@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2026-12-31T19:31:13",
- "updated_label": "31 Dec 2026 · 19:31",
+ "updated": "2026-12-31T19:40:58",
+ "updated_label": "31 Dec 2026 · 19:40",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -69,11 +69,11 @@ window.DADOS = {
    "odd_avg": 10.49,
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "period": 3,
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230"
   },
@@ -1017,10 +1017,10 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "4432181",
@@ -1460,7 +1460,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-DENCJOHNSON23-10",
      "player": "Cameron Johnson",
      "need": 10,
-     "got": 13,
+     "got": 18,
      "met": true
     },
     {
@@ -1480,7 +1480,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-DENCJOHNSON23-2",
      "player": "Cameron Johnson",
      "need": 2,
-     "got": 3,
+     "got": 4,
      "met": true
     },
     {
@@ -1490,22 +1490,22 @@ window.DADOS = {
      "ticker": "KXNBA3PT-26DEC31DENMIN-DENCJOHNSON23-2",
      "player": "Cameron Johnson",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "3138196",
    "ok": 3,
-   "min": "18",
+   "min": "22",
    "rank": 18
   },
   {
@@ -1777,15 +1777,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "3032976",
    "ok": 1,
-   "min": "22",
+   "min": "26",
    "rank": 22
   },
   {
@@ -2070,8 +2070,8 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-MINLBALL1-15",
      "player": "LaMelo Ball",
      "need": 15,
-     "got": 14,
-     "met": false
+     "got": 16,
+     "met": true
     },
     {
      "stat": "REB",
@@ -2090,7 +2090,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-MINLBALL1-10",
      "player": "LaMelo Ball",
      "need": 10,
-     "got": 2,
+     "got": 3,
      "met": false
     },
     {
@@ -2107,15 +2107,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "4432816",
-   "ok": 0,
-   "min": "16",
+   "ok": 1,
+   "min": "21",
    "rank": 27
   },
   {
@@ -2680,7 +2680,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-MINCWILLIAMS5-5",
      "player": "Cody Williams",
      "need": 5,
-     "got": 9,
+     "got": 12,
      "met": true
     },
     {
@@ -2700,8 +2700,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-MINCWILLIAMS5-2",
      "player": "Cody Williams",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -2710,22 +2710,22 @@ window.DADOS = {
      "ticker": "KXNBA3PT-26DEC31DENMIN-MINCWILLIAMS5-2",
      "player": "Cody Williams",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     }
    ],
-   "sit": "VIVO",
+   "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "4895758",
-   "ok": 2,
-   "min": "18",
+   "ok": 4,
+   "min": "21",
    "rank": 36
   },
   {
@@ -3100,7 +3100,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-DENCBRAUN0-4",
      "player": "Christian Braun",
      "need": 4,
-     "got": 2,
+     "got": 3,
      "met": false
     },
     {
@@ -3127,15 +3127,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "4431767",
    "ok": 0,
-   "min": "21",
+   "min": "25",
    "rank": 42
   },
   {
@@ -3160,7 +3160,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-DENNJOKIC15-30",
      "player": "Nikola Jokić",
      "need": 30,
-     "got": 7,
+     "got": 9,
      "met": false
     },
     {
@@ -3170,7 +3170,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-DENNJOKIC15-10",
      "player": "Nikola Jokić",
      "need": 10,
-     "got": 4,
+     "got": 5,
      "met": false
     },
     {
@@ -3197,15 +3197,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "3112335",
    "ok": 0,
-   "min": "20",
+   "min": "24",
    "rank": 43
   },
   {
@@ -4237,15 +4237,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "2991139",
    "ok": 0,
-   "min": "18",
+   "min": "22",
    "rank": 58
   },
   {
@@ -5650,8 +5650,8 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-20",
      "player": "Jamal Murray",
      "need": 20,
-     "got": 18,
-     "met": false
+     "got": 26,
+     "met": true
     },
     {
      "stat": "REB",
@@ -5660,7 +5660,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-DENJMURRAY27-6",
      "player": "Jamal Murray",
      "need": 6,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -5670,8 +5670,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31DENMIN-DENJMURRAY27-4",
      "player": "Jamal Murray",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 5,
+     "met": true
     },
     {
      "stat": "STL",
@@ -5687,15 +5687,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "3936299",
-   "ok": 0,
-   "min": "20",
+   "ok": 2,
+   "min": "23",
    "rank": 79
   },
   {
@@ -5720,8 +5720,8 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31DENMIN-MINADOSUNMU13-15",
      "player": "Ayo Dosunmu",
      "need": 15,
-     "got": 11,
-     "met": false
+     "got": 15,
+     "met": true
     },
     {
      "stat": "REB",
@@ -5730,7 +5730,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31DENMIN-MINADOSUNMU13-4",
      "player": "Ayo Dosunmu",
      "need": 4,
-     "got": 4,
+     "got": 7,
      "met": true
     },
     {
@@ -5757,15 +5757,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:46",
+   "clock": "5:29",
    "score": [
-    "59",
-    "58"
+    "74",
+    "69"
    ],
    "espn_event": "401910230",
    "player_id": "4397002",
-   "ok": 1,
-   "min": "17",
+   "ok": 2,
+   "min": "21",
    "rank": 80
   },
   {
@@ -11141,11 +11141,11 @@ window.DADOS = {
     "odd_avg": 12.26,
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:46",
+    "clock": "5:29",
     "period": 3,
     "score": [
-     "59",
-     "58"
+     "74",
+     "69"
     ],
     "espn_event": "401910230"
    },
@@ -13738,7 +13738,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31DENMIN-DENJMURRAY27-30",
       "player": "Jamal Murray",
       "need": 30,
-      "got": 18,
+      "got": 26,
       "met": false,
       "pm": 37
      },
@@ -13749,7 +13749,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31DENMIN-DENJMURRAY27-4",
       "player": "Jamal Murray",
       "need": 4,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 55
      },
@@ -13760,8 +13760,8 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31DENMIN-DENJMURRAY27-4",
       "player": "Jamal Murray",
       "need": 4,
-      "got": 3,
-      "met": false,
+      "got": 5,
+      "met": true,
       "pm": 69
      },
      {
@@ -13771,7 +13771,7 @@ window.DADOS = {
       "ticker": "KXNBA3PT-26DEC31DENMIN-DENJMURRAY27-5",
       "player": "Jamal Murray",
       "need": 5,
-      "got": 1,
+      "got": 3,
       "met": false,
       "pm": 29
      }
@@ -13779,15 +13779,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:46",
+    "clock": "5:29",
     "score": [
-     "59",
-     "58"
+     "74",
+     "69"
     ],
     "espn_event": "401910230",
     "player_id": "3936299",
-    "ok": 0,
-    "min": "20",
+    "ok": 1,
+    "min": "23",
     "rank": 34
    },
    {
@@ -15555,7 +15555,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31DENMIN-DENCBRAUN0-4",
       "player": "Christian Braun",
       "need": 4,
-      "got": 2,
+      "got": 3,
       "met": false,
       "pm": 62
      },
@@ -15585,15 +15585,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:46",
+    "clock": "5:29",
     "score": [
-     "59",
-     "58"
+     "74",
+     "69"
     ],
     "espn_event": "401910230",
     "player_id": "4431767",
     "ok": 1,
-    "min": "21",
+    "min": "25",
     "rank": 59
    },
    {
