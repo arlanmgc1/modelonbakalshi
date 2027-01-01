@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T03:41:12",
- "updated_label": "01 Jan 2027 · 03:41",
+ "updated": "2027-01-01T03:50:53",
+ "updated_label": "01 Jan 2027 · 03:50",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -7146,11 +7146,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 5,
-   "stake": 2.5,
-   "ev_avg": 30.4,
-   "odd_avg": 12.5,
-   "ev_expected": 0.76,
+   "n": 6,
+   "stake": 3.0,
+   "ev_avg": 27.0,
+   "odd_avg": 11.99,
+   "ev_expected": 0.81,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -7159,7 +7159,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 5,
+   "aguardando": 6,
    "data": "2027-01-01"
   },
   "games": [
@@ -7177,9 +7177,9 @@
     "home_color": "4e008e",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 11.7,
-    "odd_avg": 18.76,
+    "n": 3,
+    "ev_avg": 11.2,
+    "odd_avg": 15.66,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -7577,20 +7577,94 @@
     "ok": 0,
     "min": null,
     "rank": 5
+   },
+   {
+    "id": 6,
+    "player": "Jaren Jackson Jr.",
+    "game": "27JAN01BOSUTA",
+    "odd": 9.47,
+    "ev": 10.1,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T03:50",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.23,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 36,
+      "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAJJACKSON20-15",
+      "player": "Jaren Jackson Jr.",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 39
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 62,
+      "ticker": "KXNBAREB-27JAN01BOSUTA-UTAJJACKSON20-4",
+      "player": "Jaren Jackson Jr.",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 56
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 49,
+      "ticker": "KXNBAAST-27JAN01BOSUTA-UTAJJACKSON20-2",
+      "player": "Jaren Jackson Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 50
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 63,
+      "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAJJACKSON20-1",
+      "player": "Jaren Jackson Jr.",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 72
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910240",
+    "player_id": "4277961",
+    "ok": 0,
+    "min": null,
+    "rank": 6
    }
   ],
   "modelo": {
-   "n": 128,
+   "n": 129,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 5,
+   "abertos": 6,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.73,
-   "ev_avg": 34.5,
+   "odd_avg": 11.72,
+   "ev_avg": 34.3,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -7650,12 +7724,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 5,
+     "pendentes": 6,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.49,
-     "ev_avg": 30.4,
+     "odd_avg": 11.99,
+     "ev_avg": 27.0,
      "cum": -33.41
     }
    ],
@@ -7708,17 +7782,17 @@
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 5,
+     "n": 6,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 5,
+     "pendentes": 6,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.49,
-     "ev_avg": 30.4
+     "odd_avg": 11.99,
+     "ev_avg": 27.0
     }
    ],
    "curva": [
@@ -10418,6 +10492,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 8.59,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Jaren Jackson Jr.",
+     "odd": 9.47,
+     "ev": 10.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.23,
      "pl": null
     }
    ],
