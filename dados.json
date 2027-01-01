@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T14:11:25",
- "updated_label": "01 Jan 2027 · 14:11",
+ "updated": "2027-01-01T14:21:01",
+ "updated_label": "01 Jan 2027 · 14:21",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 51,
-  "stake": 25.5,
-  "ev_avg": 26.9,
-  "odd_avg": 8.07,
-  "ev_expected": 6.85,
+  "n": 52,
+  "stake": 26.0,
+  "ev_avg": 26.7,
+  "odd_avg": 8.1,
+  "ev_expected": 6.95,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 51,
+  "aguardando": 52,
   "data": "2027-01-01"
  },
  "games": [
@@ -91,9 +91,9 @@
    "home_color": "d91244",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 25.2,
-   "odd_avg": 8.59,
+   "n": 7,
+   "ev_avg": 24.6,
+   "odd_avg": 8.74,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3578,6 +3578,76 @@
    "rank": 49
   },
   {
+   "id": 52,
+   "player": "Ja'Kobe Walter",
+   "game": "27JAN01LACTOR",
+   "odd": 9.63,
+   "ev": 20.4,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T14:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.31,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 67,
+     "ticker": "KXNBAPTS-27JAN01LACTOR-TORJWALTER14-10",
+     "player": "Ja'Kobe Walter",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 55,
+     "ticker": "KXNBAREB-27JAN01LACTOR-TORJWALTER14-4",
+     "player": "Ja'Kobe Walter",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 60,
+     "ticker": "KXNBAAST-27JAN01LACTOR-TORJWALTER14-2",
+     "player": "Ja'Kobe Walter",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 31,
+     "ticker": "KXNBASTL-27JAN01LACTOR-TORJWALTER14-2",
+     "player": "Ja'Kobe Walter",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910237",
+   "player_id": "4684272",
+   "ok": 0,
+   "min": null,
+   "rank": 50
+  },
+  {
    "id": 44,
    "player": "Tyrese Maxey",
    "game": "27JAN01PHIMIL",
@@ -3645,7 +3715,7 @@
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 6,
@@ -3715,16 +3785,16 @@
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   }
  ],
  "nosso": {
-  "n": 316,
+  "n": 317,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 51,
+  "abertos": 52,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
@@ -3805,12 +3875,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 51,
+    "pendentes": 52,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 8.07,
-    "ev_avg": 26.9,
+    "odd_avg": 8.1,
+    "ev_avg": 26.7,
     "cum": -14.37
    }
   ],
@@ -3878,17 +3948,17 @@
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 51,
+    "n": 52,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 51,
+    "pendentes": 52,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 8.07,
-    "ev_avg": 26.9
+    "odd_avg": 8.1,
+    "ev_avg": 26.7
    }
   ],
   "curva": [
@@ -10112,6 +10182,16 @@
     "res": null,
     "unidade": 0.5,
     "pg": 3.55,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Ja'Kobe Walter",
+    "odd": 9.63,
+    "ev": 20.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.31,
     "pl": null
    }
   ]
