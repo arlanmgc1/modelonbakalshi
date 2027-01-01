@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T02:40:48",
- "updated_label": "01 Jan 2027 · 02:40",
+ "updated": "2027-01-01T02:50:53",
+ "updated_label": "01 Jan 2027 · 02:50",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 6,
-  "stake": 3.0,
-  "ev_avg": 29.0,
-  "odd_avg": 9.99,
-  "ev_expected": 0.87,
+  "n": 12,
+  "stake": 6.0,
+  "ev_avg": 28.1,
+  "odd_avg": 7.62,
+  "ev_expected": 1.69,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,10 +19,37 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 6,
+  "aguardando": 12,
   "data": "2027-01-01"
  },
  "games": [
+  {
+   "key": "27JAN01BOSUTA",
+   "slug": "",
+   "short": "BOS @ UTA",
+   "away": "Boston Celtics",
+   "home": "Utah Jazz",
+   "away_abbr": "BOS",
+   "home_abbr": "UTA",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+   "away_color": "008348",
+   "home_color": "4e008e",
+   "tip": "",
+   "date": "",
+   "n": 6,
+   "ev_avg": 27.2,
+   "odd_avg": 5.24,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240"
+  },
   {
    "key": "27JAN01DALHOU",
    "slug": "",
@@ -52,6 +79,76 @@ window.DADOS = {
   }
  ],
  "picks": [
+  {
+   "id": 7,
+   "player": "Keyonte George",
+   "game": "27JAN01BOSUTA",
+   "odd": 3.92,
+   "ev": 38.7,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.46,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 74,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-15",
+     "player": "Keyonte George",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 64,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-UTAKGEORGE3-4",
+     "player": "Keyonte George",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "8+ ast",
+     "ask": 60,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-UTAKGEORGE3-8",
+     "player": "Keyonte George",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 72,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-2",
+     "player": "Keyonte George",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "4433627",
+   "ok": 0,
+   "min": null,
+   "rank": 1
+  },
   {
    "id": 1,
    "player": "Amen Thompson",
@@ -110,7 +207,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 0,
    "min": null,
-   "rank": 1
+   "rank": 2
   },
   {
    "id": 2,
@@ -180,7 +277,7 @@ window.DADOS = {
    "player_id": "2991230",
    "ok": 0,
    "min": null,
-   "rank": 2
+   "rank": 3
   },
   {
    "id": 3,
@@ -250,7 +347,147 @@ window.DADOS = {
    "player_id": "4278594",
    "ok": 0,
    "min": null,
-   "rank": 3
+   "rank": 4
+  },
+  {
+   "id": 8,
+   "player": "Jayson Tatum",
+   "game": "27JAN01BOSUTA",
+   "odd": 3.64,
+   "ev": 28.7,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.32,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 67,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSJTATUM0-25",
+     "player": "Jayson Tatum",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 60,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-BOSJTATUM0-8",
+     "player": "Jayson Tatum",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 80,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-BOSJTATUM0-6",
+     "player": "Jayson Tatum",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSJTATUM0-3",
+     "player": "Jayson Tatum",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "4065648",
+   "ok": 0,
+   "min": null,
+   "rank": 5
+  },
+  {
+   "id": 9,
+   "player": "Derrick White",
+   "game": "27JAN01BOSUTA",
+   "odd": 8.14,
+   "ev": 28.0,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.57,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 65,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSDWHITE9-15",
+     "player": "Derrick White",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 66,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-BOSDWHITE9-4",
+     "player": "Derrick White",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 62,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-BOSDWHITE9-6",
+     "player": "Derrick White",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSDWHITE9-4",
+     "player": "Derrick White",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "3078576",
+   "ok": 0,
+   "min": null,
+   "rank": 6
   },
   {
    "id": 4,
@@ -310,7 +547,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 4
+   "rank": 7
   },
   {
    "id": 5,
@@ -380,7 +617,217 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 5
+   "rank": 8
+  },
+  {
+   "id": 10,
+   "player": "Jaren Jackson Jr.",
+   "game": "27JAN01BOSUTA",
+   "odd": 4.5,
+   "ev": 23.4,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.75,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAJJACKSON20-10",
+     "player": "Jaren Jackson Jr.",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-UTAJJACKSON20-4",
+     "player": "Jaren Jackson Jr.",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 53,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-UTAJJACKSON20-2",
+     "player": "Jaren Jackson Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 63,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAJJACKSON20-1",
+     "player": "Jaren Jackson Jr.",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "4277961",
+   "ok": 0,
+   "min": null,
+   "rank": 9
+  },
+  {
+   "id": 11,
+   "player": "Paul George",
+   "game": "27JAN01BOSUTA",
+   "odd": 6.33,
+   "ev": 22.6,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.67,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 66,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSPGEORGE13-20",
+     "player": "Paul George",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 81,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-BOSPGEORGE13-4",
+     "player": "Paul George",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 70,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-BOSPGEORGE13-4",
+     "player": "Paul George",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "5+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSPGEORGE13-5",
+     "player": "Paul George",
+     "need": 5,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "4251",
+   "ok": 0,
+   "min": null,
+   "rank": 10
+  },
+  {
+   "id": 12,
+   "player": "Brice Sensabaugh",
+   "game": "27JAN01BOSUTA",
+   "odd": 4.92,
+   "ev": 22.0,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.96,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 77,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-UTABSENSABAUGH28-10",
+     "player": "Brice Sensabaugh",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 40,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-UTABSENSABAUGH28-6",
+     "player": "Brice Sensabaugh",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 73,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-UTABSENSABAUGH28-2",
+     "player": "Brice Sensabaugh",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 71,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-UTABSENSABAUGH28-2",
+     "player": "Brice Sensabaugh",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "5105839",
+   "ok": 0,
+   "min": null,
+   "rank": 11
   },
   {
    "id": 6,
@@ -450,20 +897,20 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 6
+   "rank": 12
   }
  ],
  "nosso": {
-  "n": 271,
+  "n": 277,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 6,
+  "abertos": 12,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.19,
+  "odd_avg": 9.11,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -540,12 +987,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 6,
+    "pendentes": 12,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.99,
-    "ev_avg": 29.0,
+    "odd_avg": 7.62,
+    "ev_avg": 28.1,
     "cum": -14.37
    }
   ],
@@ -613,17 +1060,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 6,
+    "n": 12,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 6,
+    "pendentes": 12,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.99,
-    "ev_avg": 29.0
+    "odd_avg": 7.62,
+    "ev_avg": 28.1
    }
   ],
   "curva": [
@@ -6397,6 +6844,66 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 4.96,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Keyonte George",
+    "odd": 3.92,
+    "ev": 38.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.46,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Jayson Tatum",
+    "odd": 3.64,
+    "ev": 28.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.32,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Derrick White",
+    "odd": 8.14,
+    "ev": 28.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.57,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Jaren Jackson Jr.",
+    "odd": 4.5,
+    "ev": 23.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.75,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Paul George",
+    "odd": 6.33,
+    "ev": 22.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.67,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Brice Sensabaugh",
+    "odd": 4.92,
+    "ev": 22.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.96,
     "pl": null
    }
   ]
