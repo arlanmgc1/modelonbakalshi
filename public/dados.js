@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-01T09:21:00",
- "updated_label": "01 Jan 2027 · 09:21",
+ "updated": "2027-01-01T09:30:59",
+ "updated_label": "01 Jan 2027 · 09:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9724,11 +9724,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 30,
-   "stake": 15.0,
-   "ev_avg": 30.8,
-   "odd_avg": 11.73,
-   "ev_expected": 4.63,
+   "n": 31,
+   "stake": 15.5,
+   "ev_avg": 31.1,
+   "odd_avg": 11.96,
+   "ev_expected": 4.82,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9737,7 +9737,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 30,
+   "aguardando": 31,
    "data": "2027-01-01"
   },
   "games": [
@@ -9836,9 +9836,9 @@ window.DADOS = {
     "home_color": "1d428a",
     "tip": "",
     "date": "",
-    "n": 9,
+    "n": 10,
     "ev_avg": 37.6,
-    "odd_avg": 11.38,
+    "odd_avg": 12.12,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -10857,6 +10857,80 @@ window.DADOS = {
     "rank": 13
    },
    {
+    "id": 31,
+    "player": "Paul Reed",
+    "game": "27JAN01ORLDET",
+    "odd": 18.71,
+    "ev": 37.9,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T09:30",
+    "resultado": null,
+    "motivo": null,
+    "pg": 8.85,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 20,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-DETPREED7-15",
+      "player": "Paul Reed",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 23
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 81,
+      "ticker": "KXNBAREB-27JAN01ORLDET-DETPREED7-4",
+      "player": "Paul Reed",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 86
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 60,
+      "ticker": "KXNBAAST-27JAN01ORLDET-DETPREED7-2",
+      "player": "Paul Reed",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 33,
+      "ticker": "KXNBASTL-27JAN01ORLDET-DETPREED7-2",
+      "player": "Paul Reed",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 41
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236",
+    "player_id": "4278562",
+    "ok": 0,
+    "min": null,
+    "rank": 14
+   },
+   {
     "id": 2,
     "player": "Alperen Sengun",
     "game": "27JAN01DALHOU",
@@ -10917,7 +10991,7 @@ window.DADOS = {
     "player_id": "4871144",
     "ok": 0,
     "min": null,
-    "rank": 14
+    "rank": 15
    },
    {
     "id": 10,
@@ -10991,7 +11065,7 @@ window.DADOS = {
     "player_id": "4712849",
     "ok": 0,
     "min": null,
-    "rank": 15
+    "rank": 16
    },
    {
     "id": 23,
@@ -11065,7 +11139,7 @@ window.DADOS = {
     "player_id": "5104157",
     "ok": 0,
     "min": null,
-    "rank": 16
+    "rank": 17
    },
    {
     "id": 24,
@@ -11128,7 +11202,7 @@ window.DADOS = {
     "player_id": "4431678",
     "ok": 0,
     "min": null,
-    "rank": 17
+    "rank": 18
    },
    {
     "id": 3,
@@ -11202,7 +11276,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 0,
     "min": null,
-    "rank": 18
+    "rank": 19
    },
    {
     "id": 25,
@@ -11276,7 +11350,7 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 12,
@@ -11350,7 +11424,7 @@ window.DADOS = {
     "player_id": "4432165",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 7,
@@ -11424,7 +11498,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 26,
@@ -11498,7 +11572,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 13,
@@ -11561,7 +11635,7 @@ window.DADOS = {
     "player_id": "4397140",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 4,
@@ -11635,7 +11709,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 29,
@@ -11709,7 +11783,7 @@ window.DADOS = {
     "player_id": "3059318",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 5,
@@ -11783,7 +11857,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 8,
@@ -11846,7 +11920,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 27,
@@ -11920,7 +11994,7 @@ window.DADOS = {
     "player_id": "4845367",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 30,
@@ -11994,7 +12068,7 @@ window.DADOS = {
     "player_id": "4684740",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 6,
@@ -12068,20 +12142,20 @@ window.DADOS = {
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    }
   ],
   "modelo": {
-   "n": 153,
+   "n": 154,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 30,
+   "abertos": 31,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.71,
+   "odd_avg": 11.75,
    "ev_avg": 33.9,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
@@ -12142,12 +12216,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 30,
+     "pendentes": 31,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.73,
-     "ev_avg": 30.8,
+     "odd_avg": 11.96,
+     "ev_avg": 31.1,
      "cum": -33.41
     }
    ],
@@ -12200,17 +12274,17 @@ window.DADOS = {
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 30,
+     "n": 31,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 30,
+     "pendentes": 31,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.73,
-     "ev_avg": 30.8
+     "odd_avg": 11.96,
+     "ev_avg": 31.1
     }
    ],
    "curva": [
@@ -15160,6 +15234,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 9.23,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Paul Reed",
+     "odd": 18.71,
+     "ev": 37.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 8.85,
      "pl": null
     }
    ],
