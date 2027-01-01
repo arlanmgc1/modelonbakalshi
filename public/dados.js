@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T05:00:53",
- "updated_label": "01 Jan 2027 · 05:00",
+ "updated": "2027-01-01T05:10:54",
+ "updated_label": "01 Jan 2027 · 05:10",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 17,
-  "stake": 8.5,
-  "ev_avg": 27.7,
-  "odd_avg": 7.48,
-  "ev_expected": 2.35,
+  "n": 19,
+  "stake": 9.5,
+  "ev_avg": 27.3,
+  "odd_avg": 7.34,
+  "ev_expected": 2.59,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 17,
+  "aguardando": 19,
   "data": "2027-01-01"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "4e008e",
    "tip": "",
    "date": "",
-   "n": 10,
-   "ev_avg": 27.6,
-   "odd_avg": 6.38,
+   "n": 11,
+   "ev_avg": 27.1,
+   "odd_avg": 6.08,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -64,9 +64,9 @@ window.DADOS = {
    "home_color": "ce0e2d",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 27.8,
-   "odd_avg": 9.04,
+   "n": 8,
+   "ev_avg": 27.6,
+   "odd_avg": 9.06,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -630,6 +630,76 @@ window.DADOS = {
    "rank": 8
   },
   {
+   "id": 18,
+   "player": "Jabari Smith Jr.",
+   "game": "27JAN01DALHOU",
+   "odd": 9.15,
+   "ev": 26.2,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T05:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.08,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 79,
+     "ticker": "KXNBAPTS-27JAN01DALHOU-HOUJSMITH10-10",
+     "player": "Jabari Smith Jr.",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 30,
+     "ticker": "KXNBAREB-27JAN01DALHOU-HOUJSMITH10-8",
+     "player": "Jabari Smith Jr.",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 51,
+     "ticker": "KXNBAAST-27JAN01DALHOU-HOUJSMITH10-2",
+     "player": "Jabari Smith Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 62,
+     "ticker": "KXNBA3PT-27JAN01DALHOU-HOUJSMITH10-2",
+     "player": "Jabari Smith Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910239",
+   "player_id": "4432639",
+   "ok": 0,
+   "min": null,
+   "rank": 9
+  },
+  {
    "id": 4,
    "player": "Morez Johnson Jr.",
    "game": "27JAN01DALHOU",
@@ -687,7 +757,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 9
+   "rank": 10
   },
   {
    "id": 5,
@@ -757,7 +827,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 10
+   "rank": 11
   },
   {
    "id": 16,
@@ -827,7 +897,7 @@ window.DADOS = {
    "player_id": "4432174",
    "ok": 0,
    "min": null,
-   "rank": 11
+   "rank": 12
   },
   {
    "id": 10,
@@ -897,7 +967,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 13
   },
   {
    "id": 11,
@@ -967,7 +1037,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 12,
@@ -1037,7 +1107,77 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 15
+  },
+  {
+   "id": 19,
+   "player": "Payton Pritchard",
+   "game": "27JAN01BOSUTA",
+   "odd": 3.07,
+   "ev": 22.0,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T05:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.03,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 70,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSPPRITCHARD11-15",
+     "player": "Payton Pritchard",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 84,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-BOSPPRITCHARD11-2",
+     "player": "Payton Pritchard",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 79,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-BOSPPRITCHARD11-4",
+     "player": "Payton Pritchard",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 60,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSPPRITCHARD11-3",
+     "player": "Payton Pritchard",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "4066354",
+   "ok": 0,
+   "min": null,
+   "rank": 16
   },
   {
    "id": 17,
@@ -1097,7 +1237,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 17
   },
   {
    "id": 15,
@@ -1157,7 +1297,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 16
+   "rank": 18
   },
   {
    "id": 6,
@@ -1227,20 +1367,20 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 19
   }
  ],
  "nosso": {
-  "n": 282,
+  "n": 284,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 17,
+  "abertos": 19,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.07,
+  "odd_avg": 9.05,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -1317,12 +1457,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 17,
+    "pendentes": 19,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.48,
-    "ev_avg": 27.7,
+    "odd_avg": 7.34,
+    "ev_avg": 27.3,
     "cum": -14.37
    }
   ],
@@ -1390,17 +1530,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 17,
+    "n": 19,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 17,
+    "pendentes": 19,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.48,
-    "ev_avg": 27.7
+    "odd_avg": 7.34,
+    "ev_avg": 27.3
    }
   ],
   "curva": [
@@ -7284,6 +7424,26 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 2.53,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Jabari Smith Jr.",
+    "odd": 9.15,
+    "ev": 26.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.08,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Payton Pritchard",
+    "odd": 3.07,
+    "ev": 22.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.03,
     "pl": null
    }
   ]
