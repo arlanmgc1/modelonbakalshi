@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T13:21:27",
- "updated_label": "01 Jan 2027 · 13:21",
+ "updated": "2027-01-01T13:31:01",
+ "updated_label": "01 Jan 2027 · 13:31",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 49,
-  "stake": 24.5,
-  "ev_avg": 27.1,
-  "odd_avg": 8.04,
-  "ev_expected": 6.63,
+  "n": 50,
+  "stake": 25.0,
+  "ev_avg": 26.9,
+  "odd_avg": 8.07,
+  "ev_expected": 6.73,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 49,
+  "aguardando": 50,
   "data": "2027-01-01"
  },
  "games": [
@@ -118,9 +118,9 @@
    "home_color": "1d428a",
    "tip": "",
    "date": "",
-   "n": 9,
-   "ev_avg": 27.1,
-   "odd_avg": 8.29,
+   "n": 10,
+   "ev_avg": 26.5,
+   "odd_avg": 8.41,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3308,6 +3308,76 @@
    "rank": 45
   },
   {
+   "id": 50,
+   "player": "Kevin Huerter",
+   "game": "27JAN01ORLDET",
+   "odd": 9.51,
+   "ev": 20.7,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T13:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.26,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-27JAN01ORLDET-DETKHUERTERSF-15",
+     "player": "Kevin Huerter",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 80,
+     "ticker": "KXNBAREB-27JAN01ORLDET-DETKHUERTERSF-2",
+     "player": "Kevin Huerter",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 81,
+     "ticker": "KXNBAAST-27JAN01ORLDET-DETKHUERTERSF-2",
+     "player": "Kevin Huerter",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 60,
+     "ticker": "KXNBASTL-27JAN01ORLDET-DETKHUERTERSF-1",
+     "player": "Kevin Huerter",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236",
+   "player_id": "4066372",
+   "ok": 0,
+   "min": null,
+   "rank": 46
+  },
+  {
    "id": 15,
    "player": "Zaccharie Risacher",
    "game": "27JAN01DALHOU",
@@ -3365,7 +3435,7 @@
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 34,
@@ -3435,7 +3505,7 @@
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 44,
@@ -3505,7 +3575,7 @@
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 6,
@@ -3575,16 +3645,16 @@
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   }
  ],
  "nosso": {
-  "n": 314,
+  "n": 315,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 49,
+  "abertos": 50,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
@@ -3665,12 +3735,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 49,
+    "pendentes": 50,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 8.04,
-    "ev_avg": 27.1,
+    "odd_avg": 8.07,
+    "ev_avg": 26.9,
     "cum": -14.37
    }
   ],
@@ -3738,17 +3808,17 @@
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 49,
+    "n": 50,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 49,
+    "pendentes": 50,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 8.04,
-    "ev_avg": 27.1
+    "odd_avg": 8.07,
+    "ev_avg": 26.9
    }
   ],
   "curva": [
@@ -9952,6 +10022,16 @@
     "res": null,
     "unidade": 0.5,
     "pg": 6.02,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Kevin Huerter",
+    "odd": 9.51,
+    "ev": 20.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.26,
     "pl": null
    }
   ]
