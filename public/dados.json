@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T04:20:52",
- "updated_label": "01 Jan 2027 · 04:20",
+ "updated": "2027-01-01T04:30:53",
+ "updated_label": "01 Jan 2027 · 04:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -7296,11 +7296,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 6,
-   "stake": 3.0,
-   "ev_avg": 27.0,
-   "odd_avg": 11.99,
-   "ev_expected": 0.81,
+   "n": 7,
+   "stake": 3.5,
+   "ev_avg": 25.3,
+   "odd_avg": 12.25,
+   "ev_expected": 0.88,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -7309,7 +7309,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 6,
+   "aguardando": 7,
    "data": "2027-01-01"
   },
   "games": [
@@ -7327,9 +7327,9 @@
     "home_color": "4e008e",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 11.2,
-    "odd_avg": 15.66,
+    "n": 4,
+    "ev_avg": 12.0,
+    "odd_avg": 15.2,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -7581,6 +7581,80 @@
     "rank": 3
    },
    {
+    "id": 7,
+    "player": "Neemias Queta",
+    "game": "27JAN01BOSUTA",
+    "odd": 13.83,
+    "ev": 14.7,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T04:30",
+    "resultado": null,
+    "motivo": null,
+    "pg": 6.42,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 33,
+      "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSNQUETA88-15",
+      "player": "Neemias Queta",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 35
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 82,
+      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSNQUETA88-6",
+      "player": "Neemias Queta",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 65
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 66,
+      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSNQUETA88-2",
+      "player": "Neemias Queta",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 60
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 26,
+      "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSNQUETA88-1",
+      "player": "Neemias Queta",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 38
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910240",
+    "player_id": "4397424",
+    "ok": 0,
+    "min": null,
+    "rank": 4
+   },
+   {
     "id": 4,
     "player": "Jayson Tatum",
     "game": "27JAN01BOSUTA",
@@ -7652,7 +7726,7 @@
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 4
+    "rank": 5
    },
    {
     "id": 5,
@@ -7726,7 +7800,7 @@
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 5
+    "rank": 6
    },
    {
     "id": 6,
@@ -7800,21 +7874,21 @@
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 6
+    "rank": 7
    }
   ],
   "modelo": {
-   "n": 129,
+   "n": 130,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 6,
+   "abertos": 7,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.72,
-   "ev_avg": 34.3,
+   "odd_avg": 11.73,
+   "ev_avg": 34.1,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -7874,12 +7948,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 6,
+     "pendentes": 7,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.99,
-     "ev_avg": 27.0,
+     "odd_avg": 12.25,
+     "ev_avg": 25.3,
      "cum": -33.41
     }
    ],
@@ -7932,17 +8006,17 @@
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 6,
+     "n": 7,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 6,
+     "pendentes": 7,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.99,
-     "ev_avg": 27.0
+     "odd_avg": 12.25,
+     "ev_avg": 25.3
     }
    ],
    "curva": [
@@ -10652,6 +10726,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 4.23,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Neemias Queta",
+     "odd": 13.83,
+     "ev": 14.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 6.42,
      "pl": null
     }
    ],
