@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-01T06:20:59",
- "updated_label": "01 Jan 2027 · 06:20",
+ "updated": "2027-01-01T06:30:59",
+ "updated_label": "01 Jan 2027 · 06:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -9324,11 +9324,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 27,
-   "stake": 13.5,
-   "ev_avg": 32.0,
-   "odd_avg": 11.36,
-   "ev_expected": 4.33,
+   "n": 28,
+   "stake": 14.0,
+   "ev_avg": 32.3,
+   "odd_avg": 11.49,
+   "ev_expected": 4.52,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -9337,7 +9337,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 27,
+   "aguardando": 28,
    "data": "2027-01-01"
   },
   "games": [
@@ -9490,9 +9490,9 @@ window.DADOS = {
     "home_color": "e31837",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 29.2,
-    "odd_avg": 11.22,
+    "n": 4,
+    "ev_avg": 31.5,
+    "odd_avg": 12.19,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -10383,6 +10383,80 @@ window.DADOS = {
     "rank": 12
    },
    {
+    "id": 28,
+    "player": "Devin Vassell",
+    "game": "27JAN01SASWAS",
+    "odd": 15.07,
+    "ev": 38.2,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T06:30",
+    "resultado": null,
+    "motivo": null,
+    "pg": 7.04,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 33,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDVASSELL24-15",
+      "player": "Devin Vassell",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 36
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 88,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASDVASSELL24-2",
+      "player": "Devin Vassell",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 95
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 77,
+      "ticker": "KXNBAAST-27JAN01SASWAS-SASDVASSELL24-2",
+      "player": "Devin Vassell",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 74
+     },
+     {
+      "stat": "STL",
+      "line": "3+ stl",
+      "ask": 20,
+      "ticker": "KXNBASTL-27JAN01SASWAS-SASDVASSELL24-3",
+      "player": "Devin Vassell",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 26
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910235",
+    "player_id": "4395630",
+    "ok": 0,
+    "min": null,
+    "rank": 13
+   },
+   {
     "id": 2,
     "player": "Alperen Sengun",
     "game": "27JAN01DALHOU",
@@ -10443,7 +10517,7 @@ window.DADOS = {
     "player_id": "4871144",
     "ok": 0,
     "min": null,
-    "rank": 13
+    "rank": 14
    },
    {
     "id": 10,
@@ -10517,7 +10591,7 @@ window.DADOS = {
     "player_id": "4712849",
     "ok": 0,
     "min": null,
-    "rank": 14
+    "rank": 15
    },
    {
     "id": 23,
@@ -10591,7 +10665,7 @@ window.DADOS = {
     "player_id": "5104157",
     "ok": 0,
     "min": null,
-    "rank": 15
+    "rank": 16
    },
    {
     "id": 24,
@@ -10654,7 +10728,7 @@ window.DADOS = {
     "player_id": "4431678",
     "ok": 0,
     "min": null,
-    "rank": 16
+    "rank": 17
    },
    {
     "id": 3,
@@ -10728,7 +10802,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 0,
     "min": null,
-    "rank": 17
+    "rank": 18
    },
    {
     "id": 25,
@@ -10802,7 +10876,7 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 18
+    "rank": 19
    },
    {
     "id": 12,
@@ -10876,7 +10950,7 @@ window.DADOS = {
     "player_id": "4432165",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 7,
@@ -10950,7 +11024,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 26,
@@ -11024,7 +11098,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 13,
@@ -11087,7 +11161,7 @@ window.DADOS = {
     "player_id": "4397140",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 4,
@@ -11161,7 +11235,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 5,
@@ -11235,7 +11309,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 8,
@@ -11298,7 +11372,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 27,
@@ -11372,7 +11446,7 @@ window.DADOS = {
     "player_id": "4845367",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 6,
@@ -11446,20 +11520,20 @@ window.DADOS = {
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    }
   ],
   "modelo": {
-   "n": 150,
+   "n": 151,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 27,
+   "abertos": 28,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.64,
+   "odd_avg": 11.66,
    "ev_avg": 34.2,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
@@ -11520,12 +11594,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 27,
+     "pendentes": 28,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.36,
-     "ev_avg": 32.0,
+     "odd_avg": 11.49,
+     "ev_avg": 32.3,
      "cum": -33.41
     }
    ],
@@ -11578,17 +11652,17 @@ window.DADOS = {
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 27,
+     "n": 28,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 27,
+     "pendentes": 28,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.36,
-     "ev_avg": 32.0
+     "odd_avg": 11.49,
+     "ev_avg": 32.3
     }
    ],
    "curva": [
@@ -14508,6 +14582,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 2.67,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Devin Vassell",
+     "odd": 15.07,
+     "ev": 38.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 7.04,
      "pl": null
     }
    ],
