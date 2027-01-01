@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T05:40:53",
- "updated_label": "01 Jan 2027 · 05:40",
+ "updated": "2027-01-01T05:50:53",
+ "updated_label": "01 Jan 2027 · 05:50",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -7803,11 +7803,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 11,
-   "stake": 5.5,
-   "ev_avg": 27.1,
-   "odd_avg": 10.86,
-   "ev_expected": 1.49,
+   "n": 13,
+   "stake": 6.5,
+   "ev_avg": 25.1,
+   "odd_avg": 10.61,
+   "ev_expected": 1.63,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -7816,7 +7816,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 11,
+   "aguardando": 13,
    "data": "2027-01-01"
   },
   "games": [
@@ -7888,9 +7888,9 @@
     "home_color": "1d428a",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 36.8,
-    "odd_avg": 9.79,
+    "n": 5,
+    "ev_avg": 27.8,
+    "odd_avg": 9.57,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -8337,6 +8337,80 @@
     "rank": 6
    },
    {
+    "id": 12,
+    "player": "Jalen Suggs",
+    "game": "27JAN01ORLDET",
+    "odd": 14.67,
+    "ev": 16.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T05:50",
+    "resultado": null,
+    "motivo": null,
+    "pg": 6.83,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 20,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-ORLJSUGGS4-20",
+      "player": "Jalen Suggs",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 22
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 36,
+      "ticker": "KXNBAREB-27JAN01ORLDET-ORLJSUGGS4-6",
+      "player": "Jalen Suggs",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 47
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 74,
+      "ticker": "KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-4",
+      "player": "Jalen Suggs",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 64
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 85,
+      "ticker": "KXNBA3PT-27JAN01ORLDET-ORLJSUGGS4-1",
+      "player": "Jalen Suggs",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 78
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236",
+    "player_id": "4432165",
+    "ok": 0,
+    "min": null,
+    "rank": 7
+   },
+   {
     "id": 7,
     "player": "Neemias Queta",
     "game": "27JAN01BOSUTA",
@@ -8408,7 +8482,70 @@
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 7
+    "rank": 8
+   },
+   {
+    "id": 13,
+    "player": "Kevin Porter Jr.",
+    "game": "27JAN01ORLDET",
+    "odd": 3.79,
+    "ev": 12.8,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T05:50",
+    "resultado": null,
+    "motivo": null,
+    "pg": 1.4,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 67,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-ORLKPORTER7-10",
+      "player": "Kevin Porter Jr.",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 67
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 42,
+      "ticker": "KXNBAREB-27JAN01ORLDET-ORLKPORTER7-4",
+      "player": "Kevin Porter Jr.",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 50
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 82,
+      "ticker": "KXNBAAST-27JAN01ORLDET-ORLKPORTER7-2",
+      "player": "Kevin Porter Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 78
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236",
+    "player_id": "4397140",
+    "ok": 0,
+    "min": null,
+    "rank": 9
    },
    {
     "id": 4,
@@ -8482,7 +8619,7 @@
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 8
+    "rank": 10
    },
    {
     "id": 5,
@@ -8556,7 +8693,7 @@
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 9
+    "rank": 11
    },
    {
     "id": 8,
@@ -8619,7 +8756,7 @@
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 10
+    "rank": 12
    },
    {
     "id": 6,
@@ -8693,21 +8830,21 @@
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 11
+    "rank": 13
    }
   ],
   "modelo": {
-   "n": 134,
+   "n": 136,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 11,
+   "abertos": 13,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.63,
-   "ev_avg": 34.0,
+   "odd_avg": 11.6,
+   "ev_avg": 33.7,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -8767,12 +8904,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 11,
+     "pendentes": 13,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.85,
-     "ev_avg": 27.1,
+     "odd_avg": 10.61,
+     "ev_avg": 25.1,
      "cum": -33.41
     }
    ],
@@ -8825,17 +8962,17 @@
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 11,
+     "n": 13,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 11,
+     "pendentes": 13,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.85,
-     "ev_avg": 27.1
+     "odd_avg": 10.61,
+     "ev_avg": 25.1
     }
    ],
    "curva": [
@@ -11595,6 +11732,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 3.76,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Jalen Suggs",
+     "odd": 14.67,
+     "ev": 16.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 6.83,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Kevin Porter Jr.",
+     "odd": 3.79,
+     "ev": 12.8,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 1.4,
      "pl": null
     }
    ],
