@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T06:51:01",
- "updated_label": "01 Jan 2027 · 06:51",
+ "updated": "2027-01-01T07:01:01",
+ "updated_label": "01 Jan 2027 · 07:01",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 44,
-  "stake": 22.0,
+  "n": 45,
+  "stake": 22.5,
   "ev_avg": 27.1,
   "odd_avg": 7.94,
-  "ev_expected": 5.97,
+  "ev_expected": 6.1,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 44,
+  "aguardando": 45,
   "data": "2027-01-01"
  },
  "games": [
@@ -64,9 +64,9 @@ window.DADOS = {
    "home_color": "ce0e2d",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 27.6,
-   "odd_avg": 9.06,
+   "n": 9,
+   "ev_avg": 27.4,
+   "odd_avg": 8.94,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -1708,6 +1708,76 @@ window.DADOS = {
    "rank": 22
   },
   {
+   "id": 45,
+   "player": "Alperen Sengun",
+   "game": "27JAN01DALHOU",
+   "odd": 7.98,
+   "ev": 25.6,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T07:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.49,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 65,
+     "ticker": "KXNBAPTS-27JAN01DALHOU-HOUASENGUN28-20",
+     "player": "Alperen Sengun",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 66,
+     "ticker": "KXNBAREB-27JAN01DALHOU-HOUASENGUN28-8",
+     "player": "Alperen Sengun",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 66,
+     "ticker": "KXNBAAST-27JAN01DALHOU-HOUASENGUN28-6",
+     "player": "Alperen Sengun",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 31,
+     "ticker": "KXNBASTL-27JAN01DALHOU-HOUASENGUN28-2",
+     "player": "Alperen Sengun",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910239",
+   "player_id": "4871144",
+   "ok": 0,
+   "min": null,
+   "rank": 23
+  },
+  {
    "id": 36,
    "player": "Aaron Gordon",
    "game": "27JAN01LACTOR",
@@ -1775,7 +1845,7 @@ window.DADOS = {
    "player_id": "3064290",
    "ok": 0,
    "min": null,
-   "rank": 23
+   "rank": 24
   },
   {
    "id": 21,
@@ -1845,7 +1915,7 @@ window.DADOS = {
    "player_id": "4432165",
    "ok": 0,
    "min": null,
-   "rank": 24
+   "rank": 25
   },
   {
    "id": 16,
@@ -1915,7 +1985,7 @@ window.DADOS = {
    "player_id": "4432174",
    "ok": 0,
    "min": null,
-   "rank": 25
+   "rank": 26
   },
   {
    "id": 32,
@@ -1985,7 +2055,7 @@ window.DADOS = {
    "player_id": "1966",
    "ok": 0,
    "min": null,
-   "rank": 26
+   "rank": 27
   },
   {
    "id": 37,
@@ -2055,7 +2125,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 27
+   "rank": 28
   },
   {
    "id": 10,
@@ -2125,7 +2195,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 28
+   "rank": 29
   },
   {
    "id": 38,
@@ -2195,7 +2265,7 @@ window.DADOS = {
    "player_id": "5107199",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 30
   },
   {
    "id": 43,
@@ -2265,7 +2335,7 @@ window.DADOS = {
    "player_id": "4702352",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 31
   },
   {
    "id": 11,
@@ -2335,7 +2405,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 39,
@@ -2405,7 +2475,7 @@ window.DADOS = {
    "player_id": "5142718",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 12,
@@ -2475,7 +2545,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 19,
@@ -2545,7 +2615,7 @@ window.DADOS = {
    "player_id": "4066354",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 22,
@@ -2615,7 +2685,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 33,
@@ -2685,7 +2755,7 @@ window.DADOS = {
    "player_id": "3913176",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 40,
@@ -2755,7 +2825,7 @@ window.DADOS = {
    "player_id": "4395625",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 17,
@@ -2815,7 +2885,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 41,
@@ -2885,7 +2955,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 23,
@@ -2955,7 +3025,7 @@ window.DADOS = {
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 15,
@@ -3015,7 +3085,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 34,
@@ -3085,7 +3155,7 @@ window.DADOS = {
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 44,
@@ -3155,7 +3225,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 6,
@@ -3225,16 +3295,16 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   }
  ],
  "nosso": {
-  "n": 309,
+  "n": 310,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 44,
+  "abertos": 45,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
@@ -3315,7 +3385,7 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 44,
+    "pendentes": 45,
     "stake": 0,
     "lucro": 0,
     "roi": null,
@@ -3388,12 +3458,12 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 44,
+    "n": 45,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 44,
+    "pendentes": 45,
     "stake": 0,
     "lucro": 0,
     "roi": null,
@@ -9552,6 +9622,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 6.7,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Alperen Sengun",
+    "odd": 7.98,
+    "ev": 25.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.49,
     "pl": null
    }
   ]
