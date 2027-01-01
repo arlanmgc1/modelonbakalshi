@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T05:20:59",
- "updated_label": "01 Jan 2027 · 05:20",
+ "updated": "2027-01-01T05:30:56",
+ "updated_label": "01 Jan 2027 · 05:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 19,
-  "stake": 9.5,
+  "n": 22,
+  "stake": 11.0,
   "ev_avg": 27.3,
-  "odd_avg": 7.34,
-  "ev_expected": 2.59,
+  "odd_avg": 7.14,
+  "ev_expected": 3.0,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 19,
+  "aguardando": 22,
   "data": "2027-01-01"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "4e008e",
    "tip": "",
    "date": "",
-   "n": 11,
-   "ev_avg": 27.1,
-   "odd_avg": 6.08,
+   "n": 12,
+   "ev_avg": 26.7,
+   "odd_avg": 5.86,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -76,6 +76,33 @@ window.DADOS = {
     "0"
    ],
    "espn_event": "401910239"
+  },
+  {
+   "key": "27JAN01ORLDET",
+   "slug": "",
+   "short": "ORL @ DET",
+   "away": "Orlando Magic",
+   "home": "Detroit Pistons",
+   "away_abbr": "ORL",
+   "home_abbr": "DET",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+   "away_color": "0150b5",
+   "home_color": "1d428a",
+   "tip": "",
+   "date": "",
+   "n": 2,
+   "ev_avg": 30.2,
+   "odd_avg": 7.13,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236"
   }
  ],
  "picks": [
@@ -220,6 +247,76 @@ window.DADOS = {
    "rank": 2
   },
   {
+   "id": 20,
+   "player": "Anthony Black",
+   "game": "27JAN01ORLDET",
+   "odd": 3.41,
+   "ev": 35.7,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T05:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.21,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-27JAN01ORLDET-ORLABLACK0-10",
+     "player": "Anthony Black",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 60,
+     "ticker": "KXNBAREB-27JAN01ORLDET-ORLABLACK0-4",
+     "player": "Anthony Black",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 76,
+     "ticker": "KXNBAAST-27JAN01ORLDET-ORLABLACK0-4",
+     "player": "Anthony Black",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 74,
+     "ticker": "KXNBA3PT-27JAN01ORLDET-ORLABLACK0-1",
+     "player": "Anthony Black",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236",
+   "player_id": "4712849",
+   "ok": 0,
+   "min": null,
+   "rank": 3
+  },
+  {
    "id": 1,
    "player": "Amen Thompson",
    "game": "27JAN01DALHOU",
@@ -277,7 +374,7 @@ window.DADOS = {
    "player_id": "4684740",
    "ok": 0,
    "min": null,
-   "rank": 3
+   "rank": 4
   },
   {
    "id": 2,
@@ -347,7 +444,7 @@ window.DADOS = {
    "player_id": "2991230",
    "ok": 0,
    "min": null,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": 3,
@@ -417,7 +514,7 @@ window.DADOS = {
    "player_id": "4278594",
    "ok": 0,
    "min": null,
-   "rank": 5
+   "rank": 6
   },
   {
    "id": 14,
@@ -487,7 +584,7 @@ window.DADOS = {
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": 8,
@@ -557,7 +654,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 7
+   "rank": 8
   },
   {
    "id": 9,
@@ -627,7 +724,7 @@ window.DADOS = {
    "player_id": "3078576",
    "ok": 0,
    "min": null,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": 18,
@@ -697,7 +794,7 @@ window.DADOS = {
    "player_id": "4432639",
    "ok": 0,
    "min": null,
-   "rank": 9
+   "rank": 10
   },
   {
    "id": 4,
@@ -757,7 +854,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 10
+   "rank": 11
   },
   {
    "id": 5,
@@ -827,7 +924,77 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 11
+   "rank": 12
+  },
+  {
+   "id": 21,
+   "player": "Jalen Suggs",
+   "game": "27JAN01ORLDET",
+   "odd": 10.86,
+   "ev": 24.7,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T05:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.93,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 21,
+     "ticker": "KXNBAPTS-27JAN01ORLDET-ORLJSUGGS4-20",
+     "player": "Jalen Suggs",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 80,
+     "ticker": "KXNBAREB-27JAN01ORLDET-ORLJSUGGS4-4",
+     "player": "Jalen Suggs",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 62,
+     "ticker": "KXNBAAST-27JAN01ORLDET-ORLJSUGGS4-6",
+     "player": "Jalen Suggs",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 61,
+     "ticker": "KXNBA3PT-27JAN01ORLDET-ORLJSUGGS4-2",
+     "player": "Jalen Suggs",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236",
+   "player_id": "4432165",
+   "ok": 0,
+   "min": null,
+   "rank": 13
   },
   {
    "id": 16,
@@ -897,7 +1064,7 @@ window.DADOS = {
    "player_id": "4432174",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 14
   },
   {
    "id": 10,
@@ -967,7 +1134,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 15
   },
   {
    "id": 11,
@@ -1037,7 +1204,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 16
   },
   {
    "id": 12,
@@ -1107,7 +1274,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 17
   },
   {
    "id": 19,
@@ -1177,7 +1344,77 @@ window.DADOS = {
    "player_id": "4066354",
    "ok": 0,
    "min": null,
-   "rank": 16
+   "rank": 18
+  },
+  {
+   "id": 22,
+   "player": "Svi Mykhailiuk",
+   "game": "27JAN01BOSUTA",
+   "odd": 3.44,
+   "ev": 21.9,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T05:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.22,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 81,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-UTASMYKHAILIUK10-5",
+     "player": "Svi Mykhailiuk",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 79,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-UTASMYKHAILIUK10-2",
+     "player": "Svi Mykhailiuk",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 61,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-UTASMYKHAILIUK10-2",
+     "player": "Svi Mykhailiuk",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 62,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-UTASMYKHAILIUK10-2",
+     "player": "Svi Mykhailiuk",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "3133602",
+   "ok": 0,
+   "min": null,
+   "rank": 19
   },
   {
    "id": 17,
@@ -1237,7 +1474,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 20
   },
   {
    "id": 15,
@@ -1297,7 +1534,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 18
+   "rank": 21
   },
   {
    "id": 6,
@@ -1367,20 +1604,20 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 19
+   "rank": 22
   }
  ],
  "nosso": {
-  "n": 284,
+  "n": 287,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 19,
+  "abertos": 22,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.05,
+  "odd_avg": 9.02,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -1457,11 +1694,11 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 19,
+    "pendentes": 22,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.34,
+    "odd_avg": 7.14,
     "ev_avg": 27.3,
     "cum": -14.37
    }
@@ -1530,16 +1767,16 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 19,
+    "n": 22,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 19,
+    "pendentes": 22,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.34,
+    "odd_avg": 7.14,
     "ev_avg": 27.3
    }
   ],
@@ -7445,6 +7682,36 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 1.03,
     "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Anthony Black",
+    "odd": 3.41,
+    "ev": 35.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.21,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Jalen Suggs",
+    "odd": 10.86,
+    "ev": 24.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.93,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Svi Mykhailiuk",
+    "odd": 3.44,
+    "ev": 21.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.22,
+    "pl": null
    }
   ]
  },
@@ -7456,11 +7723,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 8,
-   "stake": 4.0,
-   "ev_avg": 23.4,
-   "odd_avg": 11.26,
-   "ev_expected": 0.94,
+   "n": 10,
+   "stake": 5.0,
+   "ev_avg": 25.2,
+   "odd_avg": 11.09,
+   "ev_expected": 1.26,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -7469,7 +7736,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 8,
+   "aguardando": 10,
    "data": "2027-01-01"
   },
   "games": [
@@ -7526,6 +7793,33 @@ window.DADOS = {
      "0"
     ],
     "espn_event": "401910239"
+   },
+   {
+    "key": "27JAN01ORLDET",
+    "slug": "",
+    "short": "ORL @ DET",
+    "away": "Orlando Magic",
+    "home": "Detroit Pistons",
+    "away_abbr": "ORL",
+    "home_abbr": "DET",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "away_color": "0150b5",
+    "home_color": "1d428a",
+    "tip": "",
+    "date": "",
+    "n": 2,
+    "ev_avg": 32.3,
+    "odd_avg": 10.43,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236"
    }
   ],
   "picks": [
@@ -7604,6 +7898,80 @@ window.DADOS = {
     "rank": 1
    },
    {
+    "id": 9,
+    "player": "Wendell Carter Jr.",
+    "game": "27JAN01ORLDET",
+    "odd": 11.52,
+    "ev": 39.4,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T05:30",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.26,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 23,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-ORLWCARTER34-15",
+      "player": "Wendell Carter Jr.",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 31
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 80,
+      "ticker": "KXNBAREB-27JAN01ORLDET-ORLWCARTER34-6",
+      "player": "Wendell Carter Jr.",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 50,
+      "ticker": "KXNBAAST-27JAN01ORLDET-ORLWCARTER34-2",
+      "player": "Wendell Carter Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 63,
+      "ticker": "KXNBA3PT-27JAN01ORLDET-ORLWCARTER34-1",
+      "player": "Wendell Carter Jr.",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 59
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236",
+    "player_id": "4277847",
+    "ok": 0,
+    "min": null,
+    "rank": 2
+   },
+   {
     "id": 2,
     "player": "Alperen Sengun",
     "game": "27JAN01DALHOU",
@@ -7664,7 +8032,81 @@ window.DADOS = {
     "player_id": "4871144",
     "ok": 0,
     "min": null,
-    "rank": 2
+    "rank": 3
+   },
+   {
+    "id": 10,
+    "player": "Anthony Black",
+    "game": "27JAN01ORLDET",
+    "odd": 9.33,
+    "ev": 25.2,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T05:30",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.16,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 41,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-ORLABLACK0-15",
+      "player": "Anthony Black",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 44
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 60,
+      "ticker": "KXNBAREB-27JAN01ORLDET-ORLABLACK0-4",
+      "player": "Anthony Black",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 66
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 68,
+      "ticker": "KXNBAAST-27JAN01ORLDET-ORLABLACK0-4",
+      "player": "Anthony Black",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 42,
+      "ticker": "KXNBA3PT-27JAN01ORLDET-ORLABLACK0-2",
+      "player": "Anthony Black",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 47
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236",
+    "player_id": "4712849",
+    "ok": 0,
+    "min": null,
+    "rank": 4
    },
    {
     "id": 3,
@@ -7738,7 +8180,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 0,
     "min": null,
-    "rank": 3
+    "rank": 5
    },
    {
     "id": 7,
@@ -7812,7 +8254,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 4
+    "rank": 6
    },
    {
     "id": 4,
@@ -7886,7 +8328,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 5
+    "rank": 7
    },
    {
     "id": 5,
@@ -7960,7 +8402,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 6
+    "rank": 8
    },
    {
     "id": 8,
@@ -8023,7 +8465,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 7
+    "rank": 9
    },
    {
     "id": 6,
@@ -8097,21 +8539,21 @@ window.DADOS = {
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 8
+    "rank": 10
    }
   ],
   "modelo": {
-   "n": 131,
+   "n": 133,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 8,
+   "abertos": 10,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.67,
-   "ev_avg": 34.0,
+   "odd_avg": 11.66,
+   "ev_avg": 33.9,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -8171,12 +8613,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 8,
+     "pendentes": 10,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.25,
-     "ev_avg": 23.4,
+     "odd_avg": 11.09,
+     "ev_avg": 25.2,
      "cum": -33.41
     }
    ],
@@ -8229,17 +8671,17 @@ window.DADOS = {
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 8,
+     "n": 10,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 8,
+     "pendentes": 10,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.25,
-     "ev_avg": 23.4
+     "odd_avg": 11.09,
+     "ev_avg": 25.2
     }
    ],
    "curva": [
@@ -10969,6 +11411,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 1.63,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Wendell Carter Jr.",
+     "odd": 11.52,
+     "ev": 39.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.26,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Anthony Black",
+     "odd": 9.33,
+     "ev": 25.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.16,
      "pl": null
     }
    ],
