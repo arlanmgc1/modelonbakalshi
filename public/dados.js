@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T10:31:01",
- "updated_label": "01 Jan 2027 · 10:31",
+ "updated": "2027-01-01T10:41:00",
+ "updated_label": "01 Jan 2027 · 10:41",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 46,
-  "stake": 23.0,
-  "ev_avg": 27.0,
-  "odd_avg": 7.91,
-  "ev_expected": 6.21,
+  "n": 47,
+  "stake": 23.5,
+  "ev_avg": 27.1,
+  "odd_avg": 7.82,
+  "ev_expected": 6.36,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 46,
+  "aguardando": 47,
   "data": "2027-01-01"
  },
  "games": [
@@ -172,9 +172,9 @@ window.DADOS = {
    "home_color": "e31837",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 30.6,
-   "odd_avg": 9.13,
+   "n": 6,
+   "ev_avg": 30.7,
+   "odd_avg": 8.22,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -948,6 +948,76 @@ window.DADOS = {
    "rank": 11
   },
   {
+   "id": 47,
+   "player": "Bub Carrington",
+   "game": "27JAN01SASWAS",
+   "odd": 3.7,
+   "ev": 31.0,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T10:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.35,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 64,
+     "ticker": "KXNBAPTS-27JAN01SASWAS-WASBCARRINGTON7-5",
+     "player": "Bub Carrington",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-27JAN01SASWAS-WASBCARRINGTON7-2",
+     "player": "Bub Carrington",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 66,
+     "ticker": "KXNBAAST-27JAN01SASWAS-WASBCARRINGTON7-2",
+     "player": "Bub Carrington",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 74,
+     "ticker": "KXNBA3PT-27JAN01SASWAS-WASBCARRINGTON7-1",
+     "player": "Bub Carrington",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910235",
+   "player_id": "4845374",
+   "ok": 0,
+   "min": null,
+   "rank": 12
+  },
+  {
    "id": 28,
    "player": "Darius Garland",
    "game": "27JAN01LACTOR",
@@ -1015,7 +1085,7 @@ window.DADOS = {
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 13
   },
   {
    "id": 14,
@@ -1085,7 +1155,7 @@ window.DADOS = {
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 8,
@@ -1155,7 +1225,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 15
   },
   {
    "id": 42,
@@ -1225,7 +1295,7 @@ window.DADOS = {
    "player_id": "5093267",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 16
   },
   {
    "id": 29,
@@ -1295,7 +1365,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 16
+   "rank": 17
   },
   {
    "id": 9,
@@ -1365,7 +1435,7 @@ window.DADOS = {
    "player_id": "3078576",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": 30,
@@ -1435,7 +1505,7 @@ window.DADOS = {
    "player_id": "4395725",
    "ok": 0,
    "min": null,
-   "rank": 18
+   "rank": 19
   },
   {
    "id": 31,
@@ -1505,7 +1575,7 @@ window.DADOS = {
    "player_id": "3157465",
    "ok": 0,
    "min": null,
-   "rank": 19
+   "rank": 20
   },
   {
    "id": 18,
@@ -1575,7 +1645,7 @@ window.DADOS = {
    "player_id": "4432639",
    "ok": 0,
    "min": null,
-   "rank": 20
+   "rank": 21
   },
   {
    "id": 4,
@@ -1635,7 +1705,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 21
+   "rank": 22
   },
   {
    "id": 5,
@@ -1705,7 +1775,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 22
+   "rank": 23
   },
   {
    "id": 45,
@@ -1775,7 +1845,7 @@ window.DADOS = {
    "player_id": "4871144",
    "ok": 0,
    "min": null,
-   "rank": 23
+   "rank": 24
   },
   {
    "id": 36,
@@ -1845,7 +1915,7 @@ window.DADOS = {
    "player_id": "3064290",
    "ok": 0,
    "min": null,
-   "rank": 24
+   "rank": 25
   },
   {
    "id": 21,
@@ -1915,7 +1985,7 @@ window.DADOS = {
    "player_id": "4432165",
    "ok": 0,
    "min": null,
-   "rank": 25
+   "rank": 26
   },
   {
    "id": 16,
@@ -1985,7 +2055,7 @@ window.DADOS = {
    "player_id": "4432174",
    "ok": 0,
    "min": null,
-   "rank": 26
+   "rank": 27
   },
   {
    "id": 32,
@@ -2055,7 +2125,7 @@ window.DADOS = {
    "player_id": "1966",
    "ok": 0,
    "min": null,
-   "rank": 27
+   "rank": 28
   },
   {
    "id": 37,
@@ -2125,7 +2195,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 28
+   "rank": 29
   },
   {
    "id": 10,
@@ -2195,7 +2265,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 30
   },
   {
    "id": 38,
@@ -2265,7 +2335,7 @@ window.DADOS = {
    "player_id": "5107199",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 31
   },
   {
    "id": 43,
@@ -2335,7 +2405,7 @@ window.DADOS = {
    "player_id": "4702352",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 11,
@@ -2405,7 +2475,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 39,
@@ -2475,7 +2545,7 @@ window.DADOS = {
    "player_id": "5142718",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 12,
@@ -2545,7 +2615,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 19,
@@ -2615,7 +2685,7 @@ window.DADOS = {
    "player_id": "4066354",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 22,
@@ -2685,7 +2755,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 33,
@@ -2755,7 +2825,7 @@ window.DADOS = {
    "player_id": "3913176",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 46,
@@ -2825,7 +2895,7 @@ window.DADOS = {
    "player_id": "4397140",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 40,
@@ -2895,7 +2965,7 @@ window.DADOS = {
    "player_id": "4395625",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 17,
@@ -2955,7 +3025,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 41,
@@ -3025,7 +3095,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 23,
@@ -3095,7 +3165,7 @@ window.DADOS = {
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 15,
@@ -3155,7 +3225,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 34,
@@ -3225,7 +3295,7 @@ window.DADOS = {
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 44,
@@ -3295,7 +3365,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 6,
@@ -3365,20 +3435,20 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   }
  ],
  "nosso": {
-  "n": 311,
+  "n": 312,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 46,
+  "abertos": 47,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 8.99,
+  "odd_avg": 8.97,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -3455,12 +3525,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 46,
+    "pendentes": 47,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.91,
-    "ev_avg": 27.0,
+    "odd_avg": 7.82,
+    "ev_avg": 27.1,
     "cum": -14.37
    }
   ],
@@ -3528,17 +3598,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 46,
+    "n": 47,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 46,
+    "pendentes": 47,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.91,
-    "ev_avg": 27.0
+    "odd_avg": 7.82,
+    "ev_avg": 27.1
    }
   ],
   "curva": [
@@ -9712,6 +9782,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 2.65,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Bub Carrington",
+    "odd": 3.7,
+    "ev": 31.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.35,
     "pl": null
    }
   ]
