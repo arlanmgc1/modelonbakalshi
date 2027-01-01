@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T21:50:34",
- "updated_label": "31 Dec 2026 · 21:50",
+ "updated": "2026-12-31T22:00:35",
+ "updated_label": "31 Dec 2026 · 22:00",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -42,11 +42,11 @@
    "odd_avg": 14.46,
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
-   "period": 3,
+   "clock": "10:07",
+   "period": 4,
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231"
   },
@@ -327,10 +327,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "5101761",
@@ -770,7 +770,7 @@
      "ticker": "KXNBAPTS-26DEC31BKNSAC-BKNDSHARPE20-15",
      "player": "Day'Ron Sharpe",
      "need": 15,
-     "got": 2,
+     "got": 4,
      "met": false
     },
     {
@@ -807,15 +807,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "4432194",
    "ok": 0,
-   "min": "18",
+   "min": "20",
    "rank": 8
   },
   {
@@ -1287,10 +1287,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "4397688",
@@ -1890,7 +1890,7 @@
      "ticker": "KXNBAREB-26DEC31BKNSAC-BKNEDEMIN8-2",
      "player": "Egor Dëmin",
      "need": 2,
-     "got": 1,
+     "got": 0,
      "met": false
     },
     {
@@ -1900,22 +1900,22 @@
      "ticker": "KXNBAAST-26DEC31BKNSAC-BKNEDEMIN8-2",
      "player": "Egor Dëmin",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "5175643",
    "ok": 1,
-   "min": "12",
+   "min": "16",
    "rank": 24
   },
   {
@@ -3957,10 +3957,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "3064514",
@@ -4000,7 +4000,7 @@
      "ticker": "KXNBAREB-26DEC31BKNSAC-SACDACUFF5-4",
      "player": "Darius Acuff Jr.",
      "need": 4,
-     "got": 3,
+     "got": 2,
      "met": false
     },
     {
@@ -4027,10 +4027,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "5142620",
@@ -4517,10 +4517,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "5107173",
@@ -4587,10 +4587,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "3155942",
@@ -5277,15 +5277,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "27.0",
+   "clock": "10:07",
    "score": [
-    "97",
-    "74"
+    "101",
+    "83"
    ],
    "espn_event": "401910231",
    "player_id": "3064440",
    "ok": 2,
-   "min": "32",
+   "min": "33",
    "rank": 73
   },
   {
@@ -11474,11 +11474,11 @@
     "odd_avg": 10.28,
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
-    "period": 3,
+    "clock": "10:07",
+    "period": 4,
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231"
    },
@@ -11733,7 +11733,7 @@
       "ticker": "KXNBAREB-26DEC31BKNSAC-BKNEDEMIN8-2",
       "player": "Egor Dëmin",
       "need": 2,
-      "got": 1,
+      "got": 0,
       "met": false,
       "pm": 58
      },
@@ -11744,7 +11744,7 @@
       "ticker": "KXNBAAST-26DEC31BKNSAC-BKNEDEMIN8-4",
       "player": "Egor Dëmin",
       "need": 4,
-      "got": 2,
+      "got": 3,
       "met": false,
       "pm": 39
      },
@@ -11763,15 +11763,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "5175643",
     "ok": 1,
-    "min": "12",
+    "min": "16",
     "rank": 1
    },
    {
@@ -12640,15 +12640,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "3064440",
     "ok": 2,
-    "min": "32",
+    "min": "33",
     "rank": 13
    },
    {
@@ -13454,7 +13454,7 @@
       "ticker": "KXNBAPTS-26DEC31BKNSAC-BKNDSHARPE20-5",
       "player": "Day'Ron Sharpe",
       "need": 5,
-      "got": 2,
+      "got": 4,
       "met": false,
       "pm": 79
      },
@@ -13495,15 +13495,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "4432194",
     "ok": 1,
-    "min": "18",
+    "min": "20",
     "rank": 25
    },
    {
@@ -13632,10 +13632,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "3155942",
@@ -13706,10 +13706,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "3064514",
@@ -13917,10 +13917,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "5107173",
@@ -14542,7 +14542,7 @@
       "ticker": "KXNBAREB-26DEC31BKNSAC-SACDACUFF5-4",
       "player": "Darius Acuff Jr.",
       "need": 4,
-      "got": 3,
+      "got": 2,
       "met": false,
       "pm": 41
      },
@@ -14572,10 +14572,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "5142620",
@@ -16315,10 +16315,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "27.0",
+    "clock": "10:07",
     "score": [
-     "97",
-     "74"
+     "101",
+     "83"
     ],
     "espn_event": "401910231",
     "player_id": "4397688",
