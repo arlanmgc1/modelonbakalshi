@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T00:51:01",
- "updated_label": "01 Jan 2027 · 00:51",
+ "updated": "2027-01-01T01:00:48",
+ "updated_label": "01 Jan 2027 · 01:00",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -14,11 +14,11 @@
   "liquidados": 73,
   "greens": 8,
   "reds": 65,
-  "voids": 2,
+  "voids": 4,
   "lucro": -11.01,
   "stake_liq": 36.46,
   "roi": -30.2,
-  "vivos": 11,
+  "vivos": 9,
   "aguardando": 0,
   "data": "2026-12-31"
  },
@@ -42,11 +42,11 @@
    "odd_avg": 10.4,
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "period": 3,
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234"
   },
@@ -360,7 +360,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-25",
      "player": "Karl-Anthony Towns",
      "need": 25,
-     "got": 12,
+     "got": 14,
      "met": false
     },
     {
@@ -370,7 +370,7 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-12",
      "player": "Karl-Anthony Towns",
      "need": 12,
-     "got": 14,
+     "got": 15,
      "met": true
     },
     {
@@ -397,15 +397,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "3136195",
    "ok": 2,
-   "min": "21",
+   "min": "24",
    "rank": 2
   },
   {
@@ -430,7 +430,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXMBRIDGES22-15",
      "player": "Miles Bridges",
      "need": 15,
-     "got": 8,
+     "got": 9,
      "met": false
     },
     {
@@ -440,7 +440,7 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-PHXMBRIDGES22-6",
      "player": "Miles Bridges",
      "need": 6,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -450,7 +450,7 @@
      "ticker": "KXNBAAST-26DEC31NYKPHX-PHXMBRIDGES22-4",
      "player": "Miles Bridges",
      "need": 4,
-     "got": 4,
+     "got": 5,
      "met": true
     },
     {
@@ -467,15 +467,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "4066383",
    "ok": 1,
-   "min": "23",
+   "min": "27",
    "rank": 3
   },
   {
@@ -1707,10 +1707,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "4277869",
@@ -1910,22 +1910,22 @@
      "ticker": "KXNBABLK-26DEC31NYKPHX-PHXKMALUACH10-1",
      "player": "Khaman Maluach",
      "need": 1,
-     "got": 0,
-     "met": false
+     "got": 1,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "5203685",
-   "ok": 0,
-   "min": "10",
+   "ok": 1,
+   "min": "12",
    "rank": 24
   },
   {
@@ -2080,7 +2080,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-25",
      "player": "Jalen Brunson",
      "need": 25,
-     "got": 17,
+     "got": 19,
      "met": false
     },
     {
@@ -2100,22 +2100,22 @@
      "ticker": "KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-10",
      "player": "Jalen Brunson",
      "need": 10,
-     "got": 4,
+     "got": 5,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "3934672",
    "ok": 0,
-   "min": "25",
+   "min": "29",
    "rank": 27
   },
   {
@@ -3148,10 +3148,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:10",
-   "resultado": null,
-   "motivo": null,
+   "resultado": "void",
+   "motivo": "jogador não jogou (DNP) — Kalshi liquidou a perna em valor parcial",
    "pg": 7.99,
-   "pl": null,
+   "pl": 0.0,
    "legs": [
     {
      "stat": "PTS",
@@ -3194,13 +3194,13 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
+   "sit": "VOID",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "3907497",
@@ -4770,8 +4770,8 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-PHXOIGHODARO11-4",
      "player": "Oso Ighodaro",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
@@ -4787,15 +4787,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "4601023",
-   "ok": 1,
-   "min": "15",
+   "ok": 2,
+   "min": "16",
    "rank": 66
   },
   {
@@ -5090,7 +5090,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-25",
      "player": "Devin Booker",
      "need": 25,
-     "got": 26,
+     "got": 28,
      "met": true
     },
     {
@@ -5100,7 +5100,7 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-PHXDBOOKER15-2",
      "player": "Devin Booker",
      "need": 2,
-     "got": 4,
+     "got": 5,
      "met": true
     },
     {
@@ -5127,15 +5127,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "3136193",
    "ok": 3,
-   "min": "26",
+   "min": "29",
    "rank": 71
   },
   {
@@ -5197,15 +5197,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "3062679",
    "ok": 2,
-   "min": "26",
+   "min": "27",
    "rank": 72
   },
   {
@@ -5568,10 +5568,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:20",
-   "resultado": null,
-   "motivo": null,
+   "resultado": "void",
+   "motivo": "jogador não jogou (DNP) — Kalshi liquidou a perna em valor parcial",
    "pg": 3.64,
-   "pl": null,
+   "pl": 0.0,
    "legs": [
     {
      "stat": "PTS",
@@ -5604,13 +5604,13 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
+   "sit": "VOID",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "3934719",
@@ -5957,15 +5957,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "4:32",
+   "clock": "1:02",
    "score": [
-    "69",
-    "84"
+    "75",
+    "91"
    ],
    "espn_event": "401910234",
    "player_id": "4278585",
    "ok": 2,
-   "min": "23",
+   "min": "24",
    "rank": 83
   },
   {
@@ -6181,11 +6181,11 @@
  ],
  "nosso": {
   "n": 265,
-  "liquidados": 254,
+  "liquidados": 256,
   "greens": 36,
   "reds": 210,
-  "voids": 8,
-  "abertos": 11,
+  "voids": 10,
+  "abertos": 9,
   "stake": 122.48,
   "lucro": -13.26,
   "roi": -10.8,
@@ -6249,8 +6249,8 @@
     "liquidados": 73,
     "greens": 8,
     "reds": 65,
-    "voids": 2,
-    "pendentes": 11,
+    "voids": 4,
+    "pendentes": 9,
     "stake": 36.46,
     "lucro": -11.02,
     "roi": -30.2,
@@ -6312,8 +6312,8 @@
     "liquidados": 73,
     "greens": 8,
     "reds": 65,
-    "voids": 2,
-    "pendentes": 11,
+    "voids": 4,
+    "pendentes": 9,
     "stake": 36.46,
     "lucro": -11.02,
     "roi": -30.2,
@@ -11281,10 +11281,10 @@
     "player": "Dejounte Murray",
     "odd": 16.99,
     "ev": 24.7,
-    "res": null,
+    "res": "void",
     "unidade": 0.5,
     "pg": 7.99,
-    "pl": null
+    "pl": 0.0
    },
    {
     "data": "2026-12-31",
@@ -11531,10 +11531,10 @@
     "player": "OG Anunoby",
     "odd": 8.28,
     "ev": 20.4,
-    "res": null,
+    "res": "void",
     "unidade": 0.5,
     "pg": 3.64,
-    "pl": null
+    "pl": 0.0
    },
    {
     "data": "2026-12-31",
@@ -11944,11 +11944,11 @@
    "liquidados": 56,
    "greens": 3,
    "reds": 53,
-   "voids": 2,
+   "voids": 4,
    "lucro": -17.27,
    "stake_liq": 28.0,
    "roi": -61.7,
-   "vivos": 7,
+   "vivos": 5,
    "aguardando": 0,
    "data": "2026-12-31"
   },
@@ -11972,11 +11972,11 @@
     "odd_avg": 10.83,
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "period": 3,
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234"
    },
@@ -14311,7 +14311,7 @@
       "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-15",
       "player": "Karl-Anthony Towns",
       "need": 15,
-      "got": 12,
+      "got": 14,
       "met": false,
       "pm": 79
      },
@@ -14322,7 +14322,7 @@
       "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-10",
       "player": "Karl-Anthony Towns",
       "need": 10,
-      "got": 14,
+      "got": 15,
       "met": true,
       "pm": 87
      },
@@ -14341,15 +14341,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "3136195",
     "ok": 1,
-    "min": "21",
+    "min": "24",
     "rank": 30
    },
    {
@@ -14436,10 +14436,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:11",
-    "resultado": null,
-    "motivo": null,
+    "resultado": "void",
+    "motivo": "jogador não jogou (DNP) — Kalshi liquidou a perna em valor parcial",
     "pg": 9.73,
-    "pl": null,
+    "pl": 0.0,
     "legs": [
      {
       "stat": "PTS",
@@ -14486,13 +14486,13 @@
       "pm": 72
      }
     ],
-    "sit": "VIVO",
+    "sit": "VOID",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "3907497",
@@ -15325,7 +15325,7 @@
       "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-20",
       "player": "Jalen Brunson",
       "need": 20,
-      "got": 17,
+      "got": 19,
       "met": false,
       "pm": 77
      },
@@ -15347,7 +15347,7 @@
       "ticker": "KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-6",
       "player": "Jalen Brunson",
       "need": 6,
-      "got": 4,
+      "got": 5,
       "met": false,
       "pm": 51
      },
@@ -15366,15 +15366,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "3934672",
     "ok": 1,
-    "min": "25",
+    "min": "29",
     "rank": 44
    },
    {
@@ -15473,7 +15473,7 @@
       "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXMBRIDGES22-10",
       "player": "Miles Bridges",
       "need": 10,
-      "got": 8,
+      "got": 9,
       "met": false,
       "pm": 74
      },
@@ -15484,8 +15484,8 @@
       "ticker": "KXNBAREB-26DEC31NYKPHX-PHXMBRIDGES22-4",
       "player": "Miles Bridges",
       "need": 4,
-      "got": 3,
-      "met": false,
+      "got": 4,
+      "met": true,
       "pm": 85
      },
      {
@@ -15495,7 +15495,7 @@
       "ticker": "KXNBAAST-26DEC31NYKPHX-PHXMBRIDGES22-4",
       "player": "Miles Bridges",
       "need": 4,
-      "got": 4,
+      "got": 5,
       "met": true,
       "pm": 36
      }
@@ -15503,15 +15503,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "4066383",
-    "ok": 1,
-    "min": "23",
+    "ok": 2,
+    "min": "27",
     "rank": 46
    },
    {
@@ -15673,7 +15673,7 @@
       "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-20",
       "player": "Devin Booker",
       "need": 20,
-      "got": 26,
+      "got": 28,
       "met": true,
       "pm": 74
      },
@@ -15684,7 +15684,7 @@
       "ticker": "KXNBAREB-26DEC31NYKPHX-PHXDBOOKER15-2",
       "player": "Devin Booker",
       "need": 2,
-      "got": 4,
+      "got": 5,
       "met": true,
       "pm": 72
      },
@@ -15714,15 +15714,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "3136193",
     "ok": 3,
-    "min": "26",
+    "min": "29",
     "rank": 49
    },
    {
@@ -16464,10 +16464,10 @@
     "fav": 3,
     "unit": 0.5,
     "data": "2026-12-31T10:52",
-    "resultado": null,
-    "motivo": null,
+    "resultado": "void",
+    "motivo": "jogador não jogou (DNP) — Kalshi liquidou a perna em valor parcial",
     "pg": 3.76,
-    "pl": null,
+    "pl": 0.0,
     "legs": [
      {
       "stat": "PTS",
@@ -16514,13 +16514,13 @@
       "pm": 26
      }
     ],
-    "sit": "VIVO",
+    "sit": "VOID",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "3934719",
@@ -16665,15 +16665,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "4:32",
+    "clock": "1:02",
     "score": [
-     "69",
-     "84"
+     "75",
+     "91"
     ],
     "espn_event": "401910234",
     "player_id": "4278585",
     "ok": 3,
-    "min": "23",
+    "min": "24",
     "rank": 62
    },
    {
@@ -16901,11 +16901,11 @@
   ],
   "modelo": {
    "n": 123,
-   "liquidados": 116,
+   "liquidados": 118,
    "greens": 7,
    "reds": 106,
-   "voids": 3,
-   "abertos": 7,
+   "voids": 5,
+   "abertos": 5,
    "stake": 56.5,
    "lucro": -33.12,
    "roi": -58.6,
@@ -16953,8 +16953,8 @@
      "liquidados": 56,
      "greens": 3,
      "reds": 53,
-     "voids": 2,
-     "pendentes": 7,
+     "voids": 4,
+     "pendentes": 5,
      "stake": 28.0,
      "lucro": -17.27,
      "roi": -61.7,
@@ -17001,8 +17001,8 @@
      "liquidados": 56,
      "greens": 3,
      "reds": 53,
-     "voids": 2,
-     "pendentes": 7,
+     "voids": 4,
+     "pendentes": 5,
      "stake": 28.0,
      "lucro": -17.27,
      "roi": -61.7,
@@ -19044,10 +19044,10 @@
      "player": "Dejounte Murray",
      "odd": 20.46,
      "ev": 17.0,
-     "res": null,
+     "res": "void",
      "unidade": 0.5,
      "pg": 9.73,
-     "pl": null
+     "pl": 0.0
     },
     {
      "data": "2026-12-31",
@@ -19414,10 +19414,10 @@
      "player": "OG Anunoby",
      "odd": 8.51,
      "ev": 10.6,
-     "res": null,
+     "res": "void",
      "unidade": 0.5,
      "pg": 3.76,
-     "pl": null
+     "pl": 0.0
     },
     {
      "data": "2026-12-31",
