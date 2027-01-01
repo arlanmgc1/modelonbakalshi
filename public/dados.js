@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T10:51:00",
- "updated_label": "01 Jan 2027 · 10:51",
+ "updated": "2027-01-01T11:01:00",
+ "updated_label": "01 Jan 2027 · 11:01",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 47,
-  "stake": 23.5,
-  "ev_avg": 27.1,
-  "odd_avg": 7.82,
-  "ev_expected": 6.36,
+  "n": 48,
+  "stake": 24.0,
+  "ev_avg": 27.0,
+  "odd_avg": 7.94,
+  "ev_expected": 6.48,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 47,
+  "aguardando": 48,
   "data": "2027-01-01"
  },
  "games": [
@@ -118,9 +118,9 @@ window.DADOS = {
    "home_color": "1d428a",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 27.5,
-   "odd_avg": 7.64,
+   "n": 9,
+   "ev_avg": 27.1,
+   "odd_avg": 8.29,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2128,6 +2128,76 @@ window.DADOS = {
    "rank": 28
   },
   {
+   "id": 48,
+   "player": "Wendell Carter Jr.",
+   "game": "27JAN01ORLDET",
+   "odd": 13.48,
+   "ev": 23.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T11:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.24,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 21,
+     "ticker": "KXNBAPTS-27JAN01ORLDET-ORLWCARTER34-15",
+     "player": "Wendell Carter Jr.",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-27JAN01ORLDET-ORLWCARTER34-6",
+     "player": "Wendell Carter Jr.",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 51,
+     "ticker": "KXNBAAST-27JAN01ORLDET-ORLWCARTER34-2",
+     "player": "Wendell Carter Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 61,
+     "ticker": "KXNBA3PT-27JAN01ORLDET-ORLWCARTER34-1",
+     "player": "Wendell Carter Jr.",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236",
+   "player_id": "4277847",
+   "ok": 0,
+   "min": null,
+   "rank": 29
+  },
+  {
    "id": 37,
    "player": "Joel Embiid",
    "game": "27JAN01PHIMIL",
@@ -2195,7 +2265,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 30
   },
   {
    "id": 10,
@@ -2265,7 +2335,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 31
   },
   {
    "id": 38,
@@ -2335,7 +2405,7 @@ window.DADOS = {
    "player_id": "5107199",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 43,
@@ -2405,7 +2475,7 @@ window.DADOS = {
    "player_id": "4702352",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 11,
@@ -2475,7 +2545,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 39,
@@ -2545,7 +2615,7 @@ window.DADOS = {
    "player_id": "5142718",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 12,
@@ -2615,7 +2685,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 19,
@@ -2685,7 +2755,7 @@ window.DADOS = {
    "player_id": "4066354",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 22,
@@ -2755,7 +2825,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 33,
@@ -2825,7 +2895,7 @@ window.DADOS = {
    "player_id": "3913176",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 46,
@@ -2895,7 +2965,7 @@ window.DADOS = {
    "player_id": "4397140",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 40,
@@ -2965,7 +3035,7 @@ window.DADOS = {
    "player_id": "4395625",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 17,
@@ -3025,7 +3095,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 41,
@@ -3095,7 +3165,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 23,
@@ -3165,7 +3235,7 @@ window.DADOS = {
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 15,
@@ -3225,7 +3295,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 34,
@@ -3295,7 +3365,7 @@ window.DADOS = {
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 44,
@@ -3365,7 +3435,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 6,
@@ -3435,20 +3505,20 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   }
  ],
  "nosso": {
-  "n": 312,
+  "n": 313,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 47,
+  "abertos": 48,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 8.97,
+  "odd_avg": 8.98,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -3525,12 +3595,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 47,
+    "pendentes": 48,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.82,
-    "ev_avg": 27.1,
+    "odd_avg": 7.94,
+    "ev_avg": 27.0,
     "cum": -14.37
    }
   ],
@@ -3598,17 +3668,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 47,
+    "n": 48,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 47,
+    "pendentes": 48,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.82,
-    "ev_avg": 27.1
+    "odd_avg": 7.94,
+    "ev_avg": 27.0
    }
   ],
   "curva": [
@@ -9792,6 +9862,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.35,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Wendell Carter Jr.",
+    "odd": 13.48,
+    "ev": 23.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.24,
     "pl": null
    }
   ]
