@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T20:41:14",
- "updated_label": "01 Jan 2027 · 20:41",
+ "updated": "2027-01-01T20:51:21",
+ "updated_label": "01 Jan 2027 · 20:51",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -176,12 +176,12 @@
    "ev_avg": 28.6,
    "odd_avg": 8.87,
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "period": 3,
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235"
   }
@@ -219,7 +219,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-10",
      "player": "Victor Wembanyama",
      "need": 10,
-     "got": 5,
+     "got": 9,
      "met": false
     },
     {
@@ -245,16 +245,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "5104157",
    "ok": 0,
-   "min": "19",
+   "min": "23",
    "rank": 1
   },
   {
@@ -829,7 +829,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-WASTYOUNG3-15",
      "player": "Trae Young",
      "need": 15,
-     "got": 12,
+     "got": 14,
      "met": false
     },
     {
@@ -839,7 +839,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-WASTYOUNG3-2",
      "player": "Trae Young",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -849,7 +849,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-WASTYOUNG3-12",
      "player": "Trae Young",
      "need": 12,
-     "got": 6,
+     "got": 7,
      "met": false
     },
     {
@@ -865,16 +865,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "4277905",
    "ok": 1,
-   "min": "24",
+   "min": "28",
    "rank": 10
   },
   {
@@ -935,11 +935,11 @@
    ],
    "sit": "VOID",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "4845367",
@@ -1249,7 +1249,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-WASBCARRINGTON7-5",
      "player": "Bub Carrington",
      "need": 5,
-     "got": 6,
+     "got": 8,
      "met": true
     },
     {
@@ -1269,7 +1269,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-WASBCARRINGTON7-2",
      "player": "Bub Carrington",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -1285,16 +1285,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "4845374",
    "ok": 3,
-   "min": "18",
+   "min": "20",
    "rank": 16
   },
   {
@@ -1985,16 +1985,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "4395630",
    "ok": 2,
-   "min": "24",
+   "min": "25",
    "rank": 26
   },
   {
@@ -2709,8 +2709,8 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-SASTHARRIS23-15",
      "player": "Tobias Harris",
      "need": 15,
-     "got": 11,
-     "met": false
+     "got": 18,
+     "met": true
     },
     {
      "stat": "REB",
@@ -2719,7 +2719,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-SASTHARRIS23-8",
      "player": "Tobias Harris",
      "need": 8,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -2729,8 +2729,8 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-SASTHARRIS23-2",
      "player": "Tobias Harris",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -2739,22 +2739,22 @@
      "ticker": "KXNBA3PT-27JAN01SASWAS-SASTHARRIS23-1",
      "player": "Tobias Harris",
      "need": 1,
-     "got": 1,
+     "got": 2,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "6440",
-   "ok": 1,
-   "min": "12",
+   "ok": 3,
+   "min": "18",
    "rank": 37
   },
   {
@@ -3339,7 +3339,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-WASADYBANTSA4-15",
      "player": "AJ Dybantsa",
      "need": 15,
-     "got": 18,
+     "got": 20,
      "met": true
     },
     {
@@ -3375,16 +3375,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "5142718",
    "ok": 3,
-   "min": "26",
+   "min": "28",
    "rank": 46
   },
   {
@@ -3769,7 +3769,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-WASASARR20-6",
      "player": "Alex Sarr",
      "need": 6,
-     "got": 2,
+     "got": 3,
      "met": false
     },
     {
@@ -3789,22 +3789,22 @@
      "ticker": "KXNBASTL-27JAN01SASWAS-WASASARR20-2",
      "player": "Alex Sarr",
      "need": 2,
-     "got": 0,
-     "met": false
+     "got": 2,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "5160992",
-   "ok": 0,
-   "min": "19",
+   "ok": 1,
+   "min": "23",
    "rank": 52
   },
   {
@@ -4029,7 +4029,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDHARPER2-15",
      "player": "Dylan Harper",
      "need": 15,
-     "got": 17,
+     "got": 21,
      "met": true
     },
     {
@@ -4039,7 +4039,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-SASDHARPER2-4",
      "player": "Dylan Harper",
      "need": 4,
-     "got": 5,
+     "got": 6,
      "met": true
     },
     {
@@ -4049,7 +4049,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-SASDHARPER2-8",
      "player": "Dylan Harper",
      "need": 8,
-     "got": 9,
+     "got": 10,
      "met": true
     },
     {
@@ -4065,16 +4065,16 @@
    ],
    "sit": "GREEN!",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:14",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "83",
-    "62"
+    "99",
+    "73"
    ],
    "espn_event": "401910235",
    "player_id": "5037871",
    "ok": 4,
-   "min": "23",
+   "min": "25",
    "rank": 56
   },
   {
@@ -11334,12 +11334,12 @@
     "ev_avg": 29.2,
     "odd_avg": 11.87,
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:14",
+    "desc": "End of Period",
+    "clock": "0.0",
     "period": 3,
     "score": [
-     "83",
-     "62"
+     "99",
+     "73"
     ],
     "espn_event": "401910235"
    }
@@ -11589,7 +11589,7 @@
       "ticker": "KXNBAPTS-27JAN01SASWAS-WASTYOUNG3-10",
       "player": "Trae Young",
       "need": 10,
-      "got": 12,
+      "got": 14,
       "met": true,
       "pm": 86
      },
@@ -11600,7 +11600,7 @@
       "ticker": "KXNBAREB-27JAN01SASWAS-WASTYOUNG3-2",
       "player": "Trae Young",
       "need": 2,
-      "got": 2,
+      "got": 3,
       "met": true,
       "pm": 74
      },
@@ -11611,7 +11611,7 @@
       "ticker": "KXNBAAST-27JAN01SASWAS-WASTYOUNG3-10",
       "player": "Trae Young",
       "need": 10,
-      "got": 6,
+      "got": 7,
       "met": false,
       "pm": 45
      },
@@ -11629,16 +11629,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:14",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "83",
-     "62"
+     "99",
+     "73"
     ],
     "espn_event": "401910235",
     "player_id": "4277905",
     "ok": 2,
-    "min": "24",
+    "min": "28",
     "rank": 4
    },
    {
@@ -12284,16 +12284,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:14",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "83",
-     "62"
+     "99",
+     "73"
     ],
     "espn_event": "401910235",
     "player_id": "4395630",
     "ok": 1,
-    "min": "24",
+    "min": "25",
     "rank": 13
    },
    {
@@ -12540,7 +12540,7 @@
       "ticker": "KXNBAREB-27JAN01SASWAS-SASVWEMBANYAMA1-10",
       "player": "Victor Wembanyama",
       "need": 10,
-      "got": 5,
+      "got": 9,
       "met": false,
       "pm": 71
      },
@@ -12569,16 +12569,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:14",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "83",
-     "62"
+     "99",
+     "73"
     ],
     "espn_event": "401910235",
     "player_id": "5104157",
     "ok": 0,
-    "min": "19",
+    "min": "23",
     "rank": 17
    },
    {
@@ -12740,7 +12740,7 @@
       "ticker": "KXNBAPTS-27JAN01SASWAS-SASTHARRIS23-10",
       "player": "Tobias Harris",
       "need": 10,
-      "got": 11,
+      "got": 18,
       "met": true,
       "pm": 65
      },
@@ -12751,7 +12751,7 @@
       "ticker": "KXNBAREB-27JAN01SASWAS-SASTHARRIS23-8",
       "player": "Tobias Harris",
       "need": 8,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 35
      },
@@ -12762,8 +12762,8 @@
       "ticker": "KXNBAAST-27JAN01SASWAS-SASTHARRIS23-2",
       "player": "Tobias Harris",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 45
      },
      {
@@ -12773,23 +12773,23 @@
       "ticker": "KXNBA3PT-27JAN01SASWAS-SASTHARRIS23-1",
       "player": "Tobias Harris",
       "need": 1,
-      "got": 1,
+      "got": 2,
       "met": true,
       "pm": 75
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:14",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "83",
-     "62"
+     "99",
+     "73"
     ],
     "espn_event": "401910235",
     "player_id": "6440",
-    "ok": 2,
-    "min": "12",
+    "ok": 3,
+    "min": "18",
     "rank": 20
    },
    {
@@ -13783,11 +13783,11 @@
     ],
     "sit": "VOID",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:14",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "83",
-     "62"
+     "99",
+     "73"
     ],
     "espn_event": "401910235",
     "player_id": "4845367",
