@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T05:30:56",
- "updated_label": "01 Jan 2027 · 05:30",
+ "updated": "2027-01-01T05:40:53",
+ "updated_label": "01 Jan 2027 · 05:40",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 22,
-  "stake": 11.0,
-  "ev_avg": 27.3,
-  "odd_avg": 7.14,
-  "ev_expected": 3.0,
+  "n": 23,
+  "stake": 11.5,
+  "ev_avg": 27.0,
+  "odd_avg": 6.95,
+  "ev_expected": 3.11,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 22,
+  "aguardando": 23,
   "data": "2027-01-01"
  },
  "games": [
@@ -91,9 +91,9 @@ window.DADOS = {
    "home_color": "1d428a",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 30.2,
-   "odd_avg": 7.13,
+   "n": 3,
+   "ev_avg": 27.0,
+   "odd_avg": 5.65,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -1477,6 +1477,76 @@ window.DADOS = {
    "rank": 20
   },
   {
+   "id": 23,
+   "player": "Nikola Vučević",
+   "game": "27JAN01ORLDET",
+   "odd": 2.69,
+   "ev": 20.7,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-01T05:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 0.85,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 82,
+     "ticker": "KXNBAPTS-27JAN01ORLDET-ORLNVUCEVIC9-5",
+     "player": "Nikola Vučević",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 76,
+     "ticker": "KXNBAREB-27JAN01ORLDET-ORLNVUCEVIC9-6",
+     "player": "Nikola Vučević",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 74,
+     "ticker": "KXNBAAST-27JAN01ORLDET-ORLNVUCEVIC9-2",
+     "player": "Nikola Vučević",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-27JAN01ORLDET-ORLNVUCEVIC9-1",
+     "player": "Nikola Vučević",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236",
+   "player_id": "6478",
+   "ok": 0,
+   "min": null,
+   "rank": 21
+  },
+  {
    "id": 15,
    "player": "Zaccharie Risacher",
    "game": "27JAN01DALHOU",
@@ -1534,7 +1604,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 21
+   "rank": 22
   },
   {
    "id": 6,
@@ -1604,20 +1674,20 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 22
+   "rank": 23
   }
  ],
  "nosso": {
-  "n": 287,
+  "n": 288,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 22,
+  "abertos": 23,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.02,
+  "odd_avg": 9.0,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -1694,12 +1764,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 22,
+    "pendentes": 23,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.14,
-    "ev_avg": 27.3,
+    "odd_avg": 6.95,
+    "ev_avg": 27.0,
     "cum": -14.37
    }
   ],
@@ -1767,17 +1837,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 22,
+    "n": 23,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 22,
+    "pendentes": 23,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.14,
-    "ev_avg": 27.3
+    "odd_avg": 6.95,
+    "ev_avg": 27.0
    }
   ],
   "curva": [
@@ -7712,6 +7782,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 1.22,
     "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Nikola Vučević",
+    "odd": 2.69,
+    "ev": 20.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.85,
+    "pl": null
    }
   ]
  },
@@ -7723,11 +7803,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 10,
-   "stake": 5.0,
-   "ev_avg": 25.2,
-   "odd_avg": 11.09,
-   "ev_expected": 1.26,
+   "n": 11,
+   "stake": 5.5,
+   "ev_avg": 27.1,
+   "odd_avg": 10.86,
+   "ev_expected": 1.49,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -7736,7 +7816,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 10,
+   "aguardando": 11,
    "data": "2027-01-01"
   },
   "games": [
@@ -7808,9 +7888,9 @@ window.DADOS = {
     "home_color": "1d428a",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 32.3,
-    "odd_avg": 10.43,
+    "n": 3,
+    "ev_avg": 36.8,
+    "odd_avg": 9.79,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -7898,6 +7978,80 @@ window.DADOS = {
     "rank": 1
    },
    {
+    "id": 11,
+    "player": "Desmond Bane",
+    "game": "27JAN01ORLDET",
+    "odd": 8.52,
+    "ev": 45.7,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T05:40",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.76,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 48,
+      "ticker": "KXNBAPTS-27JAN01ORLDET-ORLDBANE3-20",
+      "player": "Desmond Bane",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 53
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 86,
+      "ticker": "KXNBAREB-27JAN01ORLDET-ORLDBANE3-2",
+      "player": "Desmond Bane",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 87
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 86,
+      "ticker": "KXNBAAST-27JAN01ORLDET-ORLDBANE3-2",
+      "player": "Desmond Bane",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     },
+     {
+      "stat": "3PT",
+      "line": "5+ 3pt",
+      "ask": 25,
+      "ticker": "KXNBA3PT-27JAN01ORLDET-ORLDBANE3-5",
+      "player": "Desmond Bane",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 37
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910236",
+    "player_id": "4066320",
+    "ok": 0,
+    "min": null,
+    "rank": 2
+   },
+   {
     "id": 9,
     "player": "Wendell Carter Jr.",
     "game": "27JAN01ORLDET",
@@ -7969,7 +8123,7 @@ window.DADOS = {
     "player_id": "4277847",
     "ok": 0,
     "min": null,
-    "rank": 2
+    "rank": 3
    },
    {
     "id": 2,
@@ -8032,7 +8186,7 @@ window.DADOS = {
     "player_id": "4871144",
     "ok": 0,
     "min": null,
-    "rank": 3
+    "rank": 4
    },
    {
     "id": 10,
@@ -8106,7 +8260,7 @@ window.DADOS = {
     "player_id": "4712849",
     "ok": 0,
     "min": null,
-    "rank": 4
+    "rank": 5
    },
    {
     "id": 3,
@@ -8180,7 +8334,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 0,
     "min": null,
-    "rank": 5
+    "rank": 6
    },
    {
     "id": 7,
@@ -8254,7 +8408,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 6
+    "rank": 7
    },
    {
     "id": 4,
@@ -8328,7 +8482,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 7
+    "rank": 8
    },
    {
     "id": 5,
@@ -8402,7 +8556,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 8
+    "rank": 9
    },
    {
     "id": 8,
@@ -8465,7 +8619,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 9
+    "rank": 10
    },
    {
     "id": 6,
@@ -8539,21 +8693,21 @@ window.DADOS = {
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 10
+    "rank": 11
    }
   ],
   "modelo": {
-   "n": 133,
+   "n": 134,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 10,
+   "abertos": 11,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.66,
-   "ev_avg": 33.9,
+   "odd_avg": 11.63,
+   "ev_avg": 34.0,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -8613,12 +8767,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 10,
+     "pendentes": 11,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.09,
-     "ev_avg": 25.2,
+     "odd_avg": 10.85,
+     "ev_avg": 27.1,
      "cum": -33.41
     }
    ],
@@ -8671,17 +8825,17 @@ window.DADOS = {
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 10,
+     "n": 11,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 10,
+     "pendentes": 11,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.09,
-     "ev_avg": 25.2
+     "odd_avg": 10.85,
+     "ev_avg": 27.1
     }
    ],
    "curva": [
@@ -11431,6 +11585,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 4.16,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Desmond Bane",
+     "odd": 8.52,
+     "ev": 45.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.76,
      "pl": null
     }
    ],
