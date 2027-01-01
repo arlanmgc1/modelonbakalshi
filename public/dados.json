@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T18:31:07",
- "updated_label": "01 Jan 2027 · 18:31",
+ "updated": "2027-01-01T18:41:25",
+ "updated_label": "01 Jan 2027 · 18:41",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -10604,11 +10604,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 32,
-   "stake": 16.0,
-   "ev_avg": 30.5,
-   "odd_avg": 12.05,
-   "ev_expected": 4.88,
+   "n": 33,
+   "stake": 16.5,
+   "ev_avg": 30.2,
+   "odd_avg": 12.01,
+   "ev_expected": 4.97,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -10617,7 +10617,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 32,
+   "aguardando": 33,
    "data": "2027-01-01"
   },
   "games": [
@@ -10770,9 +10770,9 @@
     "home_color": "e31837",
     "tip": "",
     "date": "",
-    "n": 4,
-    "ev_avg": 31.5,
-    "odd_avg": 12.19,
+    "n": 5,
+    "ev_avg": 29.2,
+    "odd_avg": 11.87,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12085,6 +12085,80 @@
     "rank": 18
    },
    {
+    "id": 33,
+    "player": "Tobias Harris",
+    "game": "27JAN01SASWAS",
+    "odd": 10.63,
+    "ev": 19.9,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2027-01-01T18:41",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.81,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 60,
+      "ticker": "KXNBAPTS-27JAN01SASWAS-SASTHARRIS23-10",
+      "player": "Tobias Harris",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 65
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 25,
+      "ticker": "KXNBAREB-27JAN01SASWAS-SASTHARRIS23-8",
+      "player": "Tobias Harris",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 35
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 61,
+      "ticker": "KXNBAAST-27JAN01SASWAS-SASTHARRIS23-2",
+      "player": "Tobias Harris",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 45
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 68,
+      "ticker": "KXNBA3PT-27JAN01SASWAS-SASTHARRIS23-1",
+      "player": "Tobias Harris",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 75
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910235",
+    "player_id": "6440",
+    "ok": 0,
+    "min": null,
+    "rank": 19
+   },
+   {
     "id": 3,
     "player": "Jabari Smith Jr.",
     "game": "27JAN01DALHOU",
@@ -12156,7 +12230,7 @@
     "player_id": "4432639",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 25,
@@ -12230,7 +12304,7 @@
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 12,
@@ -12304,7 +12378,7 @@
     "player_id": "4432165",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 7,
@@ -12378,7 +12452,7 @@
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 26,
@@ -12452,7 +12526,7 @@
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 13,
@@ -12515,7 +12589,7 @@
     "player_id": "4397140",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 4,
@@ -12589,7 +12663,7 @@
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 29,
@@ -12663,7 +12737,7 @@
     "player_id": "3059318",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 32,
@@ -12737,7 +12811,7 @@
     "player_id": "4432174",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 5,
@@ -12811,7 +12885,7 @@
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 8,
@@ -12874,7 +12948,7 @@
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 27,
@@ -12948,7 +13022,7 @@
     "player_id": "4845367",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 30,
@@ -13022,7 +13096,7 @@
     "player_id": "4684740",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 6,
@@ -13096,21 +13170,21 @@
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    }
   ],
   "modelo": {
-   "n": 155,
+   "n": 156,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 32,
+   "abertos": 33,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
    "odd_avg": 11.77,
-   "ev_avg": 33.8,
+   "ev_avg": 33.7,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -13170,12 +13244,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 32,
+     "pendentes": 33,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.05,
-     "ev_avg": 30.5,
+     "odd_avg": 12.01,
+     "ev_avg": 30.2,
      "cum": -33.41
     }
    ],
@@ -13228,17 +13302,17 @@
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 32,
+     "n": 33,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 32,
+     "pendentes": 33,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.05,
-     "ev_avg": 30.5
+     "odd_avg": 12.01,
+     "ev_avg": 30.2
     }
    ],
    "curva": [
@@ -16208,6 +16282,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 7.02,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Tobias Harris",
+     "odd": 10.63,
+     "ev": 19.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.81,
      "pl": null
     }
    ],
