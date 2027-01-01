@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T03:20:52",
- "updated_label": "01 Jan 2027 · 03:20",
+ "updated": "2027-01-01T03:30:51",
+ "updated_label": "01 Jan 2027 · 03:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 14,
-  "stake": 7.0,
-  "ev_avg": 28.9,
-  "odd_avg": 7.78,
-  "ev_expected": 2.02,
+  "n": 15,
+  "stake": 7.5,
+  "ev_avg": 28.3,
+  "odd_avg": 7.48,
+  "ev_expected": 2.12,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 14,
+  "aguardando": 15,
   "data": "2027-01-01"
  },
  "games": [
@@ -64,9 +64,9 @@ window.DADOS = {
    "home_color": "ce0e2d",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 29.0,
-   "odd_avg": 9.99,
+   "n": 7,
+   "ev_avg": 27.8,
+   "odd_avg": 9.04,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -970,6 +970,66 @@ window.DADOS = {
    "rank": 13
   },
   {
+   "id": 15,
+   "player": "Zaccharie Risacher",
+   "game": "27JAN01DALHOU",
+   "odd": 3.34,
+   "ev": 20.4,
+   "n": 3,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T03:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.17,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 74,
+     "ticker": "KXNBAPTS-27JAN01DALHOU-DALZRISACHER10-10",
+     "player": "Zaccharie Risacher",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 71,
+     "ticker": "KXNBAREB-27JAN01DALHOU-DALZRISACHER10-4",
+     "player": "Zaccharie Risacher",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 50,
+     "ticker": "KXNBAAST-27JAN01DALHOU-DALZRISACHER10-2",
+     "player": "Zaccharie Risacher",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910239",
+   "player_id": "5211175",
+   "ok": 0,
+   "min": null,
+   "rank": 14
+  },
+  {
    "id": 6,
    "player": "Santi Aldama",
    "game": "27JAN01DALHOU",
@@ -1037,21 +1097,21 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 15
   }
  ],
  "nosso": {
-  "n": 279,
+  "n": 280,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 14,
+  "abertos": 15,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.1,
-  "ev_avg": 26.8,
+  "odd_avg": 9.08,
+  "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
   "hist": [
@@ -1127,12 +1187,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 14,
+    "pendentes": 15,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.78,
-    "ev_avg": 28.9,
+    "odd_avg": 7.48,
+    "ev_avg": 28.3,
     "cum": -14.37
    }
   ],
@@ -1200,17 +1260,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 14,
+    "n": 15,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 14,
+    "pendentes": 15,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.78,
-    "ev_avg": 28.9
+    "odd_avg": 7.48,
+    "ev_avg": 28.3
    }
   ],
   "curva": [
@@ -7064,6 +7124,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 3.77,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Zaccharie Risacher",
+    "odd": 3.34,
+    "ev": 20.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.17,
     "pl": null
    }
   ]
