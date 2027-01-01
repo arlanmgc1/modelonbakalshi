@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T16:41:03",
- "updated_label": "01 Jan 2027 · 16:41",
+ "updated": "2027-01-01T16:51:04",
+ "updated_label": "01 Jan 2027 · 16:51",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 53,
-  "stake": 26.5,
-  "ev_avg": 26.7,
-  "odd_avg": 8.21,
-  "ev_expected": 7.07,
+  "n": 54,
+  "stake": 27.0,
+  "ev_avg": 26.6,
+  "odd_avg": 8.23,
+  "ev_expected": 7.18,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 53,
+  "aguardando": 54,
   "data": "2027-01-01"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "4e008e",
    "tip": "",
    "date": "",
-   "n": 12,
-   "ev_avg": 26.7,
-   "odd_avg": 5.86,
+   "n": 13,
+   "ev_avg": 26.2,
+   "odd_avg": 6.16,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3378,6 +3378,76 @@ window.DADOS = {
    "rank": 46
   },
   {
+   "id": 54,
+   "player": "Jordan Walsh",
+   "game": "27JAN01BOSUTA",
+   "odd": 9.66,
+   "ev": 20.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T16:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.33,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 63,
+     "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSJWALSH27-5",
+     "player": "Jordan Walsh",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 53,
+     "ticker": "KXNBAREB-27JAN01BOSUTA-BOSJWALSH27-4",
+     "player": "Jordan Walsh",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 31,
+     "ticker": "KXNBAAST-27JAN01BOSUTA-BOSJWALSH27-2",
+     "player": "Jordan Walsh",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 66,
+     "ticker": "KXNBA3PT-27JAN01BOSUTA-BOSJWALSH27-1",
+     "player": "Jordan Walsh",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910240",
+   "player_id": "4683689",
+   "ok": 0,
+   "min": null,
+   "rank": 47
+  },
+  {
    "id": 23,
    "player": "Nikola Vučević",
    "game": "27JAN01ORLDET",
@@ -3445,7 +3515,7 @@ window.DADOS = {
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 50,
@@ -3515,7 +3585,7 @@ window.DADOS = {
    "player_id": "4066372",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 15,
@@ -3575,7 +3645,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 34,
@@ -3645,7 +3715,7 @@ window.DADOS = {
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 52,
@@ -3715,7 +3785,7 @@ window.DADOS = {
    "player_id": "4684272",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 44,
@@ -3785,7 +3855,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 6,
@@ -3855,21 +3925,21 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   }
  ],
  "nosso": {
-  "n": 318,
+  "n": 319,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 53,
+  "abertos": 54,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
   "odd_avg": 9.01,
-  "ev_avg": 26.7,
+  "ev_avg": 26.6,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
   "hist": [
@@ -3945,12 +4015,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 53,
+    "pendentes": 54,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 8.21,
-    "ev_avg": 26.7,
+    "odd_avg": 8.23,
+    "ev_avg": 26.6,
     "cum": -14.37
    }
   ],
@@ -4018,17 +4088,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 53,
+    "n": 54,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 53,
+    "pendentes": 54,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 8.21,
-    "ev_avg": 26.7
+    "odd_avg": 8.23,
+    "ev_avg": 26.6
    }
   ],
   "curva": [
@@ -10272,6 +10342,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 6.32,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Jordan Walsh",
+    "odd": 9.66,
+    "ev": 20.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.33,
     "pl": null
    }
   ]
