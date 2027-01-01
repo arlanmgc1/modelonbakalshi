@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-01T16:31:04",
- "updated_label": "01 Jan 2027 · 16:31",
+ "updated": "2027-01-01T16:41:03",
+ "updated_label": "01 Jan 2027 · 16:41",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -10284,11 +10284,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 31,
-   "stake": 15.5,
-   "ev_avg": 31.1,
-   "odd_avg": 11.96,
-   "ev_expected": 4.82,
+   "n": 32,
+   "stake": 16.0,
+   "ev_avg": 30.5,
+   "odd_avg": 12.05,
+   "ev_expected": 4.88,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -10297,7 +10297,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 31,
+   "aguardando": 32,
    "data": "2027-01-01"
   },
   "games": [
@@ -10315,9 +10315,9 @@ window.DADOS = {
     "home_color": "4e008e",
     "tip": "",
     "date": "",
-    "n": 4,
+    "n": 5,
     "ev_avg": 12.0,
-    "odd_avg": 15.2,
+    "odd_avg": 15.17,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12346,6 +12346,80 @@ window.DADOS = {
     "rank": 26
    },
    {
+    "id": 32,
+    "player": "Cam Thomas",
+    "game": "27JAN01BOSUTA",
+    "odd": 15.04,
+    "ev": 11.9,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T16:41",
+    "resultado": null,
+    "motivo": null,
+    "pg": 7.02,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 35,
+      "ticker": "KXNBAPTS-27JAN01BOSUTA-UTACTHOMAS24-15",
+      "player": "Cam Thomas",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 40
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 22,
+      "ticker": "KXNBAREB-27JAN01BOSUTA-UTACTHOMAS24-4",
+      "player": "Cam Thomas",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 26
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 73,
+      "ticker": "KXNBAAST-27JAN01BOSUTA-UTACTHOMAS24-2",
+      "player": "Cam Thomas",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 67
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 75,
+      "ticker": "KXNBA3PT-27JAN01BOSUTA-UTACTHOMAS24-1",
+      "player": "Cam Thomas",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 67
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910240",
+    "player_id": "4432174",
+    "ok": 0,
+    "min": null,
+    "rank": 27
+   },
+   {
     "id": 5,
     "player": "Keyonte George",
     "game": "27JAN01BOSUTA",
@@ -12417,7 +12491,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 8,
@@ -12480,7 +12554,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 27,
@@ -12554,7 +12628,7 @@ window.DADOS = {
     "player_id": "4845367",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 30,
@@ -12628,7 +12702,7 @@ window.DADOS = {
     "player_id": "4684740",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 6,
@@ -12702,21 +12776,21 @@ window.DADOS = {
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    }
   ],
   "modelo": {
-   "n": 154,
+   "n": 155,
    "liquidados": 123,
    "greens": 8,
    "reds": 110,
    "voids": 5,
-   "abertos": 31,
+   "abertos": 32,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
-   "odd_avg": 11.75,
-   "ev_avg": 33.9,
+   "odd_avg": 11.77,
+   "ev_avg": 33.8,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
    "hist": [
@@ -12776,12 +12850,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 31,
+     "pendentes": 32,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.96,
-     "ev_avg": 31.1,
+     "odd_avg": 12.05,
+     "ev_avg": 30.5,
      "cum": -33.41
     }
    ],
@@ -12834,17 +12908,17 @@ window.DADOS = {
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 31,
+     "n": 32,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 31,
+     "pendentes": 32,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.96,
-     "ev_avg": 31.1
+     "odd_avg": 12.05,
+     "ev_avg": 30.5
     }
    ],
    "curva": [
@@ -15804,6 +15878,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 8.85,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Cam Thomas",
+     "odd": 15.04,
+     "ev": 11.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 7.02,
      "pl": null
     }
    ],
