@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-01T00:31:23",
- "updated_label": "01 Jan 2027 · 00:31",
+ "updated": "2027-01-01T00:41:25",
+ "updated_label": "01 Jan 2027 · 00:41",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -11,72 +11,18 @@ window.DADOS = {
   "ev_avg": 25.8,
   "odd_avg": 10.24,
   "ev_expected": 11.06,
-  "liquidados": 53,
-  "greens": 6,
-  "reds": 47,
+  "liquidados": 73,
+  "greens": 8,
+  "reds": 65,
   "voids": 2,
-  "lucro": -7.6,
-  "stake_liq": 26.49,
-  "roi": -28.7,
-  "vivos": 31,
+  "lucro": -11.01,
+  "stake_liq": 36.46,
+  "roi": -30.2,
+  "vivos": 11,
   "aguardando": 0,
   "data": "2026-12-31"
  },
  "games": [
-  {
-   "key": "26DEC31LALNOP",
-   "slug": "",
-   "short": "LAL @ NOP",
-   "away": "Los Angeles Lakers",
-   "home": "New Orleans Pelicans",
-   "away_abbr": "LAL",
-   "home_abbr": "NOP",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-   "away_color": "552583",
-   "home_color": "0a2240",
-   "tip": "",
-   "date": "",
-   "n": 12,
-   "ev_avg": 25.4,
-   "odd_avg": 10.64,
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
-   "period": 4,
-   "score": [
-    "116",
-    "111"
-   ],
-   "espn_event": "401910232"
-  },
-  {
-   "key": "26DEC31MIAOKC",
-   "slug": "",
-   "short": "MIA @ OKC",
-   "away": "Miami Heat",
-   "home": "Oklahoma City Thunder",
-   "away_abbr": "MIA",
-   "home_abbr": "OKC",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-   "away_color": "98002e",
-   "home_color": "007ac1",
-   "tip": "",
-   "date": "",
-   "n": 10,
-   "ev_avg": 25.9,
-   "odd_avg": 10.42,
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
-   "period": 4,
-   "score": [
-    "109",
-    "112"
-   ],
-   "espn_event": "401910233"
-  },
   {
    "key": "26DEC31NYKPHX",
    "slug": "",
@@ -95,12 +41,12 @@ window.DADOS = {
    "ev_avg": 26.5,
    "odd_avg": 10.4,
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
-   "period": 2,
+   "desc": "In Progress",
+   "clock": "7:48",
+   "period": 3,
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234"
   },
@@ -184,6 +130,60 @@ window.DADOS = {
     "135"
    ],
    "espn_event": "401910228"
+  },
+  {
+   "key": "26DEC31LALNOP",
+   "slug": "",
+   "short": "LAL @ NOP",
+   "away": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans",
+   "away_abbr": "LAL",
+   "home_abbr": "NOP",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+   "away_color": "552583",
+   "home_color": "0a2240",
+   "tip": "",
+   "date": "",
+   "n": 12,
+   "ev_avg": 25.4,
+   "odd_avg": 10.64,
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "period": 4,
+   "score": [
+    "116",
+    "111"
+   ],
+   "espn_event": "401910232"
+  },
+  {
+   "key": "26DEC31MIAOKC",
+   "slug": "",
+   "short": "MIA @ OKC",
+   "away": "Miami Heat",
+   "home": "Oklahoma City Thunder",
+   "away_abbr": "MIA",
+   "home_abbr": "OKC",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+   "away_color": "98002e",
+   "home_color": "007ac1",
+   "tip": "",
+   "date": "",
+   "n": 10,
+   "ev_avg": 25.9,
+   "odd_avg": 10.42,
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "period": 4,
+   "score": [
+    "109",
+    "114"
+   ],
+   "espn_event": "401910233"
   },
   {
    "key": "26DEC31MILATL",
@@ -360,7 +360,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-25",
      "player": "Karl-Anthony Towns",
      "need": 25,
-     "got": 2,
+     "got": 10,
      "met": false
     },
     {
@@ -370,7 +370,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-12",
      "player": "Karl-Anthony Towns",
      "need": 12,
-     "got": 6,
+     "got": 11,
      "met": false
     },
     {
@@ -396,16 +396,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "3136195",
    "ok": 1,
-   "min": "14",
+   "min": "18",
    "rank": 2
   },
   {
@@ -450,8 +450,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31NYKPHX-PHXMBRIDGES22-4",
      "player": "Miles Bridges",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -466,16 +466,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "4066383",
-   "ok": 0,
-   "min": "16",
+   "ok": 1,
+   "min": "20",
    "rank": 3
   },
   {
@@ -488,10 +488,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T13:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 10.68,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -534,10 +534,10 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -545,7 +545,7 @@ window.DADOS = {
    "espn_event": "401910232",
    "player_id": "4433137",
    "ok": 0,
-   "min": "11",
+   "min": "12",
    "rank": 4
   },
   {
@@ -828,10 +828,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 6.23,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -840,7 +840,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-30",
      "player": "Shai Gilgeous-Alexander",
      "need": 30,
-     "got": 38,
+     "got": 40,
      "met": true
     },
     {
@@ -874,13 +874,13 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "4278073",
@@ -1168,10 +1168,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-31T16:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.19,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1214,10 +1214,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -1378,10 +1378,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-31T13:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.59,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1424,10 +1424,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -1435,7 +1435,7 @@ window.DADOS = {
    "espn_event": "401910232",
    "player_id": "3907498",
    "ok": 1,
-   "min": "21",
+   "min": "22",
    "rank": 17
   },
   {
@@ -1565,9 +1565,9 @@ window.DADOS = {
     }
    ],
    "sit": "VOID",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -1706,11 +1706,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "4277869",
@@ -1916,16 +1916,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "5203685",
    "ok": 0,
-   "min": "9",
+   "min": "10",
    "rank": 24
   },
   {
@@ -1998,10 +1998,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-31T07:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 1.1,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2044,13 +2044,13 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "5174983",
@@ -2080,7 +2080,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-25",
      "player": "Jalen Brunson",
      "need": 25,
-     "got": 12,
+     "got": 16,
      "met": false
     },
     {
@@ -2100,22 +2100,22 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-10",
      "player": "Jalen Brunson",
      "need": 10,
-     "got": 2,
+     "got": 4,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "3934672",
    "ok": 0,
-   "min": "18",
+   "min": "23",
    "rank": 27
   },
   {
@@ -2268,10 +2268,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.27,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2314,18 +2314,18 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "4278053",
    "ok": 2,
-   "min": "32",
+   "min": "33",
    "rank": 30
   },
   {
@@ -2478,10 +2478,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.48,
    "data": "2026-12-31T20:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 6.78,
-   "pl": null,
+   "pl": -0.48,
    "legs": [
     {
      "stat": "PTS",
@@ -2524,10 +2524,10 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -2668,10 +2668,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-31T07:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 2.75,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2714,13 +2714,13 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "6475",
@@ -2738,10 +2738,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.05,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2784,10 +2784,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -2795,7 +2795,7 @@ window.DADOS = {
    "espn_event": "401910232",
    "player_id": "4066457",
    "ok": 3,
-   "min": "36",
+   "min": "37",
    "rank": 37
   },
   {
@@ -2808,10 +2808,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-31T07:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 1.07,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2854,18 +2854,18 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "4066261",
    "ok": 2,
-   "min": "36",
+   "min": "37",
    "rank": 38
   },
   {
@@ -2948,10 +2948,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T09:40",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 6.99,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2994,13 +2994,13 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "4601025",
@@ -3078,10 +3078,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:40",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 6.3,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3124,13 +3124,13 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "4222252",
@@ -3196,11 +3196,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "3907497",
@@ -3498,10 +3498,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-31T16:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 2.31,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3544,10 +3544,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -3698,10 +3698,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-31T07:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.36,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3744,13 +3744,13 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "3133626",
@@ -3838,10 +3838,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2026-12-31T07:30",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 4.36,
-   "pl": null,
+   "pl": 4.36,
    "legs": [
     {
      "stat": "PTS",
@@ -3884,18 +3884,18 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "4683778",
    "ok": 4,
-   "min": "34",
+   "min": "35",
    "rank": 53
   },
   {
@@ -3908,10 +3908,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T07:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 8.68,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3954,13 +3954,13 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "26.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "109",
-    "112"
+    "114"
    ],
    "espn_event": "401910233",
    "player_id": "3032977",
@@ -4786,16 +4786,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "4601023",
    "ok": 1,
-   "min": "9",
+   "min": "12",
    "rank": 66
   },
   {
@@ -4808,10 +4808,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T14:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.03,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -4854,10 +4854,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -4985,9 +4985,9 @@ window.DADOS = {
     }
    ],
    "sit": "VOID",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -5090,7 +5090,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-25",
      "player": "Devin Booker",
      "need": 25,
-     "got": 21,
+     "got": 23,
      "met": false
     },
     {
@@ -5126,16 +5126,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "3136193",
    "ok": 2,
-   "min": "19",
+   "min": "23",
    "rank": 71
   },
   {
@@ -5196,16 +5196,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "3062679",
    "ok": 2,
-   "min": "18",
+   "min": "22",
    "rank": 72
   },
   {
@@ -5498,10 +5498,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2026-12-31T16:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.81,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -5544,10 +5544,10 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -5606,11 +5606,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "3934719",
@@ -5628,10 +5628,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2026-12-31T09:20",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 1.2,
-   "pl": null,
+   "pl": 1.2,
    "legs": [
     {
      "stat": "PTS",
@@ -5674,10 +5674,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -5768,10 +5768,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.49,
    "data": "2026-12-31T17:40",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.7,
-   "pl": null,
+   "pl": -0.49,
    "legs": [
     {
      "stat": "PTS",
@@ -5814,10 +5814,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "116",
     "111"
@@ -5920,7 +5920,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXCGILLESPIE12-15",
      "player": "Collin Gillespie",
      "need": 15,
-     "got": 3,
+     "got": 6,
      "met": false
     },
     {
@@ -5930,7 +5930,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-26DEC31NYKPHX-PHXCGILLESPIE12-2",
      "player": "Collin Gillespie",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -5940,7 +5940,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-26DEC31NYKPHX-PHXCGILLESPIE12-6",
      "player": "Collin Gillespie",
      "need": 6,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -5950,22 +5950,22 @@ window.DADOS = {
      "ticker": "KXNBA3PT-26DEC31NYKPHX-PHXCGILLESPIE12-2",
      "player": "Collin Gillespie",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "7:48",
    "score": [
-    "52",
-    "71"
+    "66",
+    "78"
    ],
    "espn_event": "401910234",
    "player_id": "4278585",
-   "ok": 1,
-   "min": "16",
+   "ok": 2,
+   "min": "20",
    "rank": 83
   },
   {
@@ -6181,14 +6181,14 @@ window.DADOS = {
  ],
  "nosso": {
   "n": 265,
-  "liquidados": 234,
-  "greens": 34,
-  "reds": 192,
+  "liquidados": 254,
+  "greens": 36,
+  "reds": 210,
   "voids": 8,
-  "abertos": 31,
-  "stake": 112.51,
-  "lucro": -9.85,
-  "roi": -8.8,
+  "abertos": 11,
+  "stake": 122.48,
+  "lucro": -13.26,
+  "roi": -10.8,
   "odd_avg": 9.17,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
@@ -6246,17 +6246,17 @@ window.DADOS = {
     "date": "2026-12-31",
     "datebr": "31/12",
     "n": 4,
-    "liquidados": 53,
-    "greens": 6,
-    "reds": 47,
+    "liquidados": 73,
+    "greens": 8,
+    "reds": 65,
     "voids": 2,
-    "pendentes": 31,
-    "stake": 26.49,
-    "lucro": -7.61,
-    "roi": -28.7,
+    "pendentes": 11,
+    "stake": 36.46,
+    "lucro": -11.02,
+    "roi": -30.2,
     "odd_avg": 10.24,
     "ev_avg": 25.8,
-    "cum": -9.85
+    "cum": -13.26
    }
   ],
   "calendario": [
@@ -6309,14 +6309,14 @@ window.DADOS = {
     "date": "2026-12-31",
     "datebr": "31/12",
     "n": 86,
-    "liquidados": 53,
-    "greens": 6,
-    "reds": 47,
+    "liquidados": 73,
+    "greens": 8,
+    "reds": 65,
     "voids": 2,
-    "pendentes": 31,
-    "stake": 26.49,
-    "lucro": -7.61,
-    "roi": -28.7,
+    "pendentes": 11,
+    "stake": 36.46,
+    "lucro": -11.02,
+    "roi": -30.2,
     "odd_avg": 10.24,
     "ev_avg": 25.8
    }
@@ -8618,421 +8618,661 @@ window.DADOS = {
     "n": 192,
     "date": "2026-12-31",
     "datebr": "31/12",
-    "player": "Nikola Jokić",
-    "odd": 12.44,
+    "player": "Klay Thompson",
+    "odd": 6.51,
     "res": "red",
     "pnl": -0.5,
     "cum": -4.51,
     "u": 0.5,
-    "ev": 24.0
+    "ev": 25.9
    },
    {
     "n": 193,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Bam Adebayo",
+    "odd": 3.15,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -5.01,
+    "u": 0.5,
+    "ev": 25.1
+   },
+   {
+    "n": 194,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Nikola Jokić",
+    "odd": 12.44,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -5.51,
+    "u": 0.5,
+    "ev": 24.0
+   },
+   {
+    "n": 195,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Ayo Dosunmu",
     "odd": 6.88,
     "res": "red",
     "pnl": -0.5,
-    "cum": -5.01,
+    "cum": -6.01,
     "u": 0.5,
     "ev": 20.0
    },
    {
-    "n": 194,
+    "n": 196,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Mikel Brown Jr.",
     "odd": 14.28,
     "res": "red",
     "pnl": -0.5,
-    "cum": -5.51,
+    "cum": -6.51,
     "u": 0.5,
     "ev": 42.4
    },
    {
-    "n": 195,
+    "n": 197,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Day'Ron Sharpe",
     "odd": 27.09,
     "res": "red",
     "pnl": -0.5,
-    "cum": -6.01,
+    "cum": -7.01,
     "u": 0.5,
     "ev": 34.4
    },
    {
-    "n": 196,
+    "n": 198,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Trey Murphy III",
     "odd": 13.11,
     "res": "red",
     "pnl": -0.5,
-    "cum": -6.51,
+    "cum": -7.51,
     "u": 0.5,
     "ev": 30.7
    },
    {
-    "n": 197,
+    "n": 199,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Andrew Nembhard",
     "odd": 6.62,
     "res": "red",
     "pnl": -0.5,
-    "cum": -7.01,
+    "cum": -8.01,
     "u": 0.5,
     "ev": 28.0
    },
    {
-    "n": 198,
+    "n": 200,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Rudy Gobert",
     "odd": 10.07,
     "res": "red",
     "pnl": -0.5,
-    "cum": -7.51,
+    "cum": -8.51,
     "u": 0.5,
     "ev": 27.8
    },
    {
-    "n": 199,
+    "n": 201,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Kelly Oubre Jr.",
     "odd": 12.73,
     "res": "red",
     "pnl": -0.5,
-    "cum": -8.01,
+    "cum": -9.01,
     "u": 0.5,
     "ev": 26.9
    },
    {
-    "n": 200,
+    "n": 202,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "LaMelo Ball",
     "odd": 6.56,
     "res": "red",
     "pnl": -0.5,
-    "cum": -8.51,
+    "cum": -9.51,
     "u": 0.5,
     "ev": 26.8
    },
    {
-    "n": 201,
+    "n": 203,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Davion Mitchell",
+    "odd": 11.54,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -10.01,
+    "u": 0.5,
+    "ev": 26.7
+   },
+   {
+    "n": 204,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Jalen Suggs",
     "odd": 12.12,
     "res": "red",
     "pnl": -0.5,
-    "cum": -9.01,
+    "cum": -10.51,
     "u": 0.5,
     "ev": 26.3
    },
    {
-    "n": 202,
+    "n": 205,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Ivica Zubac",
     "odd": 3.02,
     "res": "green",
     "pnl": 1.01,
-    "cum": -8.0,
+    "cum": -9.5,
     "u": 0.5,
     "ev": 26.2
    },
    {
-    "n": 203,
+    "n": 206,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Austin Reaves",
+    "odd": 9.1,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -10.0,
+    "u": 0.5,
+    "ev": 25.5
+   },
+   {
+    "n": 207,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "T.J. McConnell",
     "odd": 2.33,
     "res": "red",
     "pnl": -0.5,
-    "cum": -8.5,
+    "cum": -10.5,
     "u": 0.5,
     "ev": 24.8
    },
    {
-    "n": 204,
+    "n": 208,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Donovan Mitchell",
     "odd": 3.13,
     "res": "red",
     "pnl": -0.5,
-    "cum": -9.0,
+    "cum": -11.0,
     "u": 0.5,
     "ev": 24.6
    },
    {
-    "n": 205,
+    "n": 209,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Christian Braun",
     "odd": 6.42,
     "res": "red",
     "pnl": -0.5,
-    "cum": -9.5,
+    "cum": -11.5,
     "u": 0.5,
     "ev": 24.1
    },
    {
-    "n": 206,
+    "n": 210,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Pascal Siakam",
     "odd": 10.92,
     "res": "red",
     "pnl": -0.5,
-    "cum": -10.0,
+    "cum": -12.0,
     "u": 0.5,
     "ev": 24.0
    },
    {
-    "n": 207,
+    "n": 211,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Giannis Antetokounmpo",
+    "odd": 18.35,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -12.5,
+    "u": 0.5,
+    "ev": 22.9
+   },
+   {
+    "n": 212,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Julius Randle",
     "odd": 12.31,
     "res": "red",
     "pnl": -0.5,
-    "cum": -10.5,
+    "cum": -13.0,
     "u": 0.5,
     "ev": 22.8
    },
    {
-    "n": 208,
+    "n": 213,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Darius Acuff Jr.",
     "odd": 9.81,
     "res": "red",
     "pnl": -0.5,
-    "cum": -11.0,
+    "cum": -13.5,
     "u": 0.5,
     "ev": 22.8
    },
    {
-    "n": 209,
+    "n": 214,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Darius Garland",
     "odd": 9.65,
     "res": "red",
     "pnl": -0.5,
-    "cum": -11.5,
+    "cum": -14.0,
     "u": 0.5,
     "ev": 22.5
    },
    {
-    "n": 210,
+    "n": 215,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Zach LaVine",
     "odd": 10.62,
     "res": "red",
     "pnl": -0.5,
-    "cum": -12.0,
+    "cum": -14.5,
     "u": 0.5,
     "ev": 20.5
    },
    {
-    "n": 211,
+    "n": 216,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Anthony Black",
     "odd": 17.91,
     "res": "red",
     "pnl": -0.5,
-    "cum": -12.5,
+    "cum": -15.0,
     "u": 0.5,
     "ev": 20.0
    },
    {
-    "n": 212,
+    "n": 217,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Shai Gilgeous-Alexander",
+    "odd": 13.46,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -15.5,
+    "u": 0.5,
+    "ev": 34.3
+   },
+   {
+    "n": 218,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Egor Dëmin",
     "odd": 8.75,
     "res": "red",
     "pnl": -0.5,
-    "cum": -13.0,
+    "cum": -16.0,
     "u": 0.5,
     "ev": 27.3
    },
    {
-    "n": 213,
+    "n": 219,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Aday Mara",
+    "odd": 3.2,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -16.5,
+    "u": 0.5,
+    "ev": 27.3
+   },
+   {
+    "n": 220,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Kenrich Williams",
+    "odd": 9.73,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -17.0,
+    "u": 0.5,
+    "ev": 23.5
+   },
+   {
+    "n": 221,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Jared McCain",
+    "odd": 9.72,
+    "res": "green",
+    "pnl": 4.36,
+    "cum": -12.64,
+    "u": 0.5,
+    "ev": 23.4
+   },
+   {
+    "n": 222,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "James Harden",
     "odd": 6.34,
     "res": "red",
     "pnl": -0.5,
-    "cum": -13.5,
+    "cum": -13.14,
     "u": 0.5,
     "ev": 22.7
    },
    {
-    "n": 214,
+    "n": 223,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Sam Merrill",
     "odd": 18.07,
     "res": "red",
     "pnl": -0.5,
-    "cum": -14.0,
+    "cum": -13.64,
     "u": 0.5,
     "ev": 21.0
    },
    {
-    "n": 215,
+    "n": 224,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Isaiah Hartenstein",
+    "odd": 13.6,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -14.14,
+    "u": 0.5,
+    "ev": 24.8
+   },
+   {
+    "n": 225,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Jarrett Allen",
     "odd": 13.15,
     "res": "red",
     "pnl": -0.5,
-    "cum": -14.5,
+    "cum": -14.64,
     "u": 0.5,
     "ev": 20.6
    },
    {
-    "n": 216,
+    "n": 226,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "CJ McCollum",
     "odd": 4.95,
     "res": "red",
     "pnl": -0.5,
-    "cum": -15.0,
+    "cum": -15.14,
     "u": 0.5,
     "ev": 23.8
    },
    {
-    "n": 217,
+    "n": 227,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Jamal Murray",
     "odd": 5.58,
     "res": "red",
     "pnl": -0.5,
-    "cum": -15.5,
+    "cum": -15.64,
     "u": 0.5,
     "ev": 20.1
    },
    {
-    "n": 218,
+    "n": 228,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Domantas Sabonis",
     "odd": 24.56,
     "res": "red",
     "pnl": -0.5,
-    "cum": -16.0,
+    "cum": -16.14,
     "u": 0.5,
     "ev": 21.8
    },
    {
-    "n": 219,
+    "n": 229,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Luka Dončić",
+    "odd": 3.4,
+    "res": "green",
+    "pnl": 1.2,
+    "cum": -14.94,
+    "u": 0.5,
+    "ev": 20.3
+   },
+   {
+    "n": 230,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Pelle Larsson",
+    "odd": 14.97,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -15.44,
+    "u": 0.5,
+    "ev": 24.9
+   },
+   {
+    "n": 231,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Julian Strawther",
     "odd": 6.88,
     "res": "red",
     "pnl": -0.5,
-    "cum": -16.5,
+    "cum": -15.94,
     "u": 0.5,
     "ev": 33.2
    },
    {
-    "n": 220,
+    "n": 232,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Kris Dunn",
     "odd": 26.96,
     "res": "red",
     "pnl": -0.5,
-    "cum": -17.0,
+    "cum": -16.44,
     "u": 0.5,
     "ev": 22.6
    },
    {
-    "n": 221,
+    "n": 233,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Ousmane Dieng",
     "odd": 16.37,
     "res": "red",
     "pnl": -0.5,
-    "cum": -17.5,
+    "cum": -16.94,
     "u": 0.5,
     "ev": 20.2
    },
    {
-    "n": 222,
+    "n": 234,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Evan Mobley",
     "odd": 3.82,
     "res": "green",
     "pnl": 1.41,
-    "cum": -16.09,
+    "cum": -15.53,
     "u": 0.5,
     "ev": 20.5
    },
    {
-    "n": 223,
+    "n": 235,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Devin Vassell",
     "odd": 6.8,
     "res": "red",
     "pnl": -0.5,
-    "cum": -16.59,
+    "cum": -16.03,
     "u": 0.5,
     "ev": 31.6
    },
    {
-    "n": 224,
+    "n": 236,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Matisse Thybulle",
+    "odd": 10.18,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -16.53,
+    "u": 0.5,
+    "ev": 29.2
+   },
+   {
+    "n": 237,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Ziaire Williams",
+    "odd": 22.36,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -17.03,
+    "u": 0.5,
+    "ev": 37.0
+   },
+   {
+    "n": 238,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Quentin Grimes",
+    "odd": 11.06,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -17.53,
+    "u": 0.5,
+    "ev": 21.4
+   },
+   {
+    "n": 239,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Cody Williams",
     "odd": 16.46,
     "res": "green",
     "pnl": 7.73,
-    "cum": -8.86,
+    "cum": -9.8,
     "u": 0.5,
     "ev": 25.1
    },
    {
-    "n": 225,
+    "n": 240,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Sandro Mamukelashvili",
+    "odd": 10.62,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -10.3,
+    "u": 0.5,
+    "ev": 20.5
+   },
+   {
+    "n": 241,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Jeremiah Fears",
+    "odd": 11.39,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -10.8,
+    "u": 0.5,
+    "ev": 30.8
+   },
+   {
+    "n": 242,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Jake LaRavia",
+    "odd": 5.62,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -11.3,
+    "u": 0.5,
+    "ev": 23.9
+   },
+   {
+    "n": 243,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Nate Ament",
     "odd": 18.44,
     "res": "red",
     "pnl": -0.5,
-    "cum": -9.36,
+    "cum": -11.8,
     "u": 0.5,
     "ev": 23.5
    },
    {
-    "n": 226,
+    "n": 244,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Jalen Green",
+    "odd": 10.59,
+    "res": "red",
+    "pnl": -0.49,
+    "cum": -12.29,
+    "u": 0.49,
+    "ev": 20.2
+   },
+   {
+    "n": 245,
     "date": "2026-12-31",
     "datebr": "31/12",
     "player": "Danny Wolf",
     "odd": 9.63,
     "res": "red",
     "pnl": -0.49,
-    "cum": -9.85,
+    "cum": -12.78,
     "u": 0.49,
     "ev": 22.2
+   },
+   {
+    "n": 246,
+    "date": "2026-12-31",
+    "datebr": "31/12",
+    "player": "Collin Sexton",
+    "odd": 15.12,
+    "res": "red",
+    "pnl": -0.48,
+    "cum": -13.26,
+    "u": 0.48,
+    "ev": 26.3
    }
   ],
   "picks": [
@@ -11021,20 +11261,20 @@ window.DADOS = {
     "player": "Klay Thompson",
     "odd": 6.51,
     "ev": 25.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 2.75,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Bam Adebayo",
     "odd": 3.15,
     "ev": 25.1,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.07,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11161,10 +11401,10 @@ window.DADOS = {
     "player": "Davion Mitchell",
     "odd": 11.54,
     "ev": 26.7,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.27,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11191,10 +11431,10 @@ window.DADOS = {
     "player": "Austin Reaves",
     "odd": 9.1,
     "ev": 25.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.05,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11241,10 +11481,10 @@ window.DADOS = {
     "player": "Giannis Antetokounmpo",
     "odd": 18.35,
     "ev": 22.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 8.68,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11321,10 +11561,10 @@ window.DADOS = {
     "player": "Shai Gilgeous-Alexander",
     "odd": 13.46,
     "ev": 34.3,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 6.23,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11341,30 +11581,30 @@ window.DADOS = {
     "player": "Aday Mara",
     "odd": 3.2,
     "ev": 27.3,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.1,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Kenrich Williams",
     "odd": 9.73,
     "ev": 23.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.36,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Jared McCain",
     "odd": 9.72,
     "ev": 23.4,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 4.36,
-    "pl": null
+    "pl": 4.36
    },
    {
     "data": "2026-12-31",
@@ -11411,10 +11651,10 @@ window.DADOS = {
     "player": "Isaiah Hartenstein",
     "odd": 13.6,
     "ev": 24.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 6.3,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11471,10 +11711,10 @@ window.DADOS = {
     "player": "Luka Dončić",
     "odd": 3.4,
     "ev": 20.3,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.2,
-    "pl": null
+    "pl": 1.2
    },
    {
     "data": "2026-12-31",
@@ -11491,10 +11731,10 @@ window.DADOS = {
     "player": "Pelle Larsson",
     "odd": 14.97,
     "ev": 24.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 6.99,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11551,30 +11791,30 @@ window.DADOS = {
     "player": "Matisse Thybulle",
     "odd": 10.18,
     "ev": 29.2,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.59,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Ziaire Williams",
     "odd": 22.36,
     "ev": 37.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 10.68,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Quentin Grimes",
     "odd": 11.06,
     "ev": 21.4,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.03,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11591,30 +11831,30 @@ window.DADOS = {
     "player": "Sandro Mamukelashvili",
     "odd": 10.62,
     "ev": 20.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.81,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Jeremiah Fears",
     "odd": 11.39,
     "ev": 30.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.19,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
     "player": "Jake LaRavia",
     "odd": 5.62,
     "ev": 23.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 2.31,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2026-12-31",
@@ -11631,10 +11871,10 @@ window.DADOS = {
     "player": "Jalen Green",
     "odd": 10.59,
     "ev": 20.2,
-    "res": null,
+    "res": "red",
     "unidade": 0.49,
     "pg": 4.7,
-    "pl": null
+    "pl": -0.49
    },
    {
     "data": "2026-12-31",
@@ -11651,10 +11891,10 @@ window.DADOS = {
     "player": "Collin Sexton",
     "odd": 15.12,
     "ev": 26.3,
-    "res": null,
+    "res": "red",
     "unidade": 0.48,
     "pg": 6.78,
-    "pl": null
+    "pl": -0.48
    },
    {
     "data": "2026-12-31",
@@ -11701,72 +11941,18 @@ window.DADOS = {
    "ev_avg": 25.9,
    "odd_avg": 10.6,
    "ev_expected": 8.43,
-   "liquidados": 37,
-   "greens": 2,
-   "reds": 35,
+   "liquidados": 56,
+   "greens": 3,
+   "reds": 53,
    "voids": 2,
-   "lucro": -12.19,
-   "stake_liq": 18.5,
-   "roi": -65.9,
-   "vivos": 26,
+   "lucro": -17.27,
+   "stake_liq": 28.0,
+   "roi": -61.7,
+   "vivos": 7,
    "aguardando": 0,
    "data": "2026-12-31"
   },
   "games": [
-   {
-    "key": "26DEC31LALNOP",
-    "slug": "",
-    "short": "LAL @ NOP",
-    "away": "Los Angeles Lakers",
-    "home": "New Orleans Pelicans",
-    "away_abbr": "LAL",
-    "home_abbr": "NOP",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-    "away_color": "552583",
-    "home_color": "0a2240",
-    "tip": "",
-    "date": "",
-    "n": 12,
-    "ev_avg": 33.9,
-    "odd_avg": 9.45,
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
-    "period": 4,
-    "score": [
-     "116",
-     "111"
-    ],
-    "espn_event": "401910232"
-   },
-   {
-    "key": "26DEC31MIAOKC",
-    "slug": "",
-    "short": "MIA @ OKC",
-    "away": "Miami Heat",
-    "home": "Oklahoma City Thunder",
-    "away_abbr": "MIA",
-    "home_abbr": "OKC",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-    "away_color": "98002e",
-    "home_color": "007ac1",
-    "tip": "",
-    "date": "",
-    "n": 9,
-    "ev_avg": 22.1,
-    "odd_avg": 13.03,
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
-    "period": 4,
-    "score": [
-     "109",
-     "112"
-    ],
-    "espn_event": "401910233"
-   },
    {
     "key": "26DEC31NYKPHX",
     "slug": "",
@@ -11785,12 +11971,12 @@ window.DADOS = {
     "ev_avg": 13.5,
     "odd_avg": 10.83,
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
-    "period": 2,
+    "desc": "In Progress",
+    "clock": "7:48",
+    "period": 3,
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234"
    },
@@ -11874,6 +12060,60 @@ window.DADOS = {
      "135"
     ],
     "espn_event": "401910228"
+   },
+   {
+    "key": "26DEC31LALNOP",
+    "slug": "",
+    "short": "LAL @ NOP",
+    "away": "Los Angeles Lakers",
+    "home": "New Orleans Pelicans",
+    "away_abbr": "LAL",
+    "home_abbr": "NOP",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "away_color": "552583",
+    "home_color": "0a2240",
+    "tip": "",
+    "date": "",
+    "n": 12,
+    "ev_avg": 33.9,
+    "odd_avg": 9.45,
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
+    "period": 4,
+    "score": [
+     "116",
+     "111"
+    ],
+    "espn_event": "401910232"
+   },
+   {
+    "key": "26DEC31MIAOKC",
+    "slug": "",
+    "short": "MIA @ OKC",
+    "away": "Miami Heat",
+    "home": "Oklahoma City Thunder",
+    "away_abbr": "MIA",
+    "home_abbr": "OKC",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "away_color": "98002e",
+    "home_color": "007ac1",
+    "tip": "",
+    "date": "",
+    "n": 9,
+    "ev_avg": 22.1,
+    "odd_avg": 13.03,
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
+    "period": 4,
+    "score": [
+     "109",
+     "114"
+    ],
+    "espn_event": "401910233"
    },
    {
     "key": "26DEC31MILATL",
@@ -12116,10 +12356,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T13:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 4.68,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12166,10 +12406,10 @@ window.DADOS = {
       "pm": 36
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -12190,10 +12430,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T13:21",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 4.02,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12240,10 +12480,10 @@ window.DADOS = {
       "pm": 39
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -12338,10 +12578,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T13:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 6.25,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12388,10 +12628,10 @@ window.DADOS = {
       "pm": 78
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -12399,7 +12639,7 @@ window.DADOS = {
     "espn_event": "401910232",
     "player_id": "4433137",
     "ok": 1,
-    "min": "11",
+    "min": "12",
     "rank": 6
    },
    {
@@ -12486,10 +12726,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:21",
-    "resultado": null,
+    "resultado": "green",
     "motivo": null,
     "pg": 3.92,
-    "pl": null,
+    "pl": 3.92,
     "legs": [
      {
       "stat": "PTS",
@@ -12536,10 +12776,10 @@ window.DADOS = {
       "pm": 35
      }
     ],
-    "sit": "GREEN!",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "GREEN",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -12547,7 +12787,7 @@ window.DADOS = {
     "espn_event": "401910232",
     "player_id": "4066457",
     "ok": 4,
-    "min": "36",
+    "min": "37",
     "rank": 8
    },
    {
@@ -12771,10 +13011,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T15:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 7.71,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12821,10 +13061,10 @@ window.DADOS = {
       "pm": 88
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -12832,7 +13072,7 @@ window.DADOS = {
     "espn_event": "401910232",
     "player_id": "3907498",
     "ok": 1,
-    "min": "21",
+    "min": "22",
     "rank": 12
    },
    {
@@ -13204,10 +13444,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:21",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 3.43,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13254,10 +13494,10 @@ window.DADOS = {
       "pm": 58
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -13278,10 +13518,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:21",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 9.78,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13328,18 +13568,18 @@ window.DADOS = {
       "pm": 24
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "4066261",
     "ok": 2,
-    "min": "36",
+    "min": "37",
     "rank": 19
    },
    {
@@ -13352,10 +13592,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:21",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 3.53,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13402,13 +13642,13 @@ window.DADOS = {
       "pm": 68
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "4601025",
@@ -13426,10 +13666,10 @@ window.DADOS = {
     "fav": 3,
     "unit": 0.5,
     "data": "2026-12-31T07:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 3.54,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13476,13 +13716,13 @@ window.DADOS = {
       "pm": 35
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "5174983",
@@ -13563,10 +13803,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:21",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 2.47,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13613,18 +13853,18 @@ window.DADOS = {
       "pm": 85
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "4278053",
     "ok": 2,
-    "min": "32",
+    "min": "33",
     "rank": 23
    },
    {
@@ -13774,10 +14014,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 7.56,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13824,13 +14064,13 @@ window.DADOS = {
       "pm": 65
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "3032977",
@@ -13985,10 +14225,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T21:40",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 3.78,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -14035,13 +14275,13 @@ window.DADOS = {
       "pm": 80
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "3133626",
@@ -14071,7 +14311,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKKTOWNS32-15",
       "player": "Karl-Anthony Towns",
       "need": 15,
-      "got": 2,
+      "got": 10,
       "met": false,
       "pm": 79
      },
@@ -14082,8 +14322,8 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-10",
       "player": "Karl-Anthony Towns",
       "need": 10,
-      "got": 6,
-      "met": false,
+      "got": 11,
+      "met": true,
       "pm": 87
      },
      {
@@ -14100,16 +14340,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "3136195",
-    "ok": 0,
-    "min": "14",
+    "ok": 1,
+    "min": "18",
     "rank": 30
    },
    {
@@ -14248,11 +14488,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "3907497",
@@ -14270,10 +14510,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 7.21,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -14282,7 +14522,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-30",
       "player": "Shai Gilgeous-Alexander",
       "need": 30,
-      "got": 38,
+      "got": 40,
       "met": true,
       "pm": 58
      },
@@ -14320,13 +14560,13 @@ window.DADOS = {
       "pm": 45
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "4278073",
@@ -14344,10 +14584,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T20:10",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 5.03,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -14394,10 +14634,10 @@ window.DADOS = {
       "pm": 58
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -14703,10 +14943,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:51",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 12.69,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -14753,13 +14993,13 @@ window.DADOS = {
       "pm": 58
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "4222252",
@@ -14999,10 +15239,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T07:51",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 2.62,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -15049,10 +15289,10 @@ window.DADOS = {
       "pm": 38
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -15085,7 +15325,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-20",
       "player": "Jalen Brunson",
       "need": 20,
-      "got": 12,
+      "got": 16,
       "met": false,
       "pm": 77
      },
@@ -15107,7 +15347,7 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31NYKPHX-NYKJBRUNSON11-6",
       "player": "Jalen Brunson",
       "need": 6,
-      "got": 2,
+      "got": 4,
       "met": false,
       "pm": 51
      },
@@ -15125,16 +15365,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "3934672",
     "ok": 1,
-    "min": "18",
+    "min": "23",
     "rank": 44
    },
    {
@@ -15255,23 +15495,23 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31NYKPHX-PHXMBRIDGES22-4",
       "player": "Miles Bridges",
       "need": 4,
-      "got": 3,
-      "met": false,
+      "got": 4,
+      "met": true,
       "pm": 36
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "4066383",
-    "ok": 0,
-    "min": "16",
+    "ok": 1,
+    "min": "20",
     "rank": 46
    },
    {
@@ -15358,10 +15598,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T09:02",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 1.38,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -15397,10 +15637,10 @@ window.DADOS = {
       "pm": 41
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -15433,7 +15673,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-20",
       "player": "Devin Booker",
       "need": 20,
-      "got": 21,
+      "got": 23,
       "met": true,
       "pm": 74
      },
@@ -15473,16 +15713,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "3136193",
     "ok": 3,
-    "min": "19",
+    "min": "23",
     "rank": 49
    },
    {
@@ -15546,9 +15786,9 @@ window.DADOS = {
      }
     ],
     "sit": "VOID",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -15569,10 +15809,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T20:50",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 3.6,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -15619,13 +15859,13 @@ window.DADOS = {
       "pm": 41
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "26.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "109",
-     "112"
+     "114"
     ],
     "espn_event": "401910233",
     "player_id": "5241364",
@@ -15757,9 +15997,9 @@ window.DADOS = {
      }
     ],
     "sit": "VOID",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -16002,10 +16242,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2026-12-31T11:11",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 6.33,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16052,10 +16292,10 @@ window.DADOS = {
       "pm": 32
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "116",
      "111"
@@ -16276,11 +16516,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "3934719",
@@ -16384,7 +16624,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXCGILLESPIE12-15",
       "player": "Collin Gillespie",
       "need": 15,
-      "got": 3,
+      "got": 6,
       "met": false,
       "pm": 22
      },
@@ -16395,7 +16635,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-26DEC31NYKPHX-PHXCGILLESPIE12-2",
       "player": "Collin Gillespie",
       "need": 2,
-      "got": 2,
+      "got": 3,
       "met": true,
       "pm": 75
      },
@@ -16406,7 +16646,7 @@ window.DADOS = {
       "ticker": "KXNBAAST-26DEC31NYKPHX-PHXCGILLESPIE12-2",
       "player": "Collin Gillespie",
       "need": 2,
-      "got": 3,
+      "got": 4,
       "met": true,
       "pm": 80
      },
@@ -16424,16 +16664,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "7:48",
     "score": [
-     "52",
-     "71"
+     "66",
+     "78"
     ],
     "espn_event": "401910234",
     "player_id": "4278585",
     "ok": 2,
-    "min": "16",
+    "min": "20",
     "rank": 62
    },
    {
@@ -16661,14 +16901,14 @@ window.DADOS = {
   ],
   "modelo": {
    "n": 123,
-   "liquidados": 97,
-   "greens": 6,
-   "reds": 88,
+   "liquidados": 116,
+   "greens": 7,
+   "reds": 106,
    "voids": 3,
-   "abertos": 26,
-   "stake": 47.0,
-   "lucro": -28.04,
-   "roi": -59.7,
+   "abertos": 7,
+   "stake": 56.5,
+   "lucro": -33.12,
+   "roi": -58.6,
    "odd_avg": 11.7,
    "ev_avg": 34.6,
    "desde": "2026-12-29",
@@ -16710,17 +16950,17 @@ window.DADOS = {
      "date": "2026-12-31",
      "datebr": "31/12",
      "n": 3,
-     "liquidados": 37,
-     "greens": 2,
-     "reds": 35,
+     "liquidados": 56,
+     "greens": 3,
+     "reds": 53,
      "voids": 2,
-     "pendentes": 26,
-     "stake": 18.5,
-     "lucro": -12.2,
-     "roi": -65.9,
+     "pendentes": 7,
+     "stake": 28.0,
+     "lucro": -17.27,
+     "roi": -61.7,
      "odd_avg": 10.6,
      "ev_avg": 25.9,
-     "cum": -28.04
+     "cum": -33.11
     }
    ],
    "calendario": [
@@ -16758,14 +16998,14 @@ window.DADOS = {
      "date": "2026-12-31",
      "datebr": "31/12",
      "n": 65,
-     "liquidados": 37,
-     "greens": 2,
-     "reds": 35,
+     "liquidados": 56,
+     "greens": 3,
+     "reds": 53,
      "voids": 2,
-     "pendentes": 26,
-     "stake": 18.5,
-     "lucro": -12.2,
-     "roi": -65.9,
+     "pendentes": 7,
+     "stake": 28.0,
+     "lucro": -17.27,
+     "roi": -61.7,
      "odd_avg": 10.6,
      "ev_avg": 25.9
     }
@@ -17579,325 +17819,553 @@ window.DADOS = {
      "n": 68,
      "date": "2026-12-31",
      "datebr": "31/12",
+     "player": "Austin Reaves",
+     "odd": 8.85,
+     "res": "green",
+     "pnl": 3.92,
+     "cum": -14.3,
+     "u": 0.5,
+     "ev": 52.7
+    },
+    {
+     "n": 69,
+     "date": "2026-12-31",
+     "datebr": "31/12",
      "player": "Peyton Watson",
      "odd": 10.09,
      "res": "red",
      "pnl": -0.5,
-     "cum": -18.72,
+     "cum": -14.8,
      "u": 0.5,
      "ev": 49.9
     },
     {
-     "n": 69,
+     "n": 70,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Zach LaVine",
      "odd": 9.98,
      "res": "red",
      "pnl": -0.5,
-     "cum": -19.22,
+     "cum": -15.3,
      "u": 0.5,
      "ev": 43.4
     },
     {
-     "n": 70,
+     "n": 71,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Anthony Black",
      "odd": 18.37,
      "res": "red",
      "pnl": -0.5,
-     "cum": -19.72,
+     "cum": -15.8,
      "u": 0.5,
      "ev": 35.3
     },
     {
-     "n": 71,
+     "n": 72,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Luka Dončić",
+     "odd": 7.86,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -16.3,
+     "u": 0.5,
+     "ev": 32.5
+    },
+    {
+     "n": 73,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Bam Adebayo",
+     "odd": 20.55,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -16.8,
+     "u": 0.5,
+     "ev": 31.2
+    },
+    {
+     "n": 74,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Pelle Larsson",
+     "odd": 8.06,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -17.3,
+     "u": 0.5,
+     "ev": 30.3
+    },
+    {
+     "n": 75,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Davion Mitchell",
+     "odd": 5.94,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -17.8,
+     "u": 0.5,
+     "ev": 26.0
+    },
+    {
+     "n": 76,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Brandon Ingram",
      "odd": 6.41,
      "res": "red",
      "pnl": -0.5,
-     "cum": -20.22,
+     "cum": -18.3,
      "u": 0.5,
      "ev": 24.6
     },
     {
-     "n": 72,
+     "n": 77,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Domantas Sabonis",
      "odd": 6.29,
      "res": "red",
      "pnl": -0.5,
-     "cum": -20.72,
+     "cum": -18.8,
      "u": 0.5,
      "ev": 20.3
     },
     {
-     "n": 73,
+     "n": 78,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Danny Wolf",
      "odd": 10.64,
      "res": "red",
      "pnl": -0.5,
-     "cum": -21.22,
+     "cum": -19.3,
      "u": 0.5,
      "ev": 19.3
     },
     {
-     "n": 74,
+     "n": 79,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Kevin Porter Jr.",
      "odd": 8.86,
      "res": "red",
      "pnl": -0.5,
-     "cum": -21.72,
+     "cum": -19.8,
      "u": 0.5,
      "ev": 16.3
     },
     {
-     "n": 75,
+     "n": 80,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Wendell Carter Jr.",
      "odd": 10.13,
      "res": "red",
      "pnl": -0.5,
-     "cum": -22.22,
+     "cum": -20.3,
      "u": 0.5,
      "ev": 14.7
     },
     {
-     "n": 76,
+     "n": 81,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Desmond Bane",
      "odd": 4.51,
      "res": "red",
      "pnl": -0.5,
-     "cum": -22.72,
+     "cum": -20.8,
      "u": 0.5,
      "ev": 14.4
     },
     {
-     "n": 77,
+     "n": 82,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Tristan da Silva",
      "odd": 8.72,
      "res": "red",
      "pnl": -0.5,
-     "cum": -23.22,
+     "cum": -21.3,
      "u": 0.5,
      "ev": 11.8
     },
     {
-     "n": 78,
+     "n": 83,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "CJ McCollum",
      "odd": 11.42,
      "res": "red",
      "pnl": -0.5,
-     "cum": -23.72,
+     "cum": -21.8,
      "u": 0.5,
      "ev": 59.4
     },
     {
-     "n": 79,
+     "n": 84,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Aday Mara",
+     "odd": 8.09,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -22.3,
+     "u": 0.5,
+     "ev": 27.7
+    },
+    {
+     "n": 85,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Giannis Antetokounmpo",
+     "odd": 16.11,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -22.8,
+     "u": 0.5,
+     "ev": 20.5
+    },
+    {
+     "n": 86,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Shai Gilgeous-Alexander",
+     "odd": 15.41,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -23.3,
+     "u": 0.5,
+     "ev": 16.5
+    },
+    {
+     "n": 87,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "T.J. McConnell",
      "odd": 5.36,
      "res": "red",
      "pnl": -0.5,
-     "cum": -24.22,
+     "cum": -23.8,
      "u": 0.5,
      "ev": 15.4
     },
     {
-     "n": 80,
+     "n": 88,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Darius Garland",
      "odd": 14.97,
      "res": "red",
      "pnl": -0.5,
-     "cum": -24.72,
+     "cum": -24.3,
      "u": 0.5,
      "ev": 11.3
     },
     {
-     "n": 81,
+     "n": 89,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Brook Lopez",
      "odd": 9.51,
      "res": "red",
      "pnl": -0.5,
-     "cum": -25.22,
+     "cum": -24.8,
      "u": 0.5,
      "ev": 11.1
     },
     {
-     "n": 82,
+     "n": 90,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Isaiah Hartenstein",
+     "odd": 26.37,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -25.3,
+     "u": 0.5,
+     "ev": 15.0
+    },
+    {
+     "n": 91,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Jeremiah Fears",
+     "odd": 6.25,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -25.8,
+     "u": 0.5,
+     "ev": 13.2
+    },
+    {
+     "n": 92,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Julius Randle",
      "odd": 6.31,
      "res": "red",
      "pnl": -0.5,
-     "cum": -25.72,
+     "cum": -26.3,
      "u": 0.5,
      "ev": 20.3
     },
     {
-     "n": 83,
+     "n": 93,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Darius Acuff Jr.",
      "odd": 10.47,
      "res": "red",
      "pnl": -0.5,
-     "cum": -26.22,
+     "cum": -26.8,
      "u": 0.5,
      "ev": 15.0
     },
     {
-     "n": 84,
+     "n": 94,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Jalen Green",
+     "odd": 3.76,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -27.3,
+     "u": 0.5,
+     "ev": 11.7
+    },
+    {
+     "n": 95,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Jarrett Allen",
      "odd": 9.1,
      "res": "red",
      "pnl": -0.5,
-     "cum": -26.72,
+     "cum": -27.8,
      "u": 0.5,
      "ev": 10.8
     },
     {
-     "n": 85,
+     "n": 96,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Andrew Nembhard",
      "odd": 10.47,
      "res": "red",
      "pnl": -0.5,
-     "cum": -27.22,
+     "cum": -28.3,
      "u": 0.5,
      "ev": 10.0
     },
     {
-     "n": 86,
+     "n": 97,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Trey Murphy III",
      "odd": 2.93,
      "res": "red",
      "pnl": -0.5,
-     "cum": -27.72,
+     "cum": -28.8,
      "u": 0.5,
      "ev": 10.1
     },
     {
-     "n": 87,
+     "n": 98,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Pascal Siakam",
      "odd": 6.52,
      "res": "red",
      "pnl": -0.5,
-     "cum": -28.22,
+     "cum": -29.3,
      "u": 0.5,
      "ev": 26.3
     },
     {
-     "n": 88,
+     "n": 99,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Quentin Grimes",
+     "odd": 13.65,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -29.8,
+     "u": 0.5,
+     "ev": 11.1
+    },
+    {
+     "n": 100,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Kelly Oubre Jr.",
      "odd": 11.01,
      "res": "red",
      "pnl": -0.5,
-     "cum": -28.72,
+     "cum": -30.3,
      "u": 0.5,
      "ev": 10.3
     },
     {
-     "n": 89,
+     "n": 101,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Donovan Mitchell",
      "odd": 15.51,
      "res": "red",
      "pnl": -0.5,
-     "cum": -29.22,
+     "cum": -30.8,
      "u": 0.5,
      "ev": 10.8
     },
     {
-     "n": 90,
+     "n": 102,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Christian Braun",
      "odd": 7.37,
      "res": "green",
      "pnl": 3.19,
-     "cum": -26.04,
+     "cum": -27.62,
      "u": 0.5,
      "ev": 10.2
     },
     {
-     "n": 91,
+     "n": 103,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Jamal Murray",
      "odd": 17.15,
      "res": "red",
      "pnl": -0.5,
-     "cum": -26.54,
+     "cum": -28.12,
      "u": 0.5,
      "ev": 16.3
     },
     {
-     "n": 92,
+     "n": 104,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Jake LaRavia",
+     "odd": 9.04,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -28.62,
+     "u": 0.5,
+     "ev": 68.5
+    },
+    {
+     "n": 105,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Sandro Mamukelashvili",
+     "odd": 10.35,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -29.12,
+     "u": 0.5,
+     "ev": 70.3
+    },
+    {
+     "n": 106,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Ziaire Williams",
+     "odd": 13.49,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -29.62,
+     "u": 0.5,
+     "ev": 62.2
+    },
+    {
+     "n": 107,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Matisse Thybulle",
+     "odd": 16.41,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -30.12,
+     "u": 0.5,
+     "ev": 44.9
+    },
+    {
+     "n": 108,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Obi Toppin",
      "odd": 7.69,
      "res": "red",
      "pnl": -0.5,
-     "cum": -27.04,
+     "cum": -30.62,
      "u": 0.5,
      "ev": 12.4
     },
     {
-     "n": 93,
+     "n": 109,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Aaron Nesmith",
      "odd": 11.88,
      "res": "red",
      "pnl": -0.5,
-     "cum": -27.54,
+     "cum": -31.12,
      "u": 0.5,
      "ev": 16.4
     },
     {
-     "n": 94,
+     "n": 110,
      "date": "2026-12-31",
      "datebr": "31/12",
      "player": "Day'Ron Sharpe",
      "odd": 16.4,
      "res": "red",
      "pnl": -0.5,
-     "cum": -28.04,
+     "cum": -31.62,
      "u": 0.5,
      "ev": 22.5
+    },
+    {
+     "n": 111,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Collin Sexton",
+     "odd": 11.06,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -32.12,
+     "u": 0.5,
+     "ev": 16.5
+    },
+    {
+     "n": 112,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Bennett Stirtz",
+     "odd": 8.21,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -32.62,
+     "u": 0.5,
+     "ev": 11.5
+    },
+    {
+     "n": 113,
+     "date": "2026-12-31",
+     "datebr": "31/12",
+     "player": "Kenrich Williams",
+     "odd": 8.56,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -33.12,
+     "u": 0.5,
+     "ev": 20.2
     }
    ],
    "picks": [
@@ -18596,10 +19064,10 @@ window.DADOS = {
      "player": "Austin Reaves",
      "odd": 8.85,
      "ev": 52.7,
-     "res": null,
+     "res": "green",
      "unidade": 0.5,
      "pg": 3.92,
-     "pl": null
+     "pl": 3.92
     },
     {
      "data": "2026-12-31",
@@ -18636,40 +19104,40 @@ window.DADOS = {
      "player": "Luka Dončić",
      "odd": 7.86,
      "ev": 32.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.43,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Bam Adebayo",
      "odd": 20.55,
      "ev": 31.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 9.78,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Pelle Larsson",
      "odd": 8.06,
      "ev": 30.3,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.53,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Davion Mitchell",
      "odd": 5.94,
      "ev": 26.0,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 2.47,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
@@ -18776,30 +19244,30 @@ window.DADOS = {
      "player": "Aday Mara",
      "odd": 8.09,
      "ev": 27.7,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.54,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Giannis Antetokounmpo",
      "odd": 16.11,
      "ev": 20.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 7.56,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Shai Gilgeous-Alexander",
      "odd": 15.41,
      "ev": 16.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 7.21,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
@@ -18846,20 +19314,20 @@ window.DADOS = {
      "player": "Isaiah Hartenstein",
      "odd": 26.37,
      "ev": 15.0,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 12.69,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Jeremiah Fears",
      "odd": 6.25,
      "ev": 13.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 2.62,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
@@ -18886,10 +19354,10 @@ window.DADOS = {
      "player": "Jalen Green",
      "odd": 3.76,
      "ev": 11.7,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 1.38,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
@@ -18956,10 +19424,10 @@ window.DADOS = {
      "player": "Quentin Grimes",
      "odd": 13.65,
      "ev": 11.1,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 6.33,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
@@ -19026,40 +19494,40 @@ window.DADOS = {
      "player": "Jake LaRavia",
      "odd": 9.04,
      "ev": 68.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 4.02,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Sandro Mamukelashvili",
      "odd": 10.35,
      "ev": 70.3,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 4.68,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Ziaire Williams",
      "odd": 13.49,
      "ev": 62.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 6.25,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Matisse Thybulle",
      "odd": 16.41,
      "ev": 44.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 7.71,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
@@ -19106,30 +19574,30 @@ window.DADOS = {
      "player": "Collin Sexton",
      "odd": 11.06,
      "ev": 16.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.03,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Bennett Stirtz",
      "odd": 8.21,
      "ev": 11.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.6,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2026-12-31",
      "player": "Kenrich Williams",
      "odd": 8.56,
      "ev": 20.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 3.78,
-     "pl": null
+     "pl": -0.5
     }
    ],
    "rotulo": "Modelo B · Médias do jogador (game logs ESPN, % de jogos da temporada acima da linha; cópula ρ 0,15; odd = 1/cópula dos asks)",
