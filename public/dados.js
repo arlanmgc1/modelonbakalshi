@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T02:10:47",
- "updated_label": "01 Jan 2027 · 02:10",
+ "updated": "2027-01-01T02:20:48",
+ "updated_label": "01 Jan 2027 · 02:20",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 4,
-  "stake": 2.0,
-  "ev_avg": 32.1,
-  "odd_avg": 7.97,
-  "ev_expected": 0.64,
+  "n": 5,
+  "stake": 2.5,
+  "ev_avg": 30.8,
+  "odd_avg": 9.81,
+  "ev_expected": 0.77,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 4,
+  "aguardando": 5,
   "data": "2027-01-01"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "ce0e2d",
    "tip": "",
    "date": "",
-   "n": 4,
-   "ev_avg": 32.1,
-   "odd_avg": 7.97,
+   "n": 5,
+   "ev_avg": 30.8,
+   "odd_avg": 9.81,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -311,19 +311,89 @@ window.DADOS = {
    "ok": 0,
    "min": null,
    "rank": 4
+  },
+  {
+   "id": 5,
+   "player": "Kevin Durant",
+   "game": "27JAN01DALHOU",
+   "odd": 17.14,
+   "ev": 25.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T02:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 8.07,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 32,
+     "ticker": "KXNBAPTS-27JAN01DALHOU-HOUKDURANT7-25",
+     "player": "Kevin Durant",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-27JAN01DALHOU-HOUKDURANT7-4",
+     "player": "Kevin Durant",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-27JAN01DALHOU-HOUKDURANT7-6",
+     "player": "Kevin Durant",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 82,
+     "ticker": "KXNBA3PT-27JAN01DALHOU-HOUKDURANT7-1",
+     "player": "Kevin Durant",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910239",
+   "player_id": "3202",
+   "ok": 0,
+   "min": null,
+   "rank": 5
   }
  ],
  "nosso": {
-  "n": 269,
+  "n": 270,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 4,
+  "abertos": 5,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.16,
+  "odd_avg": 9.19,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -400,12 +470,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 4,
+    "pendentes": 5,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.97,
-    "ev_avg": 32.1,
+    "odd_avg": 9.81,
+    "ev_avg": 30.8,
     "cum": -14.37
    }
   ],
@@ -473,17 +543,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 4,
+    "n": 5,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 4,
+    "pendentes": 5,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.97,
-    "ev_avg": 32.1
+    "odd_avg": 9.81,
+    "ev_avg": 30.8
    }
   ],
   "curva": [
@@ -6237,6 +6307,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 0.68,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Kevin Durant",
+    "odd": 17.14,
+    "ev": 25.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 8.07,
     "pl": null
    }
   ]
