@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T23:30:29",
- "updated_label": "31 Dec 2026 · 23:30",
+ "updated": "2026-12-31T23:40:29",
+ "updated_label": "31 Dec 2026 · 23:40",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -42,11 +42,11 @@
    "odd_avg": 10.64,
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "period": 3,
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232"
   },
@@ -69,11 +69,11 @@
    "odd_avg": 10.42,
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "period": 3,
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233"
   },
@@ -95,12 +95,12 @@
    "ev_avg": 26.5,
    "odd_avg": 10.4,
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "period": 1,
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234"
   },
@@ -370,7 +370,7 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-12",
      "player": "Karl-Anthony Towns",
      "need": 12,
-     "got": 2,
+     "got": 4,
      "met": false
     },
     {
@@ -380,7 +380,7 @@
      "ticker": "KXNBAAST-26DEC31NYKPHX-NYKKTOWNS32-6",
      "player": "Karl-Anthony Towns",
      "need": 6,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -396,16 +396,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "3136195",
    "ok": 0,
-   "min": "6",
+   "min": "8",
    "rank": 2
   },
   {
@@ -466,11 +466,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "4066383",
@@ -537,10 +537,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4433137",
@@ -840,7 +840,7 @@
      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-30",
      "player": "Shai Gilgeous-Alexander",
      "need": 30,
-     "got": 16,
+     "got": 21,
      "met": false
     },
     {
@@ -870,22 +870,22 @@
      "ticker": "KXNBA3PT-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-3",
      "player": "Shai Gilgeous-Alexander",
      "need": 3,
-     "got": 1,
+     "got": 2,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "4278073",
    "ok": 0,
-   "min": "19",
+   "min": "23",
    "rank": 9
   },
   {
@@ -1180,7 +1180,7 @@
      "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-15",
      "player": "Jeremiah Fears",
      "need": 15,
-     "got": 12,
+     "got": 14,
      "met": false
     },
     {
@@ -1217,15 +1217,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "5144091",
    "ok": 1,
-   "min": "24",
+   "min": "26",
    "rank": 14
   },
   {
@@ -1427,15 +1427,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "3907498",
    "ok": 1,
-   "min": "14",
+   "min": "16",
    "rank": 17
   },
   {
@@ -1567,10 +1567,10 @@
    "sit": "VOID",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4395628",
@@ -1680,7 +1680,7 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-NYKJALVARADO5-4",
      "player": "Jose Alvarado",
      "need": 4,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -1706,11 +1706,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "4277869",
@@ -1916,11 +1916,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "5203685",
@@ -2020,7 +2020,7 @@
      "ticker": "KXNBAREB-26DEC31MIAOKC-OKCAMARA15-8",
      "player": "Aday Mara",
      "need": 8,
-     "got": 4,
+     "got": 7,
      "met": false
     },
     {
@@ -2047,15 +2047,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "5174983",
    "ok": 0,
-   "min": "17",
+   "min": "21",
    "rank": 26
   },
   {
@@ -2080,7 +2080,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-25",
      "player": "Jalen Brunson",
      "need": 25,
-     "got": 8,
+     "got": 10,
      "met": false
     },
     {
@@ -2106,16 +2106,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "3934672",
    "ok": 0,
-   "min": "8",
+   "min": "12",
    "rank": 27
   },
   {
@@ -2280,7 +2280,7 @@
      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-10",
      "player": "Davion Mitchell",
      "need": 10,
-     "got": 5,
+     "got": 8,
      "met": false
     },
     {
@@ -2290,7 +2290,7 @@
      "ticker": "KXNBAREB-26DEC31MIAOKC-MIADMITCHELL2-4",
      "player": "Davion Mitchell",
      "need": 4,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -2300,7 +2300,7 @@
      "ticker": "KXNBAAST-26DEC31MIAOKC-MIADMITCHELL2-6",
      "player": "Davion Mitchell",
      "need": 6,
-     "got": 3,
+     "got": 5,
      "met": false
     },
     {
@@ -2310,22 +2310,22 @@
      "ticker": "KXNBASTL-26DEC31MIAOKC-MIADMITCHELL2-2",
      "player": "Davion Mitchell",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "4278053",
    "ok": 0,
-   "min": "19",
+   "min": "23",
    "rank": 30
   },
   {
@@ -2527,10 +2527,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4277811",
@@ -2700,7 +2700,7 @@
      "ticker": "KXNBAAST-26DEC31MIAOKC-MIAKTHOMPSON11-2",
      "player": "Klay Thompson",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -2717,15 +2717,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "6475",
    "ok": 0,
-   "min": "16",
+   "min": "20",
    "rank": 36
   },
   {
@@ -2750,7 +2750,7 @@
      "ticker": "KXNBAPTS-26DEC31LALNOP-LALAREAVES15-20",
      "player": "Austin Reaves",
      "need": 20,
-     "got": 20,
+     "got": 22,
      "met": true
     },
     {
@@ -2770,8 +2770,8 @@
      "ticker": "KXNBAAST-26DEC31LALNOP-LALAREAVES15-6",
      "player": "Austin Reaves",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 7,
+     "met": true
     },
     {
      "stat": "STL",
@@ -2780,22 +2780,22 @@
      "ticker": "KXNBASTL-26DEC31LALNOP-LALAREAVES15-1",
      "player": "Austin Reaves",
      "need": 1,
-     "got": 1,
+     "got": 2,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4066457",
-   "ok": 2,
-   "min": "22",
+   "ok": 3,
+   "min": "25",
    "rank": 37
   },
   {
@@ -2857,15 +2857,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "4066261",
    "ok": 1,
-   "min": "18",
+   "min": "23",
    "rank": 38
   },
   {
@@ -2997,10 +2997,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "4601025",
@@ -3100,7 +3100,7 @@
      "ticker": "KXNBAREB-26DEC31MIAOKC-OKCIHARTENSTEIN55-10",
      "player": "Isaiah Hartenstein",
      "need": 10,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -3110,7 +3110,7 @@
      "ticker": "KXNBAAST-26DEC31MIAOKC-OKCIHARTENSTEIN55-6",
      "player": "Isaiah Hartenstein",
      "need": 6,
-     "got": 2,
+     "got": 3,
      "met": false
     },
     {
@@ -3120,22 +3120,22 @@
      "ticker": "KXNBASTL-26DEC31MIAOKC-OKCIHARTENSTEIN55-1",
      "player": "Isaiah Hartenstein",
      "need": 1,
-     "got": 0,
-     "met": false
+     "got": 1,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "4222252",
-   "ok": 0,
-   "min": "15",
+   "ok": 1,
+   "min": "19",
    "rank": 42
   },
   {
@@ -3196,11 +3196,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "3907497",
@@ -3510,7 +3510,7 @@
      "ticker": "KXNBAPTS-26DEC31LALNOP-LALJLARAVIA12-5",
      "player": "Jake LaRavia",
      "need": 5,
-     "got": 13,
+     "got": 16,
      "met": true
     },
     {
@@ -3540,22 +3540,22 @@
      "ticker": "KXNBA3PT-26DEC31LALNOP-LALJLARAVIA12-1",
      "player": "Jake LaRavia",
      "need": 1,
-     "got": 1,
+     "got": 2,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4592691",
    "ok": 3,
-   "min": "17",
+   "min": "19",
    "rank": 48
   },
   {
@@ -3747,15 +3747,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "3133626",
    "ok": 2,
-   "min": "12",
+   "min": "13",
    "rank": 51
   },
   {
@@ -3850,7 +3850,7 @@
      "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCJMCCAIN3-15",
      "player": "Jared McCain",
      "need": 15,
-     "got": 11,
+     "got": 13,
      "met": false
     },
     {
@@ -3887,15 +3887,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "4683778",
    "ok": 2,
-   "min": "18",
+   "min": "22",
    "rank": 53
   },
   {
@@ -3920,7 +3920,7 @@
      "ticker": "KXNBAPTS-26DEC31MIAOKC-MIAGANTETOKOUNMPO7-30",
      "player": "Giannis Antetokounmpo",
      "need": 30,
-     "got": 14,
+     "got": 20,
      "met": false
     },
     {
@@ -3930,7 +3930,7 @@
      "ticker": "KXNBAREB-26DEC31MIAOKC-MIAGANTETOKOUNMPO7-16",
      "player": "Giannis Antetokounmpo",
      "need": 16,
-     "got": 8,
+     "got": 11,
      "met": false
     },
     {
@@ -3957,15 +3957,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "9:24",
+   "clock": "5:29",
    "score": [
-    "59",
-    "66"
+    "74",
+    "74"
    ],
    "espn_event": "401910233",
    "player_id": "3032977",
    "ok": 1,
-   "min": "19",
+   "min": "23",
    "rank": 54
   },
   {
@@ -4760,7 +4760,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXOIGHODARO11-5",
      "player": "Oso Ighodaro",
      "need": 5,
-     "got": 0,
+     "got": 4,
      "met": false
     },
     {
@@ -4780,22 +4780,22 @@
      "ticker": "KXNBAAST-26DEC31NYKPHX-PHXOIGHODARO11-2",
      "player": "Oso Ighodaro",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "4601023",
    "ok": 0,
-   "min": "2",
+   "min": "6",
    "rank": 66
   },
   {
@@ -4857,10 +4857,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4397014",
@@ -4987,10 +4987,10 @@
    "sit": "VOID",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4433136",
@@ -5090,7 +5090,7 @@
      "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-25",
      "player": "Devin Booker",
      "need": 25,
-     "got": 10,
+     "got": 12,
      "met": false
     },
     {
@@ -5100,8 +5100,8 @@
      "ticker": "KXNBAREB-26DEC31NYKPHX-PHXDBOOKER15-2",
      "player": "Devin Booker",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     },
     {
      "stat": "AST",
@@ -5110,8 +5110,8 @@
      "ticker": "KXNBAAST-26DEC31NYKPHX-PHXDBOOKER15-4",
      "player": "Devin Booker",
      "need": 4,
-     "got": 2,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -5126,16 +5126,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "3136193",
-   "ok": 0,
-   "min": "8",
+   "ok": 2,
+   "min": "12",
    "rank": 71
   },
   {
@@ -5196,16 +5196,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "3062679",
    "ok": 1,
-   "min": "8",
+   "min": "9",
    "rank": 72
   },
   {
@@ -5547,10 +5547,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4278580",
@@ -5606,11 +5606,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "3934719",
@@ -5640,8 +5640,8 @@
      "ticker": "KXNBAPTS-26DEC31LALNOP-LALLDONCIC77-30",
      "player": "Luka Dončić",
      "need": 30,
-     "got": 27,
-     "met": false
+     "got": 30,
+     "met": true
     },
     {
      "stat": "REB",
@@ -5660,7 +5660,7 @@
      "ticker": "KXNBAAST-26DEC31LALNOP-LALLDONCIC77-6",
      "player": "Luka Dončić",
      "need": 6,
-     "got": 8,
+     "got": 9,
      "met": true
     },
     {
@@ -5670,22 +5670,22 @@
      "ticker": "KXNBA3PT-26DEC31LALNOP-LALLDONCIC77-4",
      "player": "Luka Dončić",
      "need": 4,
-     "got": 4,
+     "got": 5,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "3945274",
-   "ok": 2,
-   "min": "22",
+   "ok": 3,
+   "min": "24",
    "rank": 79
   },
   {
@@ -5817,15 +5817,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:17",
+   "clock": "5:08",
    "score": [
-    "78",
-    "65"
+    "86",
+    "69"
    ],
    "espn_event": "401910232",
    "player_id": "4437244",
    "ok": 2,
-   "min": "24",
+   "min": "27",
    "rank": 81
   },
   {
@@ -5956,11 +5956,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:46",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "21",
-    "20"
+    "25",
+    "33"
    ],
    "espn_event": "401910234",
    "player_id": "4278585",
@@ -11732,11 +11732,11 @@
     "odd_avg": 9.45,
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "period": 3,
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232"
    },
@@ -11759,11 +11759,11 @@
     "odd_avg": 13.03,
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "period": 3,
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233"
    },
@@ -11785,12 +11785,12 @@
     "ev_avg": 13.5,
     "odd_avg": 10.83,
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "period": 1,
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234"
    },
@@ -12169,10 +12169,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4278580",
@@ -12202,7 +12202,7 @@
       "ticker": "KXNBAPTS-26DEC31LALNOP-LALJLARAVIA12-5",
       "player": "Jake LaRavia",
       "need": 5,
-      "got": 13,
+      "got": 16,
       "met": true,
       "pm": 68
      },
@@ -12235,23 +12235,23 @@
       "ticker": "KXNBA3PT-26DEC31LALNOP-LALJLARAVIA12-2",
       "player": "Jake LaRavia",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 39
      }
     ],
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4592691",
-    "ok": 2,
-    "min": "17",
+    "ok": 3,
+    "min": "19",
     "rank": 4
    },
    {
@@ -12391,10 +12391,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4433137",
@@ -12498,7 +12498,7 @@
       "ticker": "KXNBAPTS-26DEC31LALNOP-LALAREAVES15-25",
       "player": "Austin Reaves",
       "need": 25,
-      "got": 20,
+      "got": 22,
       "met": false,
       "pm": 53
      },
@@ -12520,7 +12520,7 @@
       "ticker": "KXNBAAST-26DEC31LALNOP-LALAREAVES15-4",
       "player": "Austin Reaves",
       "need": 4,
-      "got": 5,
+      "got": 7,
       "met": true,
       "pm": 83
      },
@@ -12539,15 +12539,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4066457",
     "ok": 1,
-    "min": "22",
+    "min": "25",
     "rank": 8
    },
    {
@@ -12816,7 +12816,7 @@
       "ticker": "KXNBASTL-26DEC31LALNOP-LALMTHYBULLE26-1",
       "player": "Matisse Thybulle",
       "need": 1,
-      "got": 2,
+      "got": 5,
       "met": true,
       "pm": 88
      }
@@ -12824,15 +12824,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "3907498",
     "ok": 1,
-    "min": "14",
+    "min": "16",
     "rank": 12
    },
    {
@@ -13216,7 +13216,7 @@
       "ticker": "KXNBAPTS-26DEC31LALNOP-LALLDONCIC77-40",
       "player": "Luka Dončić",
       "need": 40,
-      "got": 27,
+      "got": 30,
       "met": false,
       "pm": 39
      },
@@ -13238,7 +13238,7 @@
       "ticker": "KXNBAAST-26DEC31LALNOP-LALLDONCIC77-6",
       "player": "Luka Dončić",
       "need": 6,
-      "got": 8,
+      "got": 9,
       "met": true,
       "pm": 73
      },
@@ -13249,23 +13249,23 @@
       "ticker": "KXNBA3PT-26DEC31LALNOP-LALLDONCIC77-5",
       "player": "Luka Dončić",
       "need": 5,
-      "got": 4,
-      "met": false,
+      "got": 5,
+      "met": true,
       "pm": 58
      }
     ],
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "3945274",
-    "ok": 2,
-    "min": "22",
+    "ok": 3,
+    "min": "24",
     "rank": 18
    },
    {
@@ -13331,15 +13331,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "4066261",
     "ok": 0,
-    "min": "18",
+    "min": "23",
     "rank": 19
    },
    {
@@ -13405,10 +13405,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "4601025",
@@ -13449,8 +13449,8 @@
       "ticker": "KXNBAREB-26DEC31MIAOKC-OKCAMARA15-6",
       "player": "Aday Mara",
       "need": 6,
-      "got": 4,
-      "met": false,
+      "got": 7,
+      "met": true,
       "pm": 73
      },
      {
@@ -13479,15 +13479,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "5174983",
-    "ok": 0,
-    "min": "17",
+    "ok": 1,
+    "min": "21",
     "rank": 21
    },
    {
@@ -13575,7 +13575,7 @@
       "ticker": "KXNBAPTS-26DEC31MIAOKC-MIADMITCHELL2-15",
       "player": "Davion Mitchell",
       "need": 15,
-      "got": 5,
+      "got": 8,
       "met": false,
       "pm": 46
      },
@@ -13586,8 +13586,8 @@
       "ticker": "KXNBAREB-26DEC31MIAOKC-MIADMITCHELL2-2",
       "player": "Davion Mitchell",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 67
      },
      {
@@ -13597,7 +13597,7 @@
       "ticker": "KXNBAAST-26DEC31MIAOKC-MIADMITCHELL2-8",
       "player": "Davion Mitchell",
       "need": 8,
-      "got": 3,
+      "got": 5,
       "met": false,
       "pm": 64
      },
@@ -13608,23 +13608,23 @@
       "ticker": "KXNBA3PT-26DEC31MIAOKC-MIADMITCHELL2-1",
       "player": "Davion Mitchell",
       "need": 1,
-      "got": 0,
-      "met": false,
+      "got": 1,
+      "met": true,
       "pm": 85
      }
     ],
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "4278053",
-    "ok": 0,
-    "min": "19",
+    "ok": 2,
+    "min": "23",
     "rank": 23
    },
    {
@@ -13786,8 +13786,8 @@
       "ticker": "KXNBAPTS-26DEC31MIAOKC-MIAGANTETOKOUNMPO7-20",
       "player": "Giannis Antetokounmpo",
       "need": 20,
-      "got": 14,
-      "met": false,
+      "got": 20,
+      "met": true,
       "pm": 81
      },
      {
@@ -13797,7 +13797,7 @@
       "ticker": "KXNBAREB-26DEC31MIAOKC-MIAGANTETOKOUNMPO7-14",
       "player": "Giannis Antetokounmpo",
       "need": 14,
-      "got": 8,
+      "got": 11,
       "met": false,
       "pm": 43
      },
@@ -13827,15 +13827,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "3032977",
-    "ok": 0,
-    "min": "19",
+    "ok": 1,
+    "min": "23",
     "rank": 26
    },
    {
@@ -14038,15 +14038,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "3133626",
     "ok": 2,
-    "min": "12",
+    "min": "13",
     "rank": 29
    },
    {
@@ -14082,7 +14082,7 @@
       "ticker": "KXNBAREB-26DEC31NYKPHX-NYKKTOWNS32-10",
       "player": "Karl-Anthony Towns",
       "need": 10,
-      "got": 2,
+      "got": 4,
       "met": false,
       "pm": 87
      },
@@ -14093,23 +14093,23 @@
       "ticker": "KXNBAAST-26DEC31NYKPHX-NYKKTOWNS32-6",
       "player": "Karl-Anthony Towns",
       "need": 6,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 24
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "3136195",
     "ok": 0,
-    "min": "6",
+    "min": "8",
     "rank": 30
    },
    {
@@ -14248,11 +14248,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "3907497",
@@ -14282,7 +14282,7 @@
       "ticker": "KXNBAPTS-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-30",
       "player": "Shai Gilgeous-Alexander",
       "need": 30,
-      "got": 16,
+      "got": 21,
       "met": false,
       "pm": 58
      },
@@ -14315,7 +14315,7 @@
       "ticker": "KXNBA3PT-26DEC31MIAOKC-OKCSGILGEOUSALEXANDER2-3",
       "player": "Shai Gilgeous-Alexander",
       "need": 3,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 45
      }
@@ -14323,15 +14323,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "4278073",
     "ok": 1,
-    "min": "19",
+    "min": "23",
     "rank": 33
    },
    {
@@ -14397,10 +14397,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4277811",
@@ -14726,7 +14726,7 @@
       "ticker": "KXNBAREB-26DEC31MIAOKC-OKCIHARTENSTEIN55-8",
       "player": "Isaiah Hartenstein",
       "need": 8,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 78
      },
@@ -14737,7 +14737,7 @@
       "ticker": "KXNBAAST-26DEC31MIAOKC-OKCIHARTENSTEIN55-6",
       "player": "Isaiah Hartenstein",
       "need": 6,
-      "got": 2,
+      "got": 3,
       "met": false,
       "pm": 25
      },
@@ -14748,23 +14748,23 @@
       "ticker": "KXNBASTL-26DEC31MIAOKC-OKCIHARTENSTEIN55-1",
       "player": "Isaiah Hartenstein",
       "need": 1,
-      "got": 0,
-      "met": false,
+      "got": 1,
+      "met": true,
       "pm": 58
      }
     ],
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "4222252",
-    "ok": 0,
-    "min": "15",
+    "ok": 1,
+    "min": "19",
     "rank": 39
    },
    {
@@ -15011,7 +15011,7 @@
       "ticker": "KXNBAPTS-26DEC31LALNOP-NOPJFEARS0-10",
       "player": "Jeremiah Fears",
       "need": 10,
-      "got": 12,
+      "got": 14,
       "met": true,
       "pm": 83
      },
@@ -15052,15 +15052,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "5144091",
     "ok": 1,
-    "min": "24",
+    "min": "26",
     "rank": 43
    },
    {
@@ -15085,7 +15085,7 @@
       "ticker": "KXNBAPTS-26DEC31NYKPHX-NYKJBRUNSON11-20",
       "player": "Jalen Brunson",
       "need": 20,
-      "got": 8,
+      "got": 10,
       "met": false,
       "pm": 77
      },
@@ -15125,16 +15125,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "3934672",
     "ok": 0,
-    "min": "8",
+    "min": "12",
     "rank": 44
    },
    {
@@ -15262,11 +15262,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "4066383",
@@ -15400,15 +15400,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4437244",
     "ok": 1,
-    "min": "24",
+    "min": "27",
     "rank": 48
    },
    {
@@ -15433,7 +15433,7 @@
       "ticker": "KXNBAPTS-26DEC31NYKPHX-PHXDBOOKER15-20",
       "player": "Devin Booker",
       "need": 20,
-      "got": 10,
+      "got": 12,
       "met": false,
       "pm": 74
      },
@@ -15444,8 +15444,8 @@
       "ticker": "KXNBAREB-26DEC31NYKPHX-PHXDBOOKER15-2",
       "player": "Devin Booker",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 72
      },
      {
@@ -15455,7 +15455,7 @@
       "ticker": "KXNBAAST-26DEC31NYKPHX-PHXDBOOKER15-6",
       "player": "Devin Booker",
       "need": 6,
-      "got": 2,
+      "got": 4,
       "met": false,
       "pm": 38
      },
@@ -15473,16 +15473,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "3136193",
-    "ok": 0,
-    "min": "8",
+    "ok": 1,
+    "min": "12",
     "rank": 49
    },
    {
@@ -15548,10 +15548,10 @@
     "sit": "VOID",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4395628",
@@ -15622,10 +15622,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "9:24",
+    "clock": "5:29",
     "score": [
-     "59",
-     "66"
+     "74",
+     "74"
     ],
     "espn_event": "401910233",
     "player_id": "5241364",
@@ -15759,10 +15759,10 @@
     "sit": "VOID",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4433136",
@@ -16055,10 +16055,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:17",
+    "clock": "5:08",
     "score": [
-     "78",
-     "65"
+     "86",
+     "69"
     ],
     "espn_event": "401910232",
     "player_id": "4397014",
@@ -16276,11 +16276,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "3934719",
@@ -16424,11 +16424,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:46",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "21",
-     "20"
+     "25",
+     "33"
     ],
     "espn_event": "401910234",
     "player_id": "4278585",
