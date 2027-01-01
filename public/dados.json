@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T08:20:59",
- "updated_label": "01 Jan 2027 · 08:20",
+ "updated": "2027-01-01T08:31:01",
+ "updated_label": "01 Jan 2027 · 08:31",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 45,
-  "stake": 22.5,
-  "ev_avg": 27.1,
-  "odd_avg": 7.94,
-  "ev_expected": 6.1,
+  "n": 46,
+  "stake": 23.0,
+  "ev_avg": 27.0,
+  "odd_avg": 7.91,
+  "ev_expected": 6.21,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 45,
+  "aguardando": 46,
   "data": "2027-01-01"
  },
  "games": [
@@ -118,9 +118,9 @@
    "home_color": "1d428a",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 28.3,
-   "odd_avg": 7.83,
+   "n": 8,
+   "ev_avg": 27.5,
+   "odd_avg": 7.64,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2758,6 +2758,76 @@
    "rank": 37
   },
   {
+   "id": 46,
+   "player": "Kevin Porter Jr.",
+   "game": "27JAN01ORLDET",
+   "odd": 6.3,
+   "ev": 21.9,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-01T08:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.65,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 63,
+     "ticker": "KXNBAPTS-27JAN01ORLDET-ORLKPORTER7-10",
+     "player": "Kevin Porter Jr.",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 77,
+     "ticker": "KXNBAREB-27JAN01ORLDET-ORLKPORTER7-2",
+     "player": "Kevin Porter Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 81,
+     "ticker": "KXNBAAST-27JAN01ORLDET-ORLKPORTER7-2",
+     "player": "Kevin Porter Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "2+ stl",
+     "ask": 31,
+     "ticker": "KXNBASTL-27JAN01ORLDET-ORLKPORTER7-2",
+     "player": "Kevin Porter Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910236",
+   "player_id": "4397140",
+   "ok": 0,
+   "min": null,
+   "rank": 38
+  },
+  {
    "id": 40,
    "player": "RJ Barrett",
    "game": "27JAN01LACTOR",
@@ -2825,7 +2895,7 @@
    "player_id": "4395625",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 17,
@@ -2885,7 +2955,7 @@
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 41,
@@ -2955,7 +3025,7 @@
    "player_id": "5037871",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 23,
@@ -3025,7 +3095,7 @@
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 15,
@@ -3085,7 +3155,7 @@
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 34,
@@ -3155,7 +3225,7 @@
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 44,
@@ -3225,7 +3295,7 @@
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 6,
@@ -3295,20 +3365,20 @@
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   }
  ],
  "nosso": {
-  "n": 310,
+  "n": 311,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 45,
+  "abertos": 46,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
-  "odd_avg": 9.0,
+  "odd_avg": 8.99,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-01",
@@ -3385,12 +3455,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 45,
+    "pendentes": 46,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.94,
-    "ev_avg": 27.1,
+    "odd_avg": 7.91,
+    "ev_avg": 27.0,
     "cum": -14.37
    }
   ],
@@ -3458,17 +3528,17 @@
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 45,
+    "n": 46,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 45,
+    "pendentes": 46,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 7.94,
-    "ev_avg": 27.1
+    "odd_avg": 7.91,
+    "ev_avg": 27.0
    }
   ],
   "curva": [
@@ -9632,6 +9702,16 @@
     "res": null,
     "unidade": 0.5,
     "pg": 3.49,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Kevin Porter Jr.",
+    "odd": 6.3,
+    "ev": 21.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.65,
     "pl": null
    }
   ]
