@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T19:51:07",
- "updated_label": "01 Jan 2027 · 19:51",
+ "updated": "2027-01-01T20:01:11",
+ "updated_label": "01 Jan 2027 · 20:01",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -14,11 +14,11 @@
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
-  "voids": 0,
+  "voids": 1,
   "lucro": 0,
   "stake_liq": 0,
   "roi": null,
-  "vivos": 9,
+  "vivos": 8,
   "aguardando": 51,
   "data": "2027-01-01"
  },
@@ -177,11 +177,11 @@
    "odd_avg": 8.87,
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "period": 2,
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235"
   }
@@ -246,15 +246,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "5104157",
    "ok": 0,
-   "min": "12",
+   "min": "13",
    "rank": 1
   },
   {
@@ -829,7 +829,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-WASTYOUNG3-15",
      "player": "Trae Young",
      "need": 15,
-     "got": 5,
+     "got": 8,
      "met": false
     },
     {
@@ -839,8 +839,8 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-WASTYOUNG3-2",
      "player": "Trae Young",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     },
     {
      "stat": "AST",
@@ -849,7 +849,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-WASTYOUNG3-12",
      "player": "Trae Young",
      "need": 12,
-     "got": 4,
+     "got": 5,
      "met": false
     },
     {
@@ -859,22 +859,22 @@
      "ticker": "KXNBA3PT-27JAN01SASWAS-WASTYOUNG3-2",
      "player": "Trae Young",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "4277905",
-   "ok": 0,
-   "min": "13",
+   "ok": 1,
+   "min": "17",
    "rank": 10
   },
   {
@@ -887,10 +887,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T06:20",
-   "resultado": null,
-   "motivo": null,
+   "resultado": "void",
+   "motivo": "jogador não jogou (DNP) — Kalshi liquidou a perna em valor parcial",
    "pg": 6.24,
-   "pl": null,
+   "pl": 0.0,
    "legs": [
     {
      "stat": "PTS",
@@ -933,13 +933,13 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
+   "sit": "VOID",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "4845367",
@@ -1146,15 +1146,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "4845374",
    "ok": 3,
-   "min": "9",
+   "min": "12",
    "rank": 14
   },
   {
@@ -1739,7 +1739,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDVASSELL24-10",
      "player": "Devin Vassell",
      "need": 10,
-     "got": 6,
+     "got": 9,
      "met": false
     },
     {
@@ -1749,7 +1749,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-SASDVASSELL24-4",
      "player": "Devin Vassell",
      "need": 4,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -1769,22 +1769,22 @@
      "ticker": "KXNBA3PT-27JAN01SASWAS-SASDVASSELL24-2",
      "player": "Devin Vassell",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "4395630",
    "ok": 0,
-   "min": "10",
+   "min": "16",
    "rank": 23
   },
   {
@@ -2499,7 +2499,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-SASTHARRIS23-15",
      "player": "Tobias Harris",
      "need": 15,
-     "got": 7,
+     "got": 11,
      "met": false
     },
     {
@@ -2519,7 +2519,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-SASTHARRIS23-2",
      "player": "Tobias Harris",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -2536,15 +2536,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "6440",
    "ok": 1,
-   "min": "5",
+   "min": "11",
    "rank": 34
   },
   {
@@ -3129,8 +3129,8 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-WASADYBANTSA4-15",
      "player": "AJ Dybantsa",
      "need": 15,
-     "got": 10,
-     "met": false
+     "got": 16,
+     "met": true
     },
     {
      "stat": "REB",
@@ -3139,7 +3139,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-WASADYBANTSA4-6",
      "player": "AJ Dybantsa",
      "need": 6,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -3149,7 +3149,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-WASADYBANTSA4-2",
      "player": "AJ Dybantsa",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -3166,15 +3166,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "5142718",
-   "ok": 1,
-   "min": "12",
+   "ok": 2,
+   "min": "18",
    "rank": 43
   },
   {
@@ -3586,10 +3586,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "5160992",
@@ -3749,7 +3749,7 @@
      "ticker": "KXNBAPTS-27JAN01SASWAS-SASDHARPER2-15",
      "player": "Dylan Harper",
      "need": 15,
-     "got": 7,
+     "got": 10,
      "met": false
     },
     {
@@ -3759,7 +3759,7 @@
      "ticker": "KXNBAREB-27JAN01SASWAS-SASDHARPER2-4",
      "player": "Dylan Harper",
      "need": 4,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -3769,7 +3769,7 @@
      "ticker": "KXNBAAST-27JAN01SASWAS-SASDHARPER2-8",
      "player": "Dylan Harper",
      "need": 8,
-     "got": 5,
+     "got": 7,
      "met": false
     },
     {
@@ -3779,22 +3779,22 @@
      "ticker": "KXNBA3PT-27JAN01SASWAS-SASDHARPER2-1",
      "player": "Dylan Harper",
      "need": 1,
-     "got": 1,
+     "got": 2,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "7:12",
+   "clock": "1:26",
    "score": [
-    "45",
-    "37"
+    "59",
+    "51"
    ],
    "espn_event": "401910235",
    "player_id": "5037871",
    "ok": 1,
-   "min": "10",
+   "min": "16",
    "rank": 52
   },
   {
@@ -4350,11 +4350,11 @@
  ],
  "nosso": {
   "n": 325,
-  "liquidados": 265,
+  "liquidados": 266,
   "greens": 38,
   "reds": 217,
-  "voids": 10,
-  "abertos": 60,
+  "voids": 11,
+  "abertos": 59,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
@@ -4434,8 +4434,8 @@
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
-    "voids": 0,
-    "pendentes": 60,
+    "voids": 1,
+    "pendentes": 59,
     "stake": 0,
     "lucro": 0,
     "roi": null,
@@ -4512,8 +4512,8 @@
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
-    "voids": 0,
-    "pendentes": 60,
+    "voids": 1,
+    "pendentes": 59,
     "stake": 0,
     "lucro": 0,
     "roi": null,
@@ -10579,10 +10579,10 @@
     "player": "Stephon Castle",
     "odd": 13.48,
     "ev": 34.4,
-    "res": null,
+    "res": "void",
     "unidade": 0.5,
     "pg": 6.24,
-    "pl": null
+    "pl": 0.0
    },
    {
     "data": "2027-01-01",
@@ -10852,11 +10852,11 @@
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
-   "voids": 0,
+   "voids": 1,
    "lucro": 0,
    "stake_liq": 0,
    "roi": null,
-   "vivos": 5,
+   "vivos": 4,
    "aguardando": 29,
    "data": "2027-01-01"
   },
@@ -11015,11 +11015,11 @@
     "odd_avg": 11.87,
     "state": "in",
     "desc": "In Progress",
-    "clock": "7:12",
+    "clock": "1:26",
     "period": 2,
     "score": [
-     "45",
-     "37"
+     "59",
+     "51"
     ],
     "espn_event": "401910235"
    }
@@ -11269,7 +11269,7 @@
       "ticker": "KXNBAPTS-27JAN01SASWAS-WASTYOUNG3-10",
       "player": "Trae Young",
       "need": 10,
-      "got": 5,
+      "got": 8,
       "met": false,
       "pm": 86
      },
@@ -11280,8 +11280,8 @@
       "ticker": "KXNBAREB-27JAN01SASWAS-WASTYOUNG3-2",
       "player": "Trae Young",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 74
      },
      {
@@ -11291,7 +11291,7 @@
       "ticker": "KXNBAAST-27JAN01SASWAS-WASTYOUNG3-10",
       "player": "Trae Young",
       "need": 10,
-      "got": 4,
+      "got": 5,
       "met": false,
       "pm": 45
      },
@@ -11302,7 +11302,7 @@
       "ticker": "KXNBA3PT-27JAN01SASWAS-WASTYOUNG3-4",
       "player": "Trae Young",
       "need": 4,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 26
      }
@@ -11310,15 +11310,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "7:12",
+    "clock": "1:26",
     "score": [
-     "45",
-     "37"
+     "59",
+     "51"
     ],
     "espn_event": "401910235",
     "player_id": "4277905",
-    "ok": 0,
-    "min": "13",
+    "ok": 1,
+    "min": "17",
     "rank": 4
    },
    {
@@ -11924,7 +11924,7 @@
       "ticker": "KXNBAPTS-27JAN01SASWAS-SASDVASSELL24-15",
       "player": "Devin Vassell",
       "need": 15,
-      "got": 6,
+      "got": 9,
       "met": false,
       "pm": 36
      },
@@ -11935,7 +11935,7 @@
       "ticker": "KXNBAREB-27JAN01SASWAS-SASDVASSELL24-2",
       "player": "Devin Vassell",
       "need": 2,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 95
      },
@@ -11965,15 +11965,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "7:12",
+    "clock": "1:26",
     "score": [
-     "45",
-     "37"
+     "59",
+     "51"
     ],
     "espn_event": "401910235",
     "player_id": "4395630",
     "ok": 0,
-    "min": "10",
+    "min": "16",
     "rank": 13
    },
    {
@@ -12250,15 +12250,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "7:12",
+    "clock": "1:26",
     "score": [
-     "45",
-     "37"
+     "59",
+     "51"
     ],
     "espn_event": "401910235",
     "player_id": "5104157",
     "ok": 0,
-    "min": "12",
+    "min": "13",
     "rank": 17
    },
    {
@@ -12420,8 +12420,8 @@
       "ticker": "KXNBAPTS-27JAN01SASWAS-SASTHARRIS23-10",
       "player": "Tobias Harris",
       "need": 10,
-      "got": 7,
-      "met": false,
+      "got": 11,
+      "met": true,
       "pm": 65
      },
      {
@@ -12442,7 +12442,7 @@
       "ticker": "KXNBAAST-27JAN01SASWAS-SASTHARRIS23-2",
       "player": "Tobias Harris",
       "need": 2,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 45
      },
@@ -12461,15 +12461,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "7:12",
+    "clock": "1:26",
     "score": [
-     "45",
-     "37"
+     "59",
+     "51"
     ],
     "espn_event": "401910235",
     "player_id": "6440",
-    "ok": 1,
-    "min": "5",
+    "ok": 2,
+    "min": "11",
     "rank": 20
    },
    {
@@ -13274,10 +13274,10 @@
     "fav": 3,
     "unit": 0.5,
     "data": "2027-01-01T06:20",
-    "resultado": null,
-    "motivo": null,
+    "resultado": "void",
+    "motivo": "jogador não jogou (DNP) — Kalshi liquidou a perna em valor parcial",
     "pg": 2.67,
-    "pl": null,
+    "pl": 0.0,
     "legs": [
      {
       "stat": "PTS",
@@ -13324,13 +13324,13 @@
       "pm": 43
      }
     ],
-    "sit": "VIVO",
+    "sit": "VOID",
     "state": "in",
     "desc": "In Progress",
-    "clock": "7:12",
+    "clock": "1:26",
     "score": [
-     "45",
-     "37"
+     "59",
+     "51"
     ],
     "espn_event": "401910235",
     "player_id": "4845367",
@@ -13489,11 +13489,11 @@
   ],
   "modelo": {
    "n": 157,
-   "liquidados": 123,
+   "liquidados": 124,
    "greens": 8,
    "reds": 110,
-   "voids": 5,
-   "abertos": 34,
+   "voids": 6,
+   "abertos": 33,
    "stake": 59.0,
    "lucro": -33.42,
    "roi": -56.6,
@@ -13557,8 +13557,8 @@
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
-     "voids": 0,
-     "pendentes": 34,
+     "voids": 1,
+     "pendentes": 33,
      "stake": 0,
      "lucro": 0,
      "roi": null,
@@ -13620,8 +13620,8 @@
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
-     "voids": 0,
-     "pendentes": 34,
+     "voids": 1,
+     "pendentes": 33,
      "stake": 0,
      "lucro": 0,
      "roi": null,
@@ -16543,10 +16543,10 @@
      "player": "Stephon Castle",
      "odd": 6.35,
      "ev": 10.5,
-     "res": null,
+     "res": "void",
      "unidade": 0.5,
      "pg": 2.67,
-     "pl": null
+     "pl": 0.0
     },
     {
      "data": "2027-01-01",
