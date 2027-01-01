@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-01T02:20:48",
- "updated_label": "01 Jan 2027 · 02:20",
+ "updated": "2027-01-01T02:30:48",
+ "updated_label": "01 Jan 2027 · 02:30",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 5,
-  "stake": 2.5,
-  "ev_avg": 30.8,
-  "odd_avg": 9.81,
-  "ev_expected": 0.77,
+  "n": 6,
+  "stake": 3.0,
+  "ev_avg": 29.0,
+  "odd_avg": 9.99,
+  "ev_expected": 0.87,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 5,
+  "aguardando": 6,
   "data": "2027-01-01"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "ce0e2d",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 30.8,
-   "odd_avg": 9.81,
+   "n": 6,
+   "ev_avg": 29.0,
+   "odd_avg": 9.99,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -381,15 +381,85 @@ window.DADOS = {
    "ok": 0,
    "min": null,
    "rank": 5
+  },
+  {
+   "id": 6,
+   "player": "Santi Aldama",
+   "game": "27JAN01DALHOU",
+   "odd": 10.93,
+   "ev": 20.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T02:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.96,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 81,
+     "ticker": "KXNBAPTS-27JAN01DALHOU-DALSALDAMA34-10",
+     "player": "Santi Aldama",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 32,
+     "ticker": "KXNBAREB-27JAN01DALHOU-DALSALDAMA34-8",
+     "player": "Santi Aldama",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 82,
+     "ticker": "KXNBAAST-27JAN01DALHOU-DALSALDAMA34-2",
+     "player": "Santi Aldama",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 30,
+     "ticker": "KXNBA3PT-27JAN01DALHOU-DALSALDAMA34-3",
+     "player": "Santi Aldama",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910239",
+   "player_id": "4593125",
+   "ok": 0,
+   "min": null,
+   "rank": 6
   }
  ],
  "nosso": {
-  "n": 270,
+  "n": 271,
   "liquidados": 265,
   "greens": 38,
   "reds": 217,
   "voids": 10,
-  "abertos": 5,
+  "abertos": 6,
   "stake": 126.9,
   "lucro": -14.37,
   "roi": -11.3,
@@ -470,12 +540,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 5,
+    "pendentes": 6,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.81,
-    "ev_avg": 30.8,
+    "odd_avg": 9.99,
+    "ev_avg": 29.0,
     "cum": -14.37
    }
   ],
@@ -543,17 +613,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 5,
+    "n": 6,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 5,
+    "pendentes": 6,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.81,
-    "ev_avg": 30.8
+    "odd_avg": 9.99,
+    "ev_avg": 29.0
    }
   ],
   "curva": [
@@ -6317,6 +6387,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 8.07,
+    "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Santi Aldama",
+    "odd": 10.93,
+    "ev": 20.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.96,
     "pl": null
    }
   ]
