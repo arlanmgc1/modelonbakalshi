@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T12:25:36",
- "updated_label": "02 Jan 2027 · 12:25",
+ "updated": "2027-01-02T12:36:52",
+ "updated_label": "02 Jan 2027 · 12:36",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 91,
-  "stake": 45.0,
+  "n": 92,
+  "stake": 45.5,
   "ev_avg": 27.0,
-  "odd_avg": 9.69,
-  "ev_expected": 12.19,
+  "odd_avg": 9.75,
+  "ev_expected": 12.3,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 91,
+  "aguardando": 92,
   "data": "2027-01-02"
  },
  "games": [
@@ -280,9 +280,9 @@ window.DADOS = {
    "home_color": "007ac1",
    "tip": "",
    "date": "",
-   "n": 9,
-   "ev_avg": 22.5,
-   "odd_avg": 5.84,
+   "n": 10,
+   "ev_avg": 22.8,
+   "odd_avg": 6.76,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3376,6 +3376,76 @@ window.DADOS = {
    "rank": 45
   },
   {
+   "id": 92,
+   "player": "Isaiah Hartenstein",
+   "game": "27JAN02UTAOKC",
+   "odd": 14.97,
+   "ev": 25.1,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.43,
+   "data": "2027-01-02T12:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.01,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 50,
+     "ticker": "KXNBAPTS-27JAN02UTAOKC-OKCIHARTENSTEIN55-10",
+     "player": "Isaiah Hartenstein",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 65,
+     "ticker": "KXNBAREB-27JAN02UTAOKC-OKCIHARTENSTEIN55-10",
+     "player": "Isaiah Hartenstein",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-27JAN02UTAOKC-OKCIHARTENSTEIN55-6",
+     "player": "Isaiah Hartenstein",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 63,
+     "ticker": "KXNBASTL-27JAN02UTAOKC-OKCIHARTENSTEIN55-1",
+     "player": "Isaiah Hartenstein",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910247",
+   "player_id": "4222252",
+   "ok": 0,
+   "min": null,
+   "rank": 46
+  },
+  {
    "id": 11,
    "player": "LaMelo Ball",
    "game": "27JAN02MININD",
@@ -3443,7 +3513,7 @@ window.DADOS = {
    "player_id": "4432816",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 41,
@@ -3513,7 +3583,7 @@ window.DADOS = {
    "player_id": "3975",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 12,
@@ -3583,7 +3653,7 @@ window.DADOS = {
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 16,
@@ -3653,7 +3723,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 81,
@@ -3723,7 +3793,7 @@ window.DADOS = {
    "player_id": "4683778",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 42,
@@ -3793,7 +3863,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 60,
@@ -3853,7 +3923,7 @@ window.DADOS = {
    "player_id": "3155942",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 20,
@@ -3923,7 +3993,7 @@ window.DADOS = {
    "player_id": "4066383",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 33,
@@ -3983,7 +4053,7 @@ window.DADOS = {
    "player_id": "4278067",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 13,
@@ -4043,7 +4113,7 @@ window.DADOS = {
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 34,
@@ -4113,7 +4183,7 @@ window.DADOS = {
    "player_id": "4397688",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 87,
@@ -4173,7 +4243,7 @@ window.DADOS = {
    "player_id": "3133626",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 35,
@@ -4233,7 +4303,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 66,
@@ -4303,7 +4373,7 @@ window.DADOS = {
    "player_id": "4433627",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 36,
@@ -4373,7 +4443,7 @@ window.DADOS = {
    "player_id": "2595516",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 61,
@@ -4443,7 +4513,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 43,
@@ -4513,7 +4583,7 @@ window.DADOS = {
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 62,
@@ -4583,7 +4653,7 @@ window.DADOS = {
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 6,
@@ -4653,7 +4723,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 54,
@@ -4723,7 +4793,7 @@ window.DADOS = {
    "player_id": "4432158",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 50,
@@ -4783,7 +4853,7 @@ window.DADOS = {
    "player_id": "4397014",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 51,
@@ -4853,7 +4923,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 4,
@@ -4923,7 +4993,7 @@ window.DADOS = {
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 64,
@@ -4993,7 +5063,7 @@ window.DADOS = {
    "player_id": "3138196",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 71,
@@ -5063,7 +5133,7 @@ window.DADOS = {
    "player_id": "4997536",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 91,
@@ -5133,7 +5203,7 @@ window.DADOS = {
    "player_id": "4433136",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 63,
@@ -5203,7 +5273,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 67,
@@ -5273,7 +5343,7 @@ window.DADOS = {
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 79,
@@ -5343,7 +5413,7 @@ window.DADOS = {
    "player_id": "5095151",
    "ok": 0,
    "min": null,
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 58,
@@ -5403,7 +5473,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 5,
@@ -5473,7 +5543,7 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 80,
@@ -5543,7 +5613,7 @@ window.DADOS = {
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 82,
@@ -5603,7 +5673,7 @@ window.DADOS = {
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 88,
@@ -5673,7 +5743,7 @@ window.DADOS = {
    "player_id": "4278402",
    "ok": 0,
    "min": null,
-   "rank": 79
+   "rank": 80
   },
   {
    "id": 21,
@@ -5743,7 +5813,7 @@ window.DADOS = {
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 80
+   "rank": 81
   },
   {
    "id": 22,
@@ -5803,7 +5873,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 81
+   "rank": 82
   },
   {
    "id": 17,
@@ -5873,7 +5943,7 @@ window.DADOS = {
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 82
+   "rank": 83
   },
   {
    "id": 55,
@@ -5943,7 +6013,7 @@ window.DADOS = {
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 83
+   "rank": 84
   },
   {
    "id": 59,
@@ -6003,7 +6073,7 @@ window.DADOS = {
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 84
+   "rank": 85
   },
   {
    "id": 68,
@@ -6063,7 +6133,7 @@ window.DADOS = {
    "player_id": "4395628",
    "ok": 0,
    "min": null,
-   "rank": 85
+   "rank": 86
   },
   {
    "id": 69,
@@ -6133,7 +6203,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 86
+   "rank": 87
   },
   {
    "id": 83,
@@ -6203,7 +6273,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 87
+   "rank": 88
   },
   {
    "id": 3,
@@ -6273,7 +6343,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 88
+   "rank": 89
   },
   {
    "id": 70,
@@ -6333,7 +6403,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 89
+   "rank": 90
   },
   {
    "id": 84,
@@ -6403,7 +6473,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 90
+   "rank": 91
   },
   {
    "id": 90,
@@ -6473,20 +6543,20 @@ window.DADOS = {
    "player_id": "5241364",
    "ok": 0,
    "min": null,
-   "rank": 91
+   "rank": 92
   }
  ],
  "nosso": {
-  "n": 421,
+  "n": 422,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 91,
+  "abertos": 92,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.2,
+  "odd_avg": 9.22,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -6579,11 +6649,11 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 91,
+    "pendentes": 92,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.69,
+    "odd_avg": 9.75,
     "ev_avg": 27.0,
     "cum": -21.02
    }
@@ -6667,16 +6737,16 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 91,
+    "n": 92,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 91,
+    "pendentes": 92,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.69,
+    "odd_avg": 9.75,
     "ev_avg": 27.0
    }
   ],
@@ -14683,6 +14753,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.44,
     "pg": 3.45,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Isaiah Hartenstein",
+    "odd": 14.97,
+    "ev": 25.1,
+    "res": null,
+    "unidade": 0.43,
+    "pg": 6.01,
     "pl": null
    }
   ]
