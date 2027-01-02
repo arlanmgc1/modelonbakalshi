@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T00:53:22",
- "updated_label": "02 Jan 2027 · 00:53",
+ "updated": "2027-01-02T01:03:13",
+ "updated_label": "02 Jan 2027 · 01:03",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -11,14 +11,14 @@
   "ev_avg": 27.2,
   "odd_avg": 8.93,
   "ev_expected": 9.23,
-  "liquidados": 37,
-  "greens": 6,
-  "reds": 31,
+  "liquidados": 48,
+  "greens": 8,
+  "reds": 40,
   "voids": 4,
-  "lucro": -1.07,
-  "stake_liq": 18.5,
-  "roi": -5.8,
-  "vivos": 24,
+  "lucro": -1.88,
+  "stake_liq": 24.0,
+  "roi": -7.8,
+  "vivos": 13,
   "aguardando": 3,
   "data": "2027-01-01–2027-01-02"
  },
@@ -41,41 +41,14 @@
    "ev_avg": 27.0,
    "odd_avg": 7.06,
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
-   "period": 2,
+   "desc": "In Progress",
+   "clock": "9:42",
+   "period": 3,
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240"
-  },
-  {
-   "key": "27JAN01DALHOU",
-   "slug": "",
-   "short": "DAL @ HOU",
-   "away": "Dallas Mavericks",
-   "home": "Houston Rockets",
-   "away_abbr": "DAL",
-   "home_abbr": "HOU",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-   "away_color": "0064b1",
-   "home_color": "ce0e2d",
-   "tip": "",
-   "date": "",
-   "n": 11,
-   "ev_avg": 26.9,
-   "odd_avg": 9.04,
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
-   "period": 4,
-   "score": [
-    "114",
-    "104"
-   ],
-   "espn_event": "401910239"
   },
   {
    "key": "27JAN02CLECHA",
@@ -103,6 +76,33 @@
     "0"
    ],
    "espn_event": "401910241"
+  },
+  {
+   "key": "27JAN01DALHOU",
+   "slug": "",
+   "short": "DAL @ HOU",
+   "away": "Dallas Mavericks",
+   "home": "Houston Rockets",
+   "away_abbr": "DAL",
+   "home_abbr": "HOU",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+   "away_color": "0064b1",
+   "home_color": "ce0e2d",
+   "tip": "",
+   "date": "",
+   "n": 11,
+   "ev_avg": 26.9,
+   "odd_avg": 9.04,
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "period": 4,
+   "score": [
+    "114",
+    "104"
+   ],
+   "espn_event": "401910239"
   },
   {
    "key": "27JAN01LACTOR",
@@ -376,7 +376,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-15",
      "player": "Keyonte George",
      "need": 15,
-     "got": 9,
+     "got": 12,
      "met": false
     },
     {
@@ -406,22 +406,22 @@
      "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-2",
      "player": "Keyonte George",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4433627",
    "ok": 1,
-   "min": "16",
+   "min": "18",
    "rank": 3
   },
   {
@@ -456,7 +456,7 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-4",
      "player": "Baylor Scheierman",
      "need": 4,
-     "got": 1,
+     "got": 3,
      "met": false
     },
     {
@@ -482,16 +482,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4593841",
    "ok": 1,
-   "min": "11",
+   "min": "12",
    "rank": 4
   },
   {
@@ -552,16 +552,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4065663",
    "ok": 3,
-   "min": "10",
+   "min": "12",
    "rank": 5
   },
   {
@@ -644,10 +644,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T02:10",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 2.52,
-   "pl": null,
+   "pl": 2.52,
    "legs": [
     {
      "stat": "PTS",
@@ -680,10 +680,10 @@
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -774,10 +774,10 @@
    "fav": 4,
    "unit": 0.5,
    "data": "2027-01-01T02:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 1.41,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -820,10 +820,10 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -1264,10 +1264,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T02:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 9.34,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1310,10 +1310,10 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -1732,16 +1732,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4066336",
    "ok": 1,
-   "min": "16",
+   "min": "17",
    "rank": 22
   },
   {
@@ -1872,11 +1872,11 @@
    ],
    "sit": "VOID",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4065648",
@@ -2056,7 +2056,7 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSDWHITE9-4",
      "player": "Derrick White",
      "need": 4,
-     "got": 5,
+     "got": 7,
      "met": true
     },
     {
@@ -2066,7 +2066,7 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSDWHITE9-6",
      "player": "Derrick White",
      "need": 6,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -2082,16 +2082,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "3078576",
    "ok": 2,
-   "min": "17",
+   "min": "19",
    "rank": 27
   },
   {
@@ -2104,10 +2104,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T19:50",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.62,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2150,10 +2150,10 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -2384,10 +2384,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T05:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.08,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2430,10 +2430,10 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -2441,7 +2441,7 @@
    "espn_event": "401910239",
    "player_id": "4432639",
    "ok": 3,
-   "min": "36",
+   "min": "37",
    "rank": 32
   },
   {
@@ -2454,10 +2454,10 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2027-01-01T02:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 0.68,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2490,10 +2490,10 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -2501,7 +2501,7 @@
    "espn_event": "401910239",
    "player_id": "4873153",
    "ok": 2,
-   "min": "27",
+   "min": "28",
    "rank": 33
   },
   {
@@ -2514,10 +2514,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T02:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 8.07,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2560,10 +2560,10 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -2584,10 +2584,10 @@
    "fav": 3,
    "unit": 0.5,
    "data": "2027-01-01T07:00",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 3.49,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2630,10 +2630,10 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -2912,11 +2912,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4432174",
@@ -3296,7 +3296,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAJJACKSON20-10",
      "player": "Jaren Jackson Jr.",
      "need": 10,
-     "got": 3,
+     "got": 7,
      "met": false
     },
     {
@@ -3306,7 +3306,7 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-UTAJJACKSON20-4",
      "player": "Jaren Jackson Jr.",
      "need": 4,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -3332,16 +3332,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4277961",
    "ok": 1,
-   "min": "10",
+   "min": "13",
    "rank": 45
   },
   {
@@ -3506,7 +3506,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSPGEORGE13-20",
      "player": "Paul George",
      "need": 20,
-     "got": 25,
+     "got": 27,
      "met": true
     },
     {
@@ -3542,16 +3542,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4251",
    "ok": 2,
-   "min": "18",
+   "min": "21",
    "rank": 48
   },
   {
@@ -3682,16 +3682,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "5105839",
    "ok": 1,
-   "min": "13",
+   "min": "14",
    "rank": 50
   },
   {
@@ -3752,11 +3752,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4066354",
@@ -3796,8 +3796,8 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-UTASMYKHAILIUK10-2",
      "player": "Svi Mykhailiuk",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     },
     {
      "stat": "AST",
@@ -3806,8 +3806,8 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-UTASMYKHAILIUK10-2",
      "player": "Svi Mykhailiuk",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 2,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -3820,18 +3820,18 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
+   "sit": "GREEN!",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "3133602",
-   "ok": 2,
-   "min": "17",
+   "ok": 4,
+   "min": "18",
    "rank": 52
   },
   {
@@ -4156,22 +4156,22 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSNQUETA88-2",
      "player": "Neemias Queta",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4397424",
    "ok": 0,
-   "min": "12",
+   "min": "14",
    "rank": 57
   },
   {
@@ -4184,10 +4184,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T20:20",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 3.89,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -4230,10 +4230,10 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -4336,7 +4336,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSJWALSH27-5",
      "player": "Jordan Walsh",
      "need": 5,
-     "got": 10,
+     "got": 12,
      "met": true
     },
     {
@@ -4372,16 +4372,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.1",
+   "desc": "In Progress",
+   "clock": "9:42",
    "score": [
-    "74",
-    "64"
+    "78",
+    "71"
    ],
    "espn_event": "401910240",
    "player_id": "4683689",
    "ok": 2,
-   "min": "12",
+   "min": "14",
    "rank": 60
   },
   {
@@ -4534,10 +4534,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T03:30",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 1.17,
-   "pl": null,
+   "pl": 1.17,
    "legs": [
     {
      "stat": "PTS",
@@ -4570,10 +4570,10 @@
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -4581,7 +4581,7 @@
    "espn_event": "401910239",
    "player_id": "5211175",
    "ok": 3,
-   "min": "33",
+   "min": "34",
    "rank": 63
   },
   {
@@ -4874,10 +4874,10 @@
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T02:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.96,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -4920,10 +4920,10 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "11.7",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "114",
     "104"
@@ -4931,20 +4931,20 @@
    "espn_event": "401910239",
    "player_id": "4593125",
    "ok": 2,
-   "min": "33",
+   "min": "34",
    "rank": 68
   }
  ],
  "nosso": {
   "n": 333,
-  "liquidados": 306,
-  "greens": 44,
-  "reds": 248,
+  "liquidados": 317,
+  "greens": 46,
+  "reds": 257,
   "voids": 14,
-  "abertos": 27,
-  "stake": 145.4,
-  "lucro": -15.44,
-  "roi": -10.6,
+  "abertos": 16,
+  "stake": 150.9,
+  "lucro": -16.25,
+  "roi": -10.8,
   "odd_avg": 9.12,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
@@ -5018,17 +5018,17 @@
     "date": "2027-01-01",
     "datebr": "01/01",
     "n": 5,
-    "liquidados": 37,
-    "greens": 6,
-    "reds": 31,
+    "liquidados": 48,
+    "greens": 8,
+    "reds": 40,
     "voids": 4,
-    "pendentes": 24,
-    "stake": 18.5,
-    "lucro": -1.07,
-    "roi": -5.8,
+    "pendentes": 13,
+    "stake": 24.0,
+    "lucro": -1.87,
+    "roi": -7.8,
     "odd_avg": 8.63,
     "ev_avg": 27.1,
-    "cum": -15.44
+    "cum": -16.24
    },
    {
     "date": "2027-01-02",
@@ -5044,7 +5044,7 @@
     "roi": null,
     "odd_avg": 15.37,
     "ev_avg": 29.3,
-    "cum": -15.44
+    "cum": -16.24
    }
   ],
   "calendario": [
@@ -5112,14 +5112,14 @@
     "date": "2027-01-01",
     "datebr": "01/01",
     "n": 65,
-    "liquidados": 37,
-    "greens": 6,
-    "reds": 31,
+    "liquidados": 48,
+    "greens": 8,
+    "reds": 40,
     "voids": 4,
-    "pendentes": 24,
-    "stake": 18.5,
-    "lucro": -1.07,
-    "roi": -5.8,
+    "pendentes": 13,
+    "stake": 24.0,
+    "lucro": -1.87,
+    "roi": -7.8,
     "odd_avg": 8.63,
     "ev_avg": 27.1
    },
@@ -8204,443 +8204,575 @@
     "n": 256,
     "date": "2027-01-01",
     "datebr": "01/01",
+    "player": "Amen Thompson",
+    "odd": 6.04,
+    "res": "green",
+    "pnl": 2.52,
+    "cum": -11.85,
+    "u": 0.5,
+    "ev": 35.3
+   },
+   {
+    "n": 257,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Fred VanVleet",
+    "odd": 3.82,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -12.35,
+    "u": 0.5,
+    "ev": 35.1
+   },
+   {
+    "n": 258,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Naji Marshall",
+    "odd": 19.68,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -12.85,
+    "u": 0.5,
+    "ev": 31.8
+   },
+   {
+    "n": 259,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Morez Johnson Jr.",
+    "odd": 2.36,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -13.35,
+    "u": 0.5,
+    "ev": 26.1
+   },
+   {
+    "n": 260,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Kevin Durant",
+    "odd": 17.14,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -13.85,
+    "u": 0.5,
+    "ev": 25.8
+   },
+   {
+    "n": 261,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Santi Aldama",
+    "odd": 10.93,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -14.35,
+    "u": 0.5,
+    "ev": 20.0
+   },
+   {
+    "n": 262,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Zaccharie Risacher",
+    "odd": 3.34,
+    "res": "green",
+    "pnl": 1.17,
+    "cum": -13.18,
+    "u": 0.5,
+    "ev": 20.4
+   },
+   {
+    "n": 263,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Jabari Smith Jr.",
+    "odd": 9.15,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -13.68,
+    "u": 0.5,
+    "ev": 26.2
+   },
+   {
+    "n": 264,
+    "date": "2027-01-01",
+    "datebr": "01/01",
     "player": "Anthony Black",
     "odd": 3.41,
     "res": "red",
     "pnl": -0.5,
-    "cum": -14.87,
+    "cum": -14.18,
     "u": 0.5,
     "ev": 35.7
    },
    {
-    "n": 257,
+    "n": 265,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Jalen Suggs",
     "odd": 10.86,
     "res": "red",
     "pnl": -0.5,
-    "cum": -15.37,
+    "cum": -14.68,
     "u": 0.5,
     "ev": 24.7
    },
    {
-    "n": 258,
+    "n": 266,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Nikola Vučević",
     "odd": 2.69,
     "res": "green",
     "pnl": 0.85,
-    "cum": -14.53,
+    "cum": -13.83,
     "u": 0.5,
     "ev": 20.7
    },
    {
-    "n": 259,
+    "n": 267,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Victor Wembanyama",
     "odd": 12.85,
     "res": "red",
     "pnl": -0.5,
-    "cum": -15.03,
+    "cum": -14.33,
     "u": 0.5,
     "ev": 41.0
    },
    {
-    "n": 260,
+    "n": 268,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Paul Reed",
     "odd": 11.14,
     "res": "red",
     "pnl": -0.5,
-    "cum": -15.53,
+    "cum": -14.83,
     "u": 0.5,
     "ev": 39.3
    },
    {
-    "n": 261,
+    "n": 269,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Kel'el Ware",
     "odd": 3.81,
     "res": "red",
     "pnl": -0.5,
-    "cum": -16.03,
+    "cum": -15.33,
     "u": 0.5,
     "ev": 34.8
    },
    {
-    "n": 262,
+    "n": 270,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Trae Young",
     "odd": 10.61,
     "res": "red",
     "pnl": -0.5,
-    "cum": -16.53,
+    "cum": -15.83,
     "u": 0.5,
     "ev": 34.7
    },
    {
-    "n": 263,
+    "n": 271,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Ausar Thompson",
     "odd": 11.17,
     "res": "red",
     "pnl": -0.5,
-    "cum": -17.03,
+    "cum": -16.33,
     "u": 0.5,
     "ev": 28.3
    },
    {
-    "n": 264,
+    "n": 272,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Tyler Herro",
     "odd": 6.57,
     "res": "red",
     "pnl": -0.5,
-    "cum": -17.53,
+    "cum": -16.83,
     "u": 0.5,
     "ev": 27.2
    },
    {
-    "n": 265,
+    "n": 273,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Duncan Robinson",
     "odd": 9.98,
     "res": "red",
     "pnl": -0.5,
-    "cum": -18.03,
+    "cum": -17.33,
     "u": 0.5,
     "ev": 26.7
    },
    {
-    "n": 266,
+    "n": 274,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "LeBron James",
     "odd": 10.78,
     "res": "red",
     "pnl": -0.5,
-    "cum": -18.53,
+    "cum": -17.83,
     "u": 0.5,
     "ev": 23.8
    },
    {
-    "n": 267,
+    "n": 275,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Brandon Ingram",
     "odd": 6.1,
     "res": "red",
     "pnl": -0.5,
-    "cum": -19.03,
+    "cum": -18.33,
     "u": 0.5,
     "ev": 21.9
    },
    {
-    "n": 268,
+    "n": 276,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Aaron Gordon",
     "odd": 5.83,
     "res": "red",
     "pnl": -0.5,
-    "cum": -19.53,
+    "cum": -18.83,
     "u": 0.5,
     "ev": 25.4
    },
    {
-    "n": 269,
+    "n": 277,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Joel Embiid",
     "odd": 7.09,
     "res": "red",
     "pnl": -0.5,
-    "cum": -20.03,
+    "cum": -19.33,
     "u": 0.5,
     "ev": 23.6
    },
    {
-    "n": 270,
+    "n": 278,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Daniss Jenkins",
     "odd": 5.54,
     "res": "red",
     "pnl": -0.5,
-    "cum": -20.53,
+    "cum": -19.83,
     "u": 0.5,
     "ev": 23.0
    },
    {
-    "n": 271,
+    "n": 279,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "AJ Dybantsa",
     "odd": 3.07,
     "res": "green",
     "pnl": 1.03,
-    "cum": -19.49,
+    "cum": -18.8,
     "u": 0.5,
     "ev": 22.1
    },
    {
-    "n": 272,
+    "n": 280,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "RJ Barrett",
     "odd": 12.21,
     "res": "red",
     "pnl": -0.5,
-    "cum": -19.99,
+    "cum": -19.3,
     "u": 0.5,
     "ev": 21.8
    },
    {
-    "n": 273,
+    "n": 281,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Dylan Harper",
     "odd": 5.62,
     "res": "green",
     "pnl": 2.31,
-    "cum": -17.68,
+    "cum": -16.99,
     "u": 0.5,
     "ev": 20.9
    },
    {
-    "n": 274,
+    "n": 282,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Collin Murray-Boyles",
     "odd": 6.65,
     "res": "red",
     "pnl": -0.5,
-    "cum": -18.18,
+    "cum": -17.49,
     "u": 0.5,
     "ev": 28.7
    },
    {
-    "n": 275,
+    "n": 283,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Kobe Sanders",
     "odd": 6.35,
     "res": "red",
     "pnl": -0.5,
-    "cum": -18.68,
+    "cum": -17.99,
     "u": 0.5,
     "ev": 22.8
    },
    {
-    "n": 276,
+    "n": 284,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Tyrese Maxey",
     "odd": 14.4,
     "res": "red",
     "pnl": -0.5,
-    "cum": -19.18,
+    "cum": -18.49,
     "u": 0.5,
     "ev": 20.1
    },
    {
-    "n": 277,
+    "n": 285,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Alperen Sengun",
+    "odd": 7.98,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -18.99,
+    "u": 0.5,
+    "ev": 25.6
+   },
+   {
+    "n": 286,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Kevin Porter Jr.",
     "odd": 6.3,
     "res": "green",
     "pnl": 2.65,
-    "cum": -16.53,
+    "cum": -16.34,
     "u": 0.5,
     "ev": 21.9
    },
    {
-    "n": 278,
+    "n": 287,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Bub Carrington",
     "odd": 3.7,
     "res": "green",
     "pnl": 1.35,
-    "cum": -15.18,
+    "cum": -14.99,
     "u": 0.5,
     "ev": 31.0
    },
    {
-    "n": 279,
+    "n": 288,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Wendell Carter Jr.",
     "odd": 13.48,
     "res": "green",
     "pnl": 6.24,
-    "cum": -8.94,
+    "cum": -8.75,
     "u": 0.5,
     "ev": 23.7
    },
    {
-    "n": 280,
+    "n": 289,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "AJ Green",
     "odd": 13.05,
     "res": "red",
     "pnl": -0.5,
-    "cum": -9.44,
+    "cum": -9.25,
     "u": 0.5,
     "ev": 30.1
    },
    {
-    "n": 281,
+    "n": 290,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Kevin Huerter",
     "odd": 9.51,
     "res": "red",
     "pnl": -0.5,
-    "cum": -9.94,
+    "cum": -9.75,
     "u": 0.5,
     "ev": 20.7
    },
    {
-    "n": 282,
+    "n": 291,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Jaylen Brown",
     "odd": 8.11,
     "res": "red",
     "pnl": -0.5,
-    "cum": -10.44,
+    "cum": -10.25,
     "u": 0.5,
     "ev": 23.7
    },
    {
-    "n": 283,
+    "n": 292,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Ja'Kobe Walter",
     "odd": 9.63,
     "res": "red",
     "pnl": -0.5,
-    "cum": -10.94,
+    "cum": -10.75,
     "u": 0.5,
     "ev": 20.4
    },
    {
-    "n": 284,
+    "n": 293,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Tobias Harris",
     "odd": 13.65,
     "res": "red",
     "pnl": -0.5,
-    "cum": -11.44,
+    "cum": -11.25,
     "u": 0.5,
     "ev": 23.9
    },
    {
-    "n": 285,
+    "n": 294,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Devin Vassell",
     "odd": 3.6,
     "res": "red",
     "pnl": -0.5,
-    "cum": -11.94,
+    "cum": -11.75,
     "u": 0.5,
     "ev": 27.5
    },
    {
-    "n": 286,
+    "n": 295,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Brayden Burries",
     "odd": 18.55,
     "res": "red",
     "pnl": -0.5,
-    "cum": -12.44,
+    "cum": -12.25,
     "u": 0.5,
     "ev": 24.3
    },
    {
-    "n": 287,
+    "n": 296,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Max Strus",
     "odd": 13.22,
     "res": "red",
     "pnl": -0.5,
-    "cum": -12.94,
+    "cum": -12.75,
     "u": 0.5,
     "ev": 31.8
    },
    {
-    "n": 288,
+    "n": 297,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Alex Sarr",
     "odd": 13.29,
     "res": "red",
     "pnl": -0.5,
-    "cum": -13.44,
+    "cum": -13.25,
     "u": 0.5,
     "ev": 21.9
    },
    {
-    "n": 289,
+    "n": 298,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Reed Sheppard",
+    "odd": 10.24,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -13.75,
+    "u": 0.5,
+    "ev": 28.0
+   },
+   {
+    "n": 299,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Max Christie",
+    "odd": 8.79,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -14.25,
+    "u": 0.5,
+    "ev": 21.2
+   },
+   {
+    "n": 300,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Ousmane Dieng",
     "odd": 2.99,
     "res": "red",
     "pnl": -0.5,
-    "cum": -13.94,
+    "cum": -14.75,
     "u": 0.5,
     "ev": 34.2
    },
    {
-    "n": 290,
+    "n": 301,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Immanuel Quickley",
     "odd": 4.3,
     "res": "red",
     "pnl": -0.5,
-    "cum": -14.44,
+    "cum": -15.25,
     "u": 0.5,
     "ev": 31.8
    },
    {
-    "n": 291,
+    "n": 302,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Jamal Shead",
     "odd": 13.12,
     "res": "red",
     "pnl": -0.5,
-    "cum": -14.94,
+    "cum": -15.75,
     "u": 0.5,
     "ev": 30.9
    },
    {
-    "n": 292,
+    "n": 303,
     "date": "2027-01-01",
     "datebr": "01/01",
     "player": "Anfernee Simons",
     "odd": 9.69,
     "res": "red",
     "pnl": -0.5,
-    "cum": -15.44,
+    "cum": -16.25,
     "u": 0.5,
     "ev": 33.7
    }
@@ -11301,60 +11433,60 @@
     "player": "Amen Thompson",
     "odd": 6.04,
     "ev": 35.3,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 2.52,
-    "pl": null
+    "pl": 2.52
    },
    {
     "data": "2027-01-01",
     "player": "Fred VanVleet",
     "odd": 3.82,
     "ev": 35.1,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.41,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
     "player": "Naji Marshall",
     "odd": 19.68,
     "ev": 31.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 9.34,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
     "player": "Morez Johnson Jr.",
     "odd": 2.36,
     "ev": 26.1,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 0.68,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
     "player": "Kevin Durant",
     "odd": 17.14,
     "ev": 25.8,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 8.07,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
     "player": "Santi Aldama",
     "odd": 10.93,
     "ev": 20.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.96,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11441,10 +11573,10 @@
     "player": "Zaccharie Risacher",
     "odd": 3.34,
     "ev": 20.4,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.17,
-    "pl": null
+    "pl": 1.17
    },
    {
     "data": "2027-01-01",
@@ -11471,10 +11603,10 @@
     "player": "Jabari Smith Jr.",
     "odd": 9.15,
     "ev": 26.2,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.08,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11741,10 +11873,10 @@
     "player": "Alperen Sengun",
     "odd": 7.98,
     "ev": 25.6,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 3.49,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11891,20 +12023,20 @@
     "player": "Reed Sheppard",
     "odd": 10.24,
     "ev": 28.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.62,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
     "player": "Max Christie",
     "odd": 8.79,
     "ev": 21.2,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 3.89,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11986,20 +12118,20 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 38,
-   "stake": 19.0,
-   "ev_avg": 29.0,
-   "odd_avg": 11.49,
-   "ev_expected": 5.51,
-   "liquidados": 23,
+   "n": 39,
+   "stake": 19.5,
+   "ev_avg": 29.1,
+   "odd_avg": 11.52,
+   "ev_expected": 5.67,
+   "liquidados": 29,
    "greens": 2,
-   "reds": 21,
+   "reds": 27,
    "voids": 4,
-   "lucro": -4.13,
-   "stake_liq": 11.5,
-   "roi": -35.9,
-   "vivos": 10,
-   "aguardando": 1,
+   "lucro": -7.13,
+   "stake_liq": 14.5,
+   "roi": -49.2,
+   "vivos": 4,
+   "aguardando": 2,
    "data": "2027-01-01–2027-01-02"
   },
   "games": [
@@ -12021,14 +12153,41 @@
     "ev_avg": 12.0,
     "odd_avg": 15.17,
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.1",
-    "period": 2,
+    "desc": "In Progress",
+    "clock": "9:42",
+    "period": 3,
     "score": [
-     "74",
-     "64"
+     "78",
+     "71"
     ],
     "espn_event": "401910240"
+   },
+   {
+    "key": "27JAN02CLECHA",
+    "slug": "",
+    "short": "CLE @ CHA",
+    "away": "Cleveland Cavaliers",
+    "home": "Charlotte Hornets",
+    "away_abbr": "CLE",
+    "home_abbr": "CHA",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "away_color": "860038",
+    "home_color": "008ca8",
+    "tip": "",
+    "date": "",
+    "n": 2,
+    "ev_avg": 21.4,
+    "odd_avg": 8.05,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910241"
    },
    {
     "key": "27JAN01DALHOU",
@@ -12047,42 +12206,15 @@
     "n": 6,
     "ev_avg": 33.1,
     "odd_avg": 9.96,
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "period": 4,
     "score": [
      "114",
      "104"
     ],
     "espn_event": "401910239"
-   },
-   {
-    "key": "27JAN02CLECHA",
-    "slug": "",
-    "short": "CLE @ CHA",
-    "away": "Cleveland Cavaliers",
-    "home": "Charlotte Hornets",
-    "away_abbr": "CLE",
-    "home_abbr": "CHA",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "away_color": "860038",
-    "home_color": "008ca8",
-    "tip": "",
-    "date": "",
-    "n": 1,
-    "ev_avg": 11.6,
-    "odd_avg": 3.69,
-    "state": "pre",
-    "desc": "Scheduled",
-    "clock": "0.0",
-    "period": 0,
-    "score": [
-     "0",
-     "0"
-    ],
-    "espn_event": "401910241"
    },
    {
     "key": "27JAN01LACTOR",
@@ -12204,10 +12336,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T02:10",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 5.5,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12254,10 +12386,10 @@
       "pm": 76
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "114",
      "104"
@@ -12574,10 +12706,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T21:31",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 5.04,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12624,10 +12756,10 @@
       "pm": 29
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "114",
      "104"
@@ -12635,7 +12767,7 @@
     "espn_event": "401910239",
     "player_id": "4433192",
     "ok": 3,
-    "min": "26",
+    "min": "27",
     "rank": 6
    },
    {
@@ -13294,6 +13426,80 @@
     "rank": 15
    },
    {
+    "id": 39,
+    "player": "Grayson Allen",
+    "game": "27JAN02CLECHA",
+    "odd": 12.42,
+    "ev": 31.2,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T01:03",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.71,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 23,
+      "ticker": "KXNBAPTS-27JAN02CLECHA-CHAGALLEN8-20",
+      "player": "Grayson Allen",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 40,
+      "ticker": "KXNBAREB-27JAN02CLECHA-CHAGALLEN8-4",
+      "player": "Grayson Allen",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 44
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 79,
+      "ticker": "KXNBAAST-27JAN02CLECHA-CHAGALLEN8-2",
+      "player": "Grayson Allen",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 74,
+      "ticker": "KXNBA3PT-27JAN02CLECHA-CHAGALLEN8-2",
+      "player": "Grayson Allen",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910241",
+    "player_id": "3135045",
+    "ok": 0,
+    "min": null,
+    "rank": 16
+   },
+   {
     "id": 2,
     "player": "Alperen Sengun",
     "game": "27JAN01DALHOU",
@@ -13303,10 +13509,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T02:10",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 1.02,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13342,10 +13548,10 @@
       "pm": 50
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "114",
      "104"
@@ -13354,7 +13560,7 @@
     "player_id": "4871144",
     "ok": 2,
     "min": "34",
-    "rank": 16
+    "rank": 17
    },
    {
     "id": 10,
@@ -13428,7 +13634,7 @@
     "player_id": "4712849",
     "ok": 2,
     "min": "34",
-    "rank": 17
+    "rank": 18
    },
    {
     "id": 23,
@@ -13502,7 +13708,7 @@
     "player_id": "5104157",
     "ok": 1,
     "min": "28",
-    "rank": 18
+    "rank": 19
    },
    {
     "id": 34,
@@ -13576,7 +13782,7 @@
     "player_id": "4065778",
     "ok": 3,
     "min": "27",
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 24,
@@ -13639,7 +13845,7 @@
     "player_id": "4431678",
     "ok": 3,
     "min": "35",
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 33,
@@ -13713,7 +13919,7 @@
     "player_id": "6440",
     "ok": 3,
     "min": "18",
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 3,
@@ -13725,10 +13931,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T03:10",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 4.46,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -13775,10 +13981,10 @@
       "pm": 62
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "114",
      "104"
@@ -13786,8 +13992,8 @@
     "espn_event": "401910239",
     "player_id": "4432639",
     "ok": 3,
-    "min": "36",
-    "rank": 22
+    "min": "37",
+    "rank": 23
    },
    {
     "id": 25,
@@ -13861,7 +14067,7 @@
     "player_id": "3448",
     "ok": 1,
     "min": "20",
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 12,
@@ -13935,7 +14141,7 @@
     "player_id": "4432165",
     "ok": 2,
     "min": "24",
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 7,
@@ -13981,7 +14187,7 @@
       "ticker": "KXNBAAST-27JAN01BOSUTA-BOSNQUETA88-2",
       "player": "Neemias Queta",
       "need": 2,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 60
      },
@@ -13999,17 +14205,17 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.1",
+    "desc": "In Progress",
+    "clock": "9:42",
     "score": [
-     "74",
-     "64"
+     "78",
+     "71"
     ],
     "espn_event": "401910240",
     "player_id": "4397424",
     "ok": 0,
-    "min": "12",
-    "rank": 25
+    "min": "14",
+    "rank": 26
    },
    {
     "id": 26,
@@ -14083,7 +14289,7 @@
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 13,
@@ -14146,7 +14352,7 @@
     "player_id": "4397140",
     "ok": 2,
     "min": "29",
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 35,
@@ -14220,7 +14426,7 @@
     "player_id": "4395724",
     "ok": 3,
     "min": "29",
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 4,
@@ -14284,17 +14490,17 @@
     ],
     "sit": "VOID",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.1",
+    "desc": "In Progress",
+    "clock": "9:42",
     "score": [
-     "74",
-     "64"
+     "78",
+     "71"
     ],
     "espn_event": "401910240",
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 29,
@@ -14368,7 +14574,7 @@
     "player_id": "3059318",
     "ok": 1,
     "min": "34",
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 32,
@@ -14432,17 +14638,17 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.1",
+    "desc": "In Progress",
+    "clock": "9:42",
     "score": [
-     "74",
-     "64"
+     "78",
+     "71"
     ],
     "espn_event": "401910240",
     "player_id": "4432174",
     "ok": 2,
     "min": "10",
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 36,
@@ -14505,7 +14711,7 @@
     "player_id": "5214640",
     "ok": 2,
     "min": "19",
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 38,
@@ -14568,7 +14774,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 5,
@@ -14592,7 +14798,7 @@
       "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAKGEORGE3-25",
       "player": "Keyonte George",
       "need": 25,
-      "got": 9,
+      "got": 12,
       "met": false,
       "pm": 29
      },
@@ -14625,24 +14831,24 @@
       "ticker": "KXNBA3PT-27JAN01BOSUTA-UTAKGEORGE3-4",
       "player": "Keyonte George",
       "need": 4,
-      "got": 2,
+      "got": 3,
       "met": false,
       "pm": 27
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.1",
+    "desc": "In Progress",
+    "clock": "9:42",
     "score": [
-     "74",
-     "64"
+     "78",
+     "71"
     ],
     "espn_event": "401910240",
     "player_id": "4433627",
     "ok": 1,
-    "min": "16",
-    "rank": 34
+    "min": "18",
+    "rank": 35
    },
    {
     "id": 8,
@@ -14654,10 +14860,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T04:40",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 1.63,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -14693,10 +14899,10 @@
       "pm": 87
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "114",
      "104"
@@ -14705,7 +14911,7 @@
     "player_id": "3202",
     "ok": 2,
     "min": "35",
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 27,
@@ -14779,7 +14985,7 @@
     "player_id": "4845367",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 30,
@@ -14791,10 +14997,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T08:00",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 9.23,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -14841,10 +15047,10 @@
       "pm": 67
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "11.7",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "114",
      "104"
@@ -14853,7 +15059,7 @@
     "player_id": "4684740",
     "ok": 3,
     "min": "39",
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 6,
@@ -14877,7 +15083,7 @@
       "ticker": "KXNBAPTS-27JAN01BOSUTA-UTAJJACKSON20-15",
       "player": "Jaren Jackson Jr.",
       "need": 15,
-      "got": 3,
+      "got": 7,
       "met": false,
       "pm": 39
      },
@@ -14888,7 +15094,7 @@
       "ticker": "KXNBAREB-27JAN01BOSUTA-UTAJJACKSON20-4",
       "player": "Jaren Jackson Jr.",
       "need": 4,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 56
      },
@@ -14917,30 +15123,30 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.1",
+    "desc": "In Progress",
+    "clock": "9:42",
     "score": [
-     "74",
-     "64"
+     "78",
+     "71"
     ],
     "espn_event": "401910240",
     "player_id": "4277961",
     "ok": 1,
-    "min": "10",
-    "rank": 38
+    "min": "13",
+    "rank": 39
    }
   ],
   "modelo": {
-   "n": 161,
-   "liquidados": 150,
+   "n": 162,
+   "liquidados": 156,
    "greens": 10,
-   "reds": 131,
+   "reds": 137,
    "voids": 9,
-   "abertos": 11,
-   "stake": 70.5,
-   "lucro": -37.54,
-   "roi": -53.2,
-   "odd_avg": 11.65,
+   "abertos": 6,
+   "stake": 73.5,
+   "lucro": -40.54,
+   "roi": -55.2,
+   "odd_avg": 11.66,
    "ev_avg": 33.3,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
@@ -14997,17 +15203,17 @@
      "date": "2027-01-01",
      "datebr": "01/01",
      "n": 4,
-     "liquidados": 23,
+     "liquidados": 29,
      "greens": 2,
-     "reds": 21,
+     "reds": 27,
      "voids": 4,
-     "pendentes": 10,
-     "stake": 11.5,
-     "lucro": -4.13,
-     "roi": -35.9,
+     "pendentes": 4,
+     "stake": 14.5,
+     "lucro": -7.13,
+     "roi": -49.2,
      "odd_avg": 11.7,
      "ev_avg": 29.5,
-     "cum": -37.54
+     "cum": -40.54
     },
     {
      "date": "2027-01-02",
@@ -15017,13 +15223,13 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 1,
+     "pendentes": 2,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 3.69,
-     "ev_avg": 11.6,
-     "cum": -37.54
+     "odd_avg": 8.06,
+     "ev_avg": 21.4,
+     "cum": -40.54
     }
    ],
    "calendario": [
@@ -15076,31 +15282,31 @@
      "date": "2027-01-01",
      "datebr": "01/01",
      "n": 37,
-     "liquidados": 23,
+     "liquidados": 29,
      "greens": 2,
-     "reds": 21,
+     "reds": 27,
      "voids": 4,
-     "pendentes": 10,
-     "stake": 11.5,
-     "lucro": -4.13,
-     "roi": -35.9,
+     "pendentes": 4,
+     "stake": 14.5,
+     "lucro": -7.13,
+     "roi": -49.2,
      "odd_avg": 11.7,
      "ev_avg": 29.5
     },
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 1,
+     "n": 2,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 1,
+     "pendentes": 2,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 3.69,
-     "ev_avg": 11.6
+     "odd_avg": 8.06,
+     "ev_avg": 21.4
     }
    ],
    "curva": [
@@ -16524,277 +16730,349 @@
      "n": 119,
      "date": "2027-01-01",
      "datebr": "01/01",
+     "player": "Fred VanVleet",
+     "odd": 12.01,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -33.92,
+     "u": 0.5,
+     "ev": 81.8
+    },
+    {
+     "n": 120,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Alperen Sengun",
+     "odd": 3.04,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -34.42,
+     "u": 0.5,
+     "ev": 27.9
+    },
+    {
+     "n": 121,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Jabari Smith Jr.",
+     "odd": 9.92,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -34.92,
+     "u": 0.5,
+     "ev": 19.1
+    },
+    {
+     "n": 122,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Kevin Durant",
+     "odd": 4.27,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -35.42,
+     "u": 0.5,
+     "ev": 10.6
+    },
+    {
+     "n": 123,
+     "date": "2027-01-01",
+     "datebr": "01/01",
      "player": "Wendell Carter Jr.",
      "odd": 11.52,
      "res": "green",
      "pnl": 5.26,
-     "cum": -28.15,
+     "cum": -30.15,
      "u": 0.5,
      "ev": 39.4
     },
     {
-     "n": 120,
+     "n": 124,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Anthony Black",
      "odd": 9.33,
      "res": "red",
      "pnl": -0.5,
-     "cum": -28.65,
+     "cum": -30.65,
      "u": 0.5,
      "ev": 25.2
     },
     {
-     "n": 121,
+     "n": 125,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Desmond Bane",
      "odd": 8.52,
      "res": "red",
      "pnl": -0.5,
-     "cum": -29.15,
+     "cum": -31.15,
      "u": 0.5,
      "ev": 45.7
     },
     {
-     "n": 122,
+     "n": 126,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Jalen Suggs",
      "odd": 14.67,
      "res": "red",
      "pnl": -0.5,
-     "cum": -29.65,
+     "cum": -31.65,
      "u": 0.5,
      "ev": 16.0
     },
     {
-     "n": 123,
+     "n": 127,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Kevin Porter Jr.",
      "odd": 3.79,
      "res": "red",
      "pnl": -0.5,
-     "cum": -30.15,
+     "cum": -32.16,
      "u": 0.5,
      "ev": 12.8
     },
     {
-     "n": 124,
+     "n": 128,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Daniss Jenkins",
      "odd": 12.41,
      "res": "red",
      "pnl": -0.5,
-     "cum": -30.65,
+     "cum": -32.66,
      "u": 0.5,
      "ev": 64.5
     },
     {
-     "n": 125,
+     "n": 129,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "LeBron James",
      "odd": 13.93,
      "res": "red",
      "pnl": -0.5,
-     "cum": -31.15,
+     "cum": -33.16,
      "u": 0.5,
      "ev": 60.1
     },
     {
-     "n": 126,
+     "n": 130,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Trae Young",
      "odd": 14.47,
      "res": "red",
      "pnl": -0.5,
-     "cum": -31.65,
+     "cum": -33.66,
      "u": 0.5,
      "ev": 52.3
     },
     {
-     "n": 127,
+     "n": 131,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Jaylen Brown",
      "odd": 17.61,
      "res": "red",
      "pnl": -0.5,
-     "cum": -32.16,
+     "cum": -34.16,
      "u": 0.5,
      "ev": 51.6
     },
     {
-     "n": 128,
+     "n": 132,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Duncan Robinson",
      "odd": 15.64,
      "res": "red",
      "pnl": -0.5,
-     "cum": -32.66,
+     "cum": -34.66,
      "u": 0.5,
      "ev": 48.3
     },
     {
-     "n": 129,
+     "n": 133,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Tristan da Silva",
      "odd": 10.14,
      "res": "red",
      "pnl": -0.5,
-     "cum": -33.16,
+     "cum": -35.16,
      "u": 0.5,
      "ev": 45.6
     },
     {
-     "n": 130,
+     "n": 134,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Ausar Thompson",
      "odd": 16.43,
      "res": "red",
      "pnl": -0.5,
-     "cum": -33.66,
+     "cum": -35.66,
      "u": 0.5,
      "ev": 40.8
     },
     {
-     "n": 131,
+     "n": 135,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Brandon Ingram",
      "odd": 4.92,
      "res": "red",
      "pnl": -0.5,
-     "cum": -34.16,
+     "cum": -36.16,
      "u": 0.5,
      "ev": 40.6
     },
     {
-     "n": 132,
+     "n": 136,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Victor Wembanyama",
      "odd": 12.85,
      "res": "red",
      "pnl": -0.5,
-     "cum": -34.66,
+     "cum": -36.66,
      "u": 0.5,
      "ev": 24.9
     },
     {
-     "n": 133,
+     "n": 137,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Tyrese Maxey",
      "odd": 3.22,
      "res": "green",
      "pnl": 1.11,
-     "cum": -33.54,
+     "cum": -35.54,
      "u": 0.5,
      "ev": 21.6
     },
     {
-     "n": 134,
+     "n": 138,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Brook Lopez",
      "odd": 21.59,
      "res": "red",
      "pnl": -0.5,
-     "cum": -34.04,
+     "cum": -36.04,
      "u": 0.5,
      "ev": 18.9
     },
     {
-     "n": 135,
+     "n": 139,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Devin Vassell",
      "odd": 15.07,
      "res": "red",
      "pnl": -0.5,
-     "cum": -34.54,
+     "cum": -36.54,
      "u": 0.5,
      "ev": 38.2
     },
     {
-     "n": 136,
+     "n": 140,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Joel Embiid",
      "odd": 10.73,
      "res": "red",
      "pnl": -0.5,
-     "cum": -35.04,
+     "cum": -37.04,
      "u": 0.5,
      "ev": 11.9
     },
     {
-     "n": 137,
+     "n": 141,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Amen Thompson",
+     "odd": 19.45,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -37.54,
+     "u": 0.5,
+     "ev": 10.2
+    },
+    {
+     "n": 142,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Paul Reed",
      "odd": 18.71,
      "res": "red",
      "pnl": -0.5,
-     "cum": -35.54,
+     "cum": -38.04,
      "u": 0.5,
      "ev": 37.9
     },
     {
-     "n": 138,
+     "n": 143,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Tobias Harris",
      "odd": 10.63,
      "res": "red",
      "pnl": -0.5,
-     "cum": -36.04,
+     "cum": -38.54,
      "u": 0.5,
      "ev": 19.9
     },
     {
-     "n": 139,
+     "n": 144,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Max Strus",
      "odd": 13.61,
      "res": "red",
      "pnl": -0.5,
-     "cum": -36.54,
+     "cum": -39.04,
      "u": 0.5,
      "ev": 22.5
     },
     {
-     "n": 140,
+     "n": 145,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Immanuel Quickley",
      "odd": 4.98,
      "res": "red",
      "pnl": -0.5,
-     "cum": -37.04,
+     "cum": -39.54,
      "u": 0.5,
      "ev": 12.6
     },
     {
-     "n": 141,
+     "n": 146,
      "date": "2027-01-01",
      "datebr": "01/01",
      "player": "Kasparas Jakučionis",
      "odd": 6.96,
      "res": "red",
      "pnl": -0.5,
-     "cum": -37.54,
+     "cum": -40.04,
      "u": 0.5,
      "ev": 11.6
+    },
+    {
+     "n": 147,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Tari Eason",
+     "odd": 11.07,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -40.54,
+     "u": 0.5,
+     "ev": 48.7
     }
    ],
    "picks": [
@@ -18033,30 +18311,30 @@
      "player": "Fred VanVleet",
      "odd": 12.01,
      "ev": 81.8,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.5,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
      "player": "Alperen Sengun",
      "odd": 3.04,
      "ev": 27.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 1.02,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
      "player": "Jabari Smith Jr.",
      "odd": 9.92,
      "ev": 19.1,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 4.46,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -18103,10 +18381,10 @@
      "player": "Kevin Durant",
      "odd": 4.27,
      "ev": 10.6,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 1.63,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -18323,10 +18601,10 @@
      "player": "Amen Thompson",
      "odd": 19.45,
      "ev": 10.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 9.23,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -18393,10 +18671,10 @@
      "player": "Tari Eason",
      "odd": 11.07,
      "ev": 48.7,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.04,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
@@ -18406,6 +18684,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 1.35,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Grayson Allen",
+     "odd": 12.42,
+     "ev": 31.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.71,
      "pl": null
     }
    ],
