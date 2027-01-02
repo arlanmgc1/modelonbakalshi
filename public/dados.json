@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-02T04:44:22",
- "updated_label": "02 Jan 2027 · 04:44",
+ "updated": "2027-01-02T04:52:50",
+ "updated_label": "02 Jan 2027 · 04:52",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 64,
-  "stake": 32.0,
-  "ev_avg": 27.7,
-  "odd_avg": 10.58,
-  "ev_expected": 8.85,
+  "n": 65,
+  "stake": 32.5,
+  "ev_avg": 27.6,
+  "odd_avg": 10.57,
+  "ev_expected": 8.98,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 64,
+  "aguardando": 65,
   "data": "2027-01-02"
  },
  "games": [
@@ -238,6 +238,33 @@
     "0"
    ],
    "espn_event": "401910249"
+  },
+  {
+   "key": "27JAN02UTAOKC",
+   "slug": "",
+   "short": "UTA @ OKC",
+   "away": "Utah Jazz",
+   "home": "Oklahoma City Thunder",
+   "away_abbr": "UTA",
+   "home_abbr": "OKC",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+   "away_color": "4e008e",
+   "home_color": "007ac1",
+   "tip": "",
+   "date": "",
+   "n": 1,
+   "ev_avg": 27.1,
+   "odd_avg": 10.02,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910247"
   }
  ],
  "picks": [
@@ -2292,6 +2319,76 @@
    "rank": 30
   },
   {
+   "id": 65,
+   "player": "Svi Mykhailiuk",
+   "game": "27JAN02UTAOKC",
+   "odd": 10.02,
+   "ev": 27.1,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T04:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.51,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-27JAN02UTAOKC-UTASMYKHAILIUK10-15",
+     "player": "Svi Mykhailiuk",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 79,
+     "ticker": "KXNBAREB-27JAN02UTAOKC-UTASMYKHAILIUK10-2",
+     "player": "Svi Mykhailiuk",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 72,
+     "ticker": "KXNBAAST-27JAN02UTAOKC-UTASMYKHAILIUK10-2",
+     "player": "Svi Mykhailiuk",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 63,
+     "ticker": "KXNBA3PT-27JAN02UTAOKC-UTASMYKHAILIUK10-2",
+     "player": "Svi Mykhailiuk",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910247",
+   "player_id": "3133602",
+   "ok": 0,
+   "min": null,
+   "rank": 31
+  },
+  {
    "id": 32,
    "player": "Anthony Davis",
    "game": "27JAN02BKNGSW",
@@ -2359,7 +2456,7 @@
    "player_id": "6583",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 49,
@@ -2429,7 +2526,7 @@
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 9,
@@ -2499,7 +2596,7 @@
    "player_id": "4395712",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 10,
@@ -2569,7 +2666,7 @@
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 11,
@@ -2639,7 +2736,7 @@
    "player_id": "4432816",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 41,
@@ -2709,7 +2806,7 @@
    "player_id": "3975",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 12,
@@ -2779,7 +2876,7 @@
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 16,
@@ -2849,7 +2946,7 @@
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 42,
@@ -2919,7 +3016,7 @@
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 60,
@@ -2979,7 +3076,7 @@
    "player_id": "3155942",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 20,
@@ -3049,7 +3146,7 @@
    "player_id": "4066383",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 33,
@@ -3109,7 +3206,7 @@
    "player_id": "4278067",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 13,
@@ -3169,7 +3266,7 @@
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 34,
@@ -3239,7 +3336,7 @@
    "player_id": "4397688",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 35,
@@ -3299,7 +3396,7 @@
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 36,
@@ -3369,7 +3466,7 @@
    "player_id": "2595516",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 61,
@@ -3439,7 +3536,7 @@
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 43,
@@ -3509,7 +3606,7 @@
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 62,
@@ -3579,7 +3676,7 @@
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 6,
@@ -3649,7 +3746,7 @@
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 54,
@@ -3719,7 +3816,7 @@
    "player_id": "4432158",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 50,
@@ -3779,7 +3876,7 @@
    "player_id": "4397014",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 51,
@@ -3849,7 +3946,7 @@
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 4,
@@ -3919,7 +4016,7 @@
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 64,
@@ -3989,7 +4086,7 @@
    "player_id": "3138196",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 63,
@@ -4059,7 +4156,7 @@
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 58,
@@ -4119,7 +4216,7 @@
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 5,
@@ -4189,7 +4286,7 @@
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 21,
@@ -4259,7 +4356,7 @@
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 22,
@@ -4319,7 +4416,7 @@
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 17,
@@ -4389,7 +4486,7 @@
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 55,
@@ -4459,7 +4556,7 @@
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 59,
@@ -4519,7 +4616,7 @@
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 3,
@@ -4589,16 +4686,16 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   }
  ],
  "nosso": {
-  "n": 394,
+  "n": 395,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 64,
+  "abertos": 65,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
@@ -4695,12 +4792,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 64,
+    "pendentes": 65,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.58,
-    "ev_avg": 27.7,
+    "odd_avg": 10.57,
+    "ev_avg": 27.6,
     "cum": -21.02
    }
   ],
@@ -4783,17 +4880,17 @@
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 64,
+    "n": 65,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 64,
+    "pendentes": 65,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.58,
-    "ev_avg": 27.7
+    "odd_avg": 10.57,
+    "ev_avg": 27.6
    }
   ],
   "curva": [
@@ -12529,6 +12626,16 @@
     "res": null,
     "unidade": 0.5,
     "pg": 12.94,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Svi Mykhailiuk",
+    "odd": 10.02,
+    "ev": 27.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.51,
     "pl": null
    }
   ]
