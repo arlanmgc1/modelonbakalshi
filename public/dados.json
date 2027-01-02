@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-02T04:52:50",
- "updated_label": "02 Jan 2027 · 04:52",
+ "updated": "2027-01-02T05:04:19",
+ "updated_label": "02 Jan 2027 · 05:04",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 65,
-  "stake": 32.5,
-  "ev_avg": 27.6,
-  "odd_avg": 10.57,
-  "ev_expected": 8.98,
+  "n": 68,
+  "stake": 34.0,
+  "ev_avg": 27.4,
+  "odd_avg": 10.37,
+  "ev_expected": 9.31,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 65,
+  "aguardando": 68,
   "data": "2027-01-02"
  },
  "games": [
@@ -145,9 +145,9 @@
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 7,
-   "ev_avg": 28.7,
-   "odd_avg": 5.68,
+   "n": 8,
+   "ev_avg": 27.7,
+   "odd_avg": 5.29,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -253,9 +253,9 @@
    "home_color": "007ac1",
    "tip": "",
    "date": "",
-   "n": 1,
-   "ev_avg": 27.1,
-   "odd_avg": 10.02,
+   "n": 3,
+   "ev_avg": 24.1,
+   "odd_avg": 8.4,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3399,6 +3399,76 @@
    "rank": 46
   },
   {
+   "id": 66,
+   "player": "Keyonte George",
+   "game": "27JAN02UTAOKC",
+   "odd": 6.38,
+   "ev": 23.5,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T05:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.69,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 71,
+     "ticker": "KXNBAPTS-27JAN02UTAOKC-UTAKGEORGE3-15",
+     "player": "Keyonte George",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 86,
+     "ticker": "KXNBAREB-27JAN02UTAOKC-UTAKGEORGE3-2",
+     "player": "Keyonte George",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "10+ ast",
+     "ask": 30,
+     "ticker": "KXNBAAST-27JAN02UTAOKC-UTAKGEORGE3-10",
+     "player": "Keyonte George",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 66,
+     "ticker": "KXNBA3PT-27JAN02UTAOKC-UTAKGEORGE3-2",
+     "player": "Keyonte George",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910247",
+   "player_id": "4433627",
+   "ok": 0,
+   "min": null,
+   "rank": 47
+  },
+  {
    "id": 36,
    "player": "Norman Powell",
    "game": "27JAN02LALCHI",
@@ -3466,7 +3536,7 @@
    "player_id": "2595516",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 61,
@@ -3536,7 +3606,7 @@
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 43,
@@ -3606,7 +3676,7 @@
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 62,
@@ -3676,7 +3746,7 @@
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 6,
@@ -3746,7 +3816,7 @@
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 54,
@@ -3816,7 +3886,7 @@
    "player_id": "4432158",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 50,
@@ -3876,7 +3946,7 @@
    "player_id": "4397014",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 51,
@@ -3946,7 +4016,7 @@
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 4,
@@ -4016,7 +4086,7 @@
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 64,
@@ -4086,7 +4156,7 @@
    "player_id": "3138196",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 63,
@@ -4156,7 +4226,77 @@
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
+  },
+  {
+   "id": 67,
+   "player": "Lauri Markkanen",
+   "game": "27JAN02UTAOKC",
+   "odd": 8.81,
+   "ev": 21.6,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T05:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.91,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 73,
+     "ticker": "KXNBAPTS-27JAN02UTAOKC-UTALMARKKANEN23-15",
+     "player": "Lauri Markkanen",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 32,
+     "ticker": "KXNBAREB-27JAN02UTAOKC-UTALMARKKANEN23-8",
+     "player": "Lauri Markkanen",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 51,
+     "ticker": "KXNBAAST-27JAN02UTAOKC-UTALMARKKANEN23-2",
+     "player": "Lauri Markkanen",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 65,
+     "ticker": "KXNBA3PT-27JAN02UTAOKC-UTALMARKKANEN23-3",
+     "player": "Lauri Markkanen",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910247",
+   "player_id": "4066336",
+   "ok": 0,
+   "min": null,
+   "rank": 59
   },
   {
    "id": 58,
@@ -4216,7 +4356,7 @@
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 60
   },
   {
    "id": 5,
@@ -4286,7 +4426,7 @@
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 61
   },
   {
    "id": 21,
@@ -4356,7 +4496,7 @@
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 62
   },
   {
    "id": 22,
@@ -4416,7 +4556,7 @@
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 63
   },
   {
    "id": 17,
@@ -4486,7 +4626,7 @@
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 64
   },
   {
    "id": 55,
@@ -4556,7 +4696,7 @@
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 65
   },
   {
    "id": 59,
@@ -4616,7 +4756,67 @@
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 66
+  },
+  {
+   "id": 68,
+   "player": "Zion Williamson",
+   "game": "27JAN02MIANOP",
+   "odd": 2.56,
+   "ev": 20.9,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T05:00",
+   "resultado": null,
+   "motivo": null,
+   "pg": 0.78,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 60,
+     "ticker": "KXNBAPTS-27JAN02MIANOP-NOPZWILLIAMSON1-20",
+     "player": "Zion Williamson",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 76,
+     "ticker": "KXNBAREB-27JAN02MIANOP-NOPZWILLIAMSON1-4",
+     "player": "Zion Williamson",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 78,
+     "ticker": "KXNBAAST-27JAN02MIANOP-NOPZWILLIAMSON1-2",
+     "player": "Zion Williamson",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910244",
+   "player_id": "4395628",
+   "ok": 0,
+   "min": null,
+   "rank": 67
   },
   {
    "id": 3,
@@ -4686,20 +4886,20 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 68
   }
  ],
  "nosso": {
-  "n": 395,
+  "n": 398,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 65,
+  "abertos": 68,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.31,
+  "odd_avg": 9.29,
   "ev_avg": 26.9,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -4792,12 +4992,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 65,
+    "pendentes": 68,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.57,
-    "ev_avg": 27.6,
+    "odd_avg": 10.37,
+    "ev_avg": 27.4,
     "cum": -21.02
    }
   ],
@@ -4880,17 +5080,17 @@
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 65,
+    "n": 68,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 65,
+    "pendentes": 68,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.57,
-    "ev_avg": 27.6
+    "odd_avg": 10.37,
+    "ev_avg": 27.4
    }
   ],
   "curva": [
@@ -12637,6 +12837,36 @@
     "unidade": 0.5,
     "pg": 4.51,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Keyonte George",
+    "odd": 6.38,
+    "ev": 23.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.69,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Lauri Markkanen",
+    "odd": 8.81,
+    "ev": 21.6,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.91,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Zion Williamson",
+    "odd": 2.56,
+    "ev": 20.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.78,
+    "pl": null
    }
   ]
  },
@@ -12648,11 +12878,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 34,
-   "stake": 17.0,
-   "ev_avg": 27.1,
-   "odd_avg": 11.82,
-   "ev_expected": 4.61,
+   "n": 35,
+   "stake": 17.5,
+   "ev_avg": 26.8,
+   "odd_avg": 11.74,
+   "ev_expected": 4.69,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -12661,7 +12891,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 34,
+   "aguardando": 35,
    "data": "2027-01-02"
   },
   "games": [
@@ -12880,6 +13110,33 @@
      "0"
     ],
     "espn_event": "401910249"
+   },
+   {
+    "key": "27JAN02UTAOKC",
+    "slug": "",
+    "short": "UTA @ OKC",
+    "away": "Utah Jazz",
+    "home": "Oklahoma City Thunder",
+    "away_abbr": "UTA",
+    "home_abbr": "OKC",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "away_color": "4e008e",
+    "home_color": "007ac1",
+    "tip": "",
+    "date": "",
+    "n": 1,
+    "ev_avg": 16.1,
+    "odd_avg": 8.82,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910247"
    }
   ],
   "picks": [
@@ -14353,6 +14610,80 @@
     "rank": 20
    },
    {
+    "id": 35,
+    "player": "Lauri Markkanen",
+    "game": "27JAN02UTAOKC",
+    "odd": 8.82,
+    "ev": 16.1,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T05:04",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.91,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 73,
+      "ticker": "KXNBAPTS-27JAN02UTAOKC-UTALMARKKANEN23-15",
+      "player": "Lauri Markkanen",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 31,
+      "ticker": "KXNBAREB-27JAN02UTAOKC-UTALMARKKANEN23-8",
+      "player": "Lauri Markkanen",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 35
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 52,
+      "ticker": "KXNBAAST-27JAN02UTAOKC-UTALMARKKANEN23-2",
+      "player": "Lauri Markkanen",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 52
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 66,
+      "ticker": "KXNBA3PT-27JAN02UTAOKC-UTALMARKKANEN23-3",
+      "player": "Lauri Markkanen",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 74
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910247",
+    "player_id": "4066336",
+    "ok": 0,
+    "min": null,
+    "rank": 21
+   },
+   {
     "id": 7,
     "player": "Sam Merrill",
     "game": "27JAN02CLECHA",
@@ -14424,7 +14755,7 @@
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 24,
@@ -14498,7 +14829,7 @@
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 31,
@@ -14572,7 +14903,7 @@
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 29,
@@ -14635,7 +14966,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 30,
@@ -14698,7 +15029,7 @@
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 34,
@@ -14761,7 +15092,7 @@
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 9,
@@ -14835,7 +15166,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 1,
@@ -14898,7 +15229,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 21,
@@ -14972,7 +15303,7 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 32,
@@ -15035,7 +15366,7 @@
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 33,
@@ -15109,7 +15440,7 @@
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 22,
@@ -15183,7 +15514,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 13,
@@ -15257,7 +15588,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 25,
@@ -15320,20 +15651,20 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    }
   ],
   "modelo": {
-   "n": 194,
+   "n": 195,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 34,
+   "abertos": 35,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.72,
+   "odd_avg": 11.71,
    "ev_avg": 32.3,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
@@ -15410,12 +15741,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 34,
+     "pendentes": 35,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.82,
-     "ev_avg": 27.1,
+     "odd_avg": 11.74,
+     "ev_avg": 26.8,
      "cum": -35.02
     }
    ],
@@ -15483,17 +15814,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 34,
+     "n": 35,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 34,
+     "pendentes": 35,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.82,
-     "ev_avg": 27.1
+     "odd_avg": 11.74,
+     "ev_avg": 26.8
     }
    ],
    "curva": [
@@ -19249,6 +19580,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 1.07,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Lauri Markkanen",
+     "odd": 8.82,
+     "ev": 16.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.91,
      "pl": null
     }
    ],
