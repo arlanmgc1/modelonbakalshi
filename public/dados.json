@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T21:11:39",
- "updated_label": "01 Jan 2027 · 21:11",
+ "updated": "2027-01-01T21:21:30",
+ "updated_label": "01 Jan 2027 · 21:21",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -176,12 +176,12 @@
    "ev_avg": 28.6,
    "odd_avg": 8.87,
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "period": 4,
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235"
   }
@@ -245,11 +245,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "5104157",
@@ -865,11 +865,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "4277905",
@@ -935,11 +935,11 @@
    ],
    "sit": "VOID",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "4845367",
@@ -1285,11 +1285,11 @@
    ],
    "sit": "GREEN!",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "4845374",
@@ -1985,11 +1985,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "4395630",
@@ -2745,11 +2745,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "6440",
@@ -3375,16 +3375,16 @@
    ],
    "sit": "GREEN!",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "5142718",
    "ok": 4,
-   "min": "34",
+   "min": "36",
    "rank": 46
   },
   {
@@ -3795,11 +3795,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "5160992",
@@ -4065,11 +4065,11 @@
    ],
    "sit": "GREEN!",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "5:09",
+   "desc": "End of Period",
+   "clock": "0.1",
    "score": [
-    "113",
-    "87"
+    "120",
+    "101"
    ],
    "espn_event": "401910235",
    "player_id": "5037871",
@@ -11334,12 +11334,12 @@
     "ev_avg": 29.2,
     "odd_avg": 11.87,
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:09",
+    "desc": "End of Period",
+    "clock": "0.1",
     "period": 4,
     "score": [
-     "113",
-     "87"
+     "120",
+     "101"
     ],
     "espn_event": "401910235"
    }
@@ -11629,11 +11629,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:09",
+    "desc": "End of Period",
+    "clock": "0.1",
     "score": [
-     "113",
-     "87"
+     "120",
+     "101"
     ],
     "espn_event": "401910235",
     "player_id": "4277905",
@@ -12284,11 +12284,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:09",
+    "desc": "End of Period",
+    "clock": "0.1",
     "score": [
-     "113",
-     "87"
+     "120",
+     "101"
     ],
     "espn_event": "401910235",
     "player_id": "4395630",
@@ -12569,11 +12569,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:09",
+    "desc": "End of Period",
+    "clock": "0.1",
     "score": [
-     "113",
-     "87"
+     "120",
+     "101"
     ],
     "espn_event": "401910235",
     "player_id": "5104157",
@@ -12780,11 +12780,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:09",
+    "desc": "End of Period",
+    "clock": "0.1",
     "score": [
-     "113",
-     "87"
+     "120",
+     "101"
     ],
     "espn_event": "401910235",
     "player_id": "6440",
@@ -13783,11 +13783,11 @@
     ],
     "sit": "VOID",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "5:09",
+    "desc": "End of Period",
+    "clock": "0.1",
     "score": [
-     "113",
-     "87"
+     "120",
+     "101"
     ],
     "espn_event": "401910235",
     "player_id": "4845367",
