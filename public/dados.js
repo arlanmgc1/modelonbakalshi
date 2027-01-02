@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T05:32:52",
- "updated_label": "02 Jan 2027 · 05:32",
+ "updated": "2027-01-02T05:43:34",
+ "updated_label": "02 Jan 2027 · 05:43",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 70,
-  "stake": 35.0,
-  "ev_avg": 27.2,
-  "odd_avg": 10.21,
-  "ev_expected": 9.52,
+  "n": 71,
+  "stake": 35.5,
+  "ev_avg": 27.1,
+  "odd_avg": 10.32,
+  "ev_expected": 9.63,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 70,
+  "aguardando": 71,
   "data": "2027-01-02"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "fdb927",
    "tip": "",
    "date": "",
-   "n": 9,
-   "ev_avg": 27.2,
-   "odd_avg": 12.03,
+   "n": 10,
+   "ev_avg": 26.7,
+   "odd_avg": 12.64,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4159,6 +4159,76 @@ window.DADOS = {
    "rank": 57
   },
   {
+   "id": 71,
+   "player": "Gui Santos",
+   "game": "27JAN02BKNGSW",
+   "odd": 18.21,
+   "ev": 22.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T05:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 8.61,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-27JAN02BKNGSW-GSWGSANTOS15-15",
+     "player": "Gui Santos",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 63,
+     "ticker": "KXNBAREB-27JAN02BKNGSW-GSWGSANTOS15-4",
+     "player": "Gui Santos",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 80,
+     "ticker": "KXNBAAST-27JAN02BKNGSW-GSWGSANTOS15-2",
+     "player": "Gui Santos",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 33,
+     "ticker": "KXNBA3PT-27JAN02BKNGSW-GSWGSANTOS15-2",
+     "player": "Gui Santos",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910248",
+   "player_id": "4997536",
+   "ok": 0,
+   "min": null,
+   "rank": 58
+  },
+  {
    "id": 63,
    "player": "Devin Booker",
    "game": "27JAN02SACPHX",
@@ -4226,7 +4296,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 67,
@@ -4296,7 +4366,7 @@ window.DADOS = {
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 58,
@@ -4356,7 +4426,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 5,
@@ -4426,7 +4496,7 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 21,
@@ -4496,7 +4566,7 @@ window.DADOS = {
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 22,
@@ -4556,7 +4626,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 17,
@@ -4626,7 +4696,7 @@ window.DADOS = {
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 55,
@@ -4696,7 +4766,7 @@ window.DADOS = {
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 59,
@@ -4756,7 +4826,7 @@ window.DADOS = {
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 68,
@@ -4816,7 +4886,7 @@ window.DADOS = {
    "player_id": "4395628",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 69,
@@ -4886,7 +4956,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 3,
@@ -4956,7 +5026,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 70,
@@ -5016,20 +5086,20 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 71
   }
  ],
  "nosso": {
-  "n": 400,
+  "n": 401,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 70,
+  "abertos": 71,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.27,
+  "odd_avg": 9.29,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -5122,12 +5192,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 70,
+    "pendentes": 71,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.21,
-    "ev_avg": 27.2,
+    "odd_avg": 10.32,
+    "ev_avg": 27.1,
     "cum": -21.02
    }
   ],
@@ -5210,17 +5280,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 70,
+    "n": 71,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 70,
+    "pendentes": 71,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.21,
-    "ev_avg": 27.2
+    "odd_avg": 10.32,
+    "ev_avg": 27.1
    }
   ],
   "curva": [
@@ -13016,6 +13086,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 1.9,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Gui Santos",
+    "odd": 18.21,
+    "ev": 22.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 8.61,
     "pl": null
    }
   ]
