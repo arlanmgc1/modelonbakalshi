@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T10:06:07",
- "updated_label": "02 Jan 2027 · 10:06",
+ "updated": "2027-01-02T10:17:40",
+ "updated_label": "02 Jan 2027 · 10:17",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -14615,11 +14615,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 60,
-   "stake": 30.0,
-   "ev_avg": 24.6,
-   "odd_avg": 11.21,
-   "ev_expected": 7.39,
+   "n": 61,
+   "stake": 30.5,
+   "ev_avg": 24.5,
+   "odd_avg": 11.16,
+   "ev_expected": 7.49,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -14628,7 +14628,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 60,
+   "aguardando": 61,
    "data": "2027-01-02"
   },
   "games": [
@@ -14754,9 +14754,9 @@
     "home_color": "ce1141",
     "tip": "",
     "date": "",
-    "n": 8,
-    "ev_avg": 41.0,
-    "odd_avg": 12.36,
+    "n": 9,
+    "ev_avg": 38.6,
+    "odd_avg": 11.88,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -16733,6 +16733,80 @@
     "rank": 25
    },
    {
+    "id": 61,
+    "player": "Matas Buzelis",
+    "game": "27JAN02LALCHI",
+    "odd": 8.12,
+    "ev": 19.4,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2027-01-02T10:17",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.56,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 80,
+      "ticker": "KXNBAPTS-27JAN02LALCHI-CHIMBUZELIS14-10",
+      "player": "Matas Buzelis",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 83
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 76,
+      "ticker": "KXNBAREB-27JAN02LALCHI-CHIMBUZELIS14-4",
+      "player": "Matas Buzelis",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 66,
+      "ticker": "KXNBAAST-27JAN02LALCHI-CHIMBUZELIS14-2",
+      "player": "Matas Buzelis",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "BLK",
+      "line": "2+ blk",
+      "ask": 23,
+      "ticker": "KXNBABLK-27JAN02LALCHI-CHIMBUZELIS14-2",
+      "player": "Matas Buzelis",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 31
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910246",
+    "player_id": "4711294",
+    "ok": 0,
+    "min": null,
+    "rank": 26
+   },
+   {
     "id": 23,
     "player": "Danny Wolf",
     "game": "27JAN02BKNGSW",
@@ -16804,7 +16878,7 @@
     "player_id": "5107173",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 37,
@@ -16878,7 +16952,7 @@
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 8,
@@ -16952,7 +17026,7 @@
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 53,
@@ -17026,7 +17100,7 @@
     "player_id": "4395628",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 56,
@@ -17100,7 +17174,7 @@
     "player_id": "4431736",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 27,
@@ -17174,7 +17248,7 @@
     "player_id": "4397002",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 28,
@@ -17248,7 +17322,7 @@
     "player_id": "3064514",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 50,
@@ -17322,7 +17396,7 @@
     "player_id": "4437244",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 35,
@@ -17396,7 +17470,7 @@
     "player_id": "4066336",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 7,
@@ -17470,7 +17544,7 @@
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 24,
@@ -17544,7 +17618,7 @@
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    },
    {
     "id": 45,
@@ -17618,7 +17692,7 @@
     "player_id": "3995",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 38
    },
    {
     "id": 47,
@@ -17692,7 +17766,7 @@
     "player_id": "4278073",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 39
    },
    {
     "id": 31,
@@ -17766,7 +17840,7 @@
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 40
    },
    {
     "id": 58,
@@ -17840,7 +17914,7 @@
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 41
    },
    {
     "id": 29,
@@ -17903,7 +17977,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 42
    },
    {
     "id": 48,
@@ -17977,7 +18051,7 @@
     "player_id": "3112335",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 43
    },
    {
     "id": 51,
@@ -18051,7 +18125,7 @@
     "player_id": "4278402",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 44
    },
    {
     "id": 30,
@@ -18114,7 +18188,7 @@
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 45
    },
    {
     "id": 38,
@@ -18188,7 +18262,7 @@
     "player_id": "4431671",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 46
    },
    {
     "id": 60,
@@ -18262,7 +18336,7 @@
     "player_id": "5144091",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 34,
@@ -18325,7 +18399,7 @@
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 9,
@@ -18399,7 +18473,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 1,
@@ -18462,7 +18536,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 54,
@@ -18536,7 +18610,7 @@
     "player_id": "4869780",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 46,
@@ -18610,7 +18684,7 @@
     "player_id": "5174983",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 21,
@@ -18684,7 +18758,7 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 32,
@@ -18747,7 +18821,7 @@
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 33,
@@ -18821,7 +18895,7 @@
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 22,
@@ -18895,7 +18969,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 59,
@@ -18969,7 +19043,7 @@
     "player_id": "5203685",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 39,
@@ -19043,7 +19117,7 @@
     "player_id": "6583",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    },
    {
     "id": 49,
@@ -19117,7 +19191,7 @@
     "player_id": "4278355",
     "ok": 0,
     "min": null,
-    "rank": 58
+    "rank": 59
    },
    {
     "id": 13,
@@ -19191,7 +19265,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 59
+    "rank": 60
    },
    {
     "id": 25,
@@ -19254,20 +19328,20 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 60
+    "rank": 61
    }
   ],
   "modelo": {
-   "n": 220,
+   "n": 221,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 60,
+   "abertos": 61,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.57,
+   "odd_avg": 11.55,
    "ev_avg": 31.0,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
@@ -19344,12 +19418,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 60,
+     "pendentes": 61,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.21,
-     "ev_avg": 24.6,
+     "odd_avg": 11.16,
+     "ev_avg": 24.5,
      "cum": -35.02
     }
    ],
@@ -19417,17 +19491,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 60,
+     "n": 61,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 60,
+     "pendentes": 61,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.21,
-     "ev_avg": 24.6
+     "odd_avg": 11.16,
+     "ev_avg": 24.5
     }
    ],
    "curva": [
@@ -23443,6 +23517,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 2.84,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Matas Buzelis",
+     "odd": 8.12,
+     "ev": 19.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.56,
      "pl": null
     }
    ],
