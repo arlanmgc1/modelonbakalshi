@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-02T17:35:37",
- "updated_label": "02 Jan 2027 · 17:35",
+ "updated": "2027-01-02T17:45:37",
+ "updated_label": "02 Jan 2027 · 17:45",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -11,13 +11,13 @@ window.DADOS = {
   "ev_avg": 27.1,
   "odd_avg": 9.68,
   "ev_expected": 13.21,
-  "liquidados": 0,
+  "liquidados": 8,
   "greens": 0,
-  "reds": 0,
+  "reds": 8,
   "voids": 0,
-  "lucro": 0,
-  "stake_liq": 0,
-  "roi": null,
+  "lucro": -3.95,
+  "stake_liq": 3.95,
+  "roi": -100.0,
   "vivos": 0,
   "aguardando": 91,
   "data": "2027-01-02"
@@ -725,10 +725,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.45,
    "data": "2027-01-02T07:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.48,
-   "pl": null,
+   "pl": -0.45,
    "legs": [
     {
      "stat": "PTS",
@@ -1755,10 +1755,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-02T00:50",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.52,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2915,10 +2915,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-02T02:40",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.3,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -4945,10 +4945,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2027-01-02T01:40",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.85,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -5085,10 +5085,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-02T03:00",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.08,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -5285,10 +5285,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2027-01-02T01:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 2.34,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -5835,10 +5835,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2027-01-02T01:30",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 1.03,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -6845,10 +6845,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-02T00:50",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 11.62,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -7108,14 +7108,14 @@ window.DADOS = {
  ],
  "nosso": {
   "n": 430,
-  "liquidados": 330,
+  "liquidados": 338,
   "greens": 47,
-  "reds": 269,
+  "reds": 277,
   "voids": 14,
-  "abertos": 100,
-  "stake": 157.4,
-  "lucro": -21.02,
-  "roi": -13.4,
+  "abertos": 92,
+  "stake": 161.35,
+  "lucro": -24.97,
+  "roi": -15.5,
   "odd_avg": 9.21,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
@@ -7205,17 +7205,17 @@ window.DADOS = {
     "date": "2027-01-02",
     "datebr": "02/01",
     "n": 6,
-    "liquidados": 0,
+    "liquidados": 8,
     "greens": 0,
-    "reds": 0,
+    "reds": 8,
     "voids": 0,
-    "pendentes": 100,
-    "stake": 0,
-    "lucro": 0,
-    "roi": null,
+    "pendentes": 92,
+    "stake": 3.95,
+    "lucro": -3.95,
+    "roi": -100.0,
     "odd_avg": 9.68,
     "ev_avg": 27.1,
-    "cum": -21.02
+    "cum": -24.97
    }
   ],
   "calendario": [
@@ -7298,14 +7298,14 @@ window.DADOS = {
     "date": "2027-01-02",
     "datebr": "02/01",
     "n": 100,
-    "liquidados": 0,
+    "liquidados": 8,
     "greens": 0,
-    "reds": 0,
+    "reds": 8,
     "voids": 0,
-    "pendentes": 100,
-    "stake": 0,
-    "lucro": 0,
-    "roi": null,
+    "pendentes": 92,
+    "stake": 3.95,
+    "lucro": -3.95,
+    "roi": -100.0,
     "odd_avg": 9.68,
     "ev_avg": 27.1
    }
@@ -11102,6 +11102,102 @@ window.DADOS = {
     "cum": -21.02,
     "u": 0.5,
     "ev": 33.7
+   },
+   {
+    "n": 317,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Naz Reid",
+    "odd": 12.04,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -21.52,
+    "u": 0.5,
+    "ev": 32.2
+   },
+   {
+    "n": 318,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Brandon Miller",
+    "odd": 24.25,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -22.02,
+    "u": 0.5,
+    "ev": 20.3
+   },
+   {
+    "n": 319,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Dennis Schröder",
+    "odd": 5.68,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -22.52,
+    "u": 0.5,
+    "ev": 22.2
+   },
+   {
+    "n": 320,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "James Harden",
+    "odd": 3.05,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -23.02,
+    "u": 0.5,
+    "ev": 21.4
+   },
+   {
+    "n": 321,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Sam Merrill",
+    "odd": 10.7,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -23.52,
+    "u": 0.5,
+    "ev": 22.9
+   },
+   {
+    "n": 322,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Donovan Mitchell",
+    "odd": 11.61,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -24.02,
+    "u": 0.5,
+    "ev": 27.4
+   },
+   {
+    "n": 323,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Evan Mobley",
+    "odd": 11.16,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -24.52,
+    "u": 0.5,
+    "ev": 22.5
+   },
+   {
+    "n": 324,
+    "date": "2027-01-02",
+    "datebr": "02/01",
+    "player": "Peyton Watson",
+    "odd": 10.96,
+    "res": "red",
+    "pnl": -0.45,
+    "cum": -24.97,
+    "u": 0.45,
+    "ev": 37.0
    }
   ],
   "picks": [
@@ -14420,50 +14516,50 @@ window.DADOS = {
     "player": "Naz Reid",
     "odd": 12.04,
     "ev": 32.2,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.52,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
     "player": "Brandon Miller",
     "odd": 24.25,
     "ev": 20.3,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 11.62,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
     "player": "Dennis Schröder",
     "odd": 5.68,
     "ev": 22.2,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 2.34,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
     "player": "James Harden",
     "odd": 3.05,
     "ev": 21.4,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.03,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
     "player": "Sam Merrill",
     "odd": 10.7,
     "ev": 22.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.85,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
@@ -14800,10 +14896,10 @@ window.DADOS = {
     "player": "Donovan Mitchell",
     "odd": 11.61,
     "ev": 27.4,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.3,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
@@ -14940,10 +15036,10 @@ window.DADOS = {
     "player": "Evan Mobley",
     "odd": 11.16,
     "ev": 22.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.08,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-02",
@@ -15250,10 +15346,10 @@ window.DADOS = {
     "player": "Peyton Watson",
     "odd": 10.96,
     "ev": 37.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.45,
     "pg": 4.48,
-    "pl": null
+    "pl": -0.45
    },
    {
     "data": "2027-01-02",
