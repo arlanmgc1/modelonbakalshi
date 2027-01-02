@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-02T16:55:03",
- "updated_label": "02 Jan 2027 · 16:55",
+ "updated": "2027-01-02T17:04:57",
+ "updated_label": "02 Jan 2027 · 17:04",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -96,11 +96,11 @@ window.DADOS = {
    "odd_avg": 11.03,
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "period": 4,
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241"
   },
@@ -677,7 +677,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-27JAN02CLECHA-CLEPWATSON8-6",
      "player": "Peyton Watson",
      "need": 6,
-     "got": 1,
+     "got": 2,
      "met": false
     },
     {
@@ -687,8 +687,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-27JAN02CLECHA-CLEPWATSON8-2",
      "player": "Peyton Watson",
      "need": 2,
-     "got": 1,
-     "met": false
+     "got": 3,
+     "met": true
     },
     {
      "stat": "STL",
@@ -704,15 +704,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "4576087",
-   "ok": 1,
-   "min": "23",
+   "ok": 2,
+   "min": "26",
    "rank": 6
   },
   {
@@ -974,10 +974,10 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "5060701",
@@ -1707,7 +1707,7 @@ window.DADOS = {
      "ticker": "KXNBAREB-27JAN02CLECHA-CHANREID0-12",
      "player": "Naz Reid",
      "need": 12,
-     "got": 5,
+     "got": 6,
      "met": false
     },
     {
@@ -1717,7 +1717,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-27JAN02CLECHA-CHANREID0-2",
      "player": "Naz Reid",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -1734,15 +1734,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "4396971",
    "ok": 3,
-   "min": "28",
+   "min": "31",
    "rank": 21
   },
   {
@@ -2787,7 +2787,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-30",
      "player": "Donovan Mitchell",
      "need": 30,
-     "got": 19,
+     "got": 21,
      "met": false
     },
     {
@@ -2824,15 +2824,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "3908809",
    "ok": 2,
-   "min": "31",
+   "min": "32",
    "rank": 37
   },
   {
@@ -4854,10 +4854,10 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "4066757",
@@ -4994,15 +4994,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "4432158",
    "ok": 2,
-   "min": "28",
+   "min": "29",
    "rank": 69
   },
   {
@@ -5194,15 +5194,15 @@ window.DADOS = {
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "3032979",
    "ok": 3,
-   "min": "25",
+   "min": "27",
    "rank": 72
   },
   {
@@ -5707,7 +5707,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-15",
      "player": "James Harden",
      "need": 15,
-     "got": 17,
+     "got": 20,
      "met": true
     },
     {
@@ -5727,8 +5727,8 @@ window.DADOS = {
      "ticker": "KXNBAAST-27JAN02CLECHA-CLEJHARDEN1-6",
      "player": "James Harden",
      "need": 6,
-     "got": 5,
-     "met": false
+     "got": 6,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -5737,22 +5737,22 @@ window.DADOS = {
      "ticker": "KXNBA3PT-27JAN02CLECHA-CLEJHARDEN1-2",
      "player": "James Harden",
      "need": 2,
-     "got": 3,
+     "got": 4,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "3992",
-   "ok": 2,
-   "min": "27",
+   "ok": 3,
+   "min": "31",
    "rank": 80
   },
   {
@@ -6717,7 +6717,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-27JAN02CLECHA-CHABMILLER24-30",
      "player": "Brandon Miller",
      "need": 30,
-     "got": 14,
+     "got": 19,
      "met": false
     },
     {
@@ -6747,22 +6747,22 @@ window.DADOS = {
      "ticker": "KXNBA3PT-27JAN02CLECHA-CHABMILLER24-2",
      "player": "Brandon Miller",
      "need": 2,
-     "got": 3,
+     "got": 4,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "8:24",
+   "clock": "5:14",
    "score": [
-    "87",
-    "86"
+    "97",
+    "94"
    ],
    "espn_event": "401910241",
    "player_id": "4433287",
    "ok": 2,
-   "min": "26",
+   "min": "30",
    "rank": 95
   },
   {
@@ -15345,11 +15345,11 @@ window.DADOS = {
     "odd_avg": 9.34,
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "period": 4,
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241"
    },
@@ -16051,15 +16051,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "4432158",
     "ok": 1,
-    "min": "28",
+    "min": "29",
     "rank": 7
    },
    {
@@ -16158,8 +16158,8 @@ window.DADOS = {
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-20",
       "player": "James Harden",
       "need": 20,
-      "got": 17,
-      "met": false,
+      "got": 20,
+      "met": true,
       "pm": 45
      },
      {
@@ -16180,7 +16180,7 @@ window.DADOS = {
       "ticker": "KXNBAAST-27JAN02CLECHA-CLEJHARDEN1-4",
       "player": "James Harden",
       "need": 4,
-      "got": 5,
+      "got": 6,
       "met": true,
       "pm": 87
      },
@@ -16191,7 +16191,7 @@ window.DADOS = {
       "ticker": "KXNBA3PT-27JAN02CLECHA-CLEJHARDEN1-3",
       "player": "James Harden",
       "need": 3,
-      "got": 3,
+      "got": 4,
       "met": true,
       "pm": 63
      }
@@ -16199,15 +16199,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "3992",
-    "ok": 2,
-    "min": "27",
+    "ok": 3,
+    "min": "31",
     "rank": 9
    },
    {
@@ -16391,7 +16391,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-27JAN02CLECHA-CLEPWATSON8-4",
       "player": "Peyton Watson",
       "need": 4,
-      "got": 1,
+      "got": 2,
       "met": false,
       "pm": 67
      },
@@ -16402,8 +16402,8 @@ window.DADOS = {
       "ticker": "KXNBAAST-27JAN02CLECHA-CLEPWATSON8-2",
       "player": "Peyton Watson",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 3,
+      "met": true,
       "pm": 58
      },
      {
@@ -16421,15 +16421,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "4576087",
-    "ok": 1,
-    "min": "23",
+    "ok": 2,
+    "min": "26",
     "rank": 12
    },
    {
@@ -16687,7 +16687,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-27JAN02CLECHA-CHAGALLEN8-4",
       "player": "Grayson Allen",
       "need": 4,
-      "got": 5,
+      "got": 6,
       "met": true,
       "pm": 44
      },
@@ -16717,15 +16717,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "3135045",
     "ok": 2,
-    "min": "23",
+    "min": "26",
     "rank": 16
    },
    {
@@ -17194,8 +17194,8 @@ window.DADOS = {
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
       "player": "Donovan Mitchell",
       "need": 20,
-      "got": 19,
-      "met": false,
+      "got": 21,
+      "met": true,
       "pm": 72
      },
      {
@@ -17224,15 +17224,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "3908809",
-    "ok": 0,
-    "min": "31",
+    "ok": 1,
+    "min": "32",
     "rank": 23
    },
    {
@@ -18323,10 +18323,10 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "4066757",
@@ -19315,15 +19315,15 @@ window.DADOS = {
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "8:24",
+    "clock": "5:14",
     "score": [
-     "87",
-     "86"
+     "97",
+     "94"
     ],
     "espn_event": "401910241",
     "player_id": "4433249",
     "ok": 2,
-    "min": "28",
+    "min": "31",
     "rank": 52
    },
    {
