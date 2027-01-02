@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T03:32:51",
- "updated_label": "02 Jan 2027 · 03:32",
+ "updated": "2027-01-02T03:43:56",
+ "updated_label": "02 Jan 2027 · 03:43",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 58,
-  "stake": 29.0,
-  "ev_avg": 28.2,
-  "odd_avg": 10.21,
-  "ev_expected": 8.17,
+  "n": 59,
+  "stake": 29.5,
+  "ev_avg": 28.1,
+  "odd_avg": 10.08,
+  "ev_expected": 8.28,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 58,
+  "aguardando": 59,
   "data": "2027-01-02"
  },
  "games": [
@@ -145,9 +145,9 @@ window.DADOS = {
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 6,
-   "ev_avg": 29.9,
-   "odd_avg": 6.2,
+   "n": 7,
+   "ev_avg": 28.7,
+   "odd_avg": 5.68,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -4122,6 +4122,66 @@ window.DADOS = {
    "rank": 57
   },
   {
+   "id": 59,
+   "player": "Myron Gardner",
+   "game": "27JAN02MIANOP",
+   "odd": 2.56,
+   "ev": 20.9,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T03:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 0.78,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 77,
+     "ticker": "KXNBAPTS-27JAN02MIANOP-MIAMGARDNER15-5",
+     "player": "Myron Gardner",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 77,
+     "ticker": "KXNBAREB-27JAN02MIANOP-MIAMGARDNER15-4",
+     "player": "Myron Gardner",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 60,
+     "ticker": "KXNBAAST-27JAN02MIANOP-MIAMGARDNER15-2",
+     "player": "Myron Gardner",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910244",
+   "player_id": "4431772",
+   "ok": 0,
+   "min": null,
+   "rank": 58
+  },
+  {
    "id": 3,
    "player": "Brandon Miller",
    "game": "27JAN02CLECHA",
@@ -4189,21 +4249,21 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   }
  ],
  "nosso": {
-  "n": 388,
+  "n": 389,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 58,
+  "abertos": 59,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.24,
-  "ev_avg": 27.0,
+  "odd_avg": 9.22,
+  "ev_avg": 26.9,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
   "hist": [
@@ -4295,12 +4355,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 58,
+    "pendentes": 59,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.21,
-    "ev_avg": 28.2,
+    "odd_avg": 10.08,
+    "ev_avg": 28.1,
     "cum": -21.02
    }
   ],
@@ -4383,17 +4443,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 58,
+    "n": 59,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 58,
+    "pendentes": 59,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.21,
-    "ev_avg": 28.2
+    "odd_avg": 10.08,
+    "ev_avg": 28.1
    }
   ],
   "curva": [
@@ -12070,6 +12130,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 2.21,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Myron Gardner",
+    "odd": 2.56,
+    "ev": 20.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 0.78,
+    "pl": null
    }
   ]
  },
@@ -12081,11 +12151,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 27,
-   "stake": 13.5,
-   "ev_avg": 30.7,
-   "odd_avg": 12.7,
-   "ev_expected": 4.14,
+   "n": 30,
+   "stake": 15.0,
+   "ev_avg": 29.1,
+   "odd_avg": 12.24,
+   "ev_expected": 4.36,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -12094,7 +12164,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 27,
+   "aguardando": 30,
    "data": "2027-01-02"
   },
   "games": [
@@ -12112,9 +12182,9 @@ window.DADOS = {
     "home_color": "fdb927",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 41.6,
-    "odd_avg": 15.43,
+    "n": 5,
+    "ev_avg": 31.0,
+    "odd_avg": 12.83,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12301,9 +12371,9 @@ window.DADOS = {
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 1,
-    "ev_avg": 31.5,
-    "odd_avg": 27.3,
+    "n": 2,
+    "ev_avg": 22.4,
+    "odd_avg": 16.82,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13712,6 +13782,80 @@ window.DADOS = {
     "rank": 19
    },
    {
+    "id": 28,
+    "player": "Julius Randle",
+    "game": "27JAN02BKNGSW",
+    "odd": 12.14,
+    "ev": 16.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:43",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.57,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 85,
+      "ticker": "KXNBAPTS-27JAN02BKNGSW-BKNJRANDLE30-15",
+      "player": "Julius Randle",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 34,
+      "ticker": "KXNBAREB-27JAN02BKNGSW-BKNJRANDLE30-8",
+      "player": "Julius Randle",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 37
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 65,
+      "ticker": "KXNBAAST-27JAN02BKNGSW-BKNJRANDLE30-4",
+      "player": "Julius Randle",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 63
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 29,
+      "ticker": "KXNBA3PT-27JAN02BKNGSW-BKNJRANDLE30-3",
+      "player": "Julius Randle",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 34
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910248",
+    "player_id": "3064514",
+    "ok": 0,
+    "min": null,
+    "rank": 20
+   },
+   {
     "id": 7,
     "player": "Sam Merrill",
     "game": "27JAN02CLECHA",
@@ -13783,7 +13927,7 @@ window.DADOS = {
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 24,
@@ -13857,7 +14001,133 @@ window.DADOS = {
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
+   },
+   {
+    "id": 29,
+    "player": "Trey Murphy III",
+    "game": "27JAN02BKNGSW",
+    "odd": 5.69,
+    "ev": 14.1,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:43",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.35,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 33,
+      "ticker": "KXNBAPTS-27JAN02BKNGSW-BKNTMURPHY25-20",
+      "player": "Trey Murphy III",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 33
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 63,
+      "ticker": "KXNBAREB-27JAN02BKNGSW-BKNTMURPHY25-4",
+      "player": "Trey Murphy III",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 70
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 69,
+      "ticker": "KXNBAAST-27JAN02BKNGSW-BKNTMURPHY25-2",
+      "player": "Trey Murphy III",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 73
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910248",
+    "player_id": "4397688",
+    "ok": 0,
+    "min": null,
+    "rank": 23
+   },
+   {
+    "id": 30,
+    "player": "Domantas Sabonis",
+    "game": "27JAN02SACPHX",
+    "odd": 6.35,
+    "ev": 13.3,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:43",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.67,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 76,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-SACDSABONIS11-10",
+      "player": "Domantas Sabonis",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "REB",
+      "line": "10+ reb",
+      "ask": 66,
+      "ticker": "KXNBAREB-27JAN02SACPHX-SACDSABONIS11-10",
+      "player": "Domantas Sabonis",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 73
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 26,
+      "ticker": "KXNBAAST-27JAN02SACPHX-SACDSABONIS11-6",
+      "player": "Domantas Sabonis",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 32
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "3155942",
+    "ok": 0,
+    "min": null,
+    "rank": 24
    },
    {
     "id": 9,
@@ -13931,7 +14201,7 @@ window.DADOS = {
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 25
    },
    {
     "id": 1,
@@ -13994,7 +14264,7 @@ window.DADOS = {
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 26
    },
    {
     "id": 21,
@@ -14068,7 +14338,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 27
    },
    {
     "id": 22,
@@ -14142,7 +14412,7 @@ window.DADOS = {
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 28
    },
    {
     "id": 13,
@@ -14216,7 +14486,7 @@ window.DADOS = {
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 29
    },
    {
     "id": 25,
@@ -14279,21 +14549,21 @@ window.DADOS = {
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 30
    }
   ],
   "modelo": {
-   "n": 187,
+   "n": 190,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 27,
+   "abertos": 30,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.85,
-   "ev_avg": 33.1,
+   "odd_avg": 11.79,
+   "ev_avg": 32.8,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -14369,12 +14639,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 27,
+     "pendentes": 30,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.7,
-     "ev_avg": 30.7,
+     "odd_avg": 12.24,
+     "ev_avg": 29.1,
      "cum": -35.02
     }
    ],
@@ -14442,17 +14712,17 @@ window.DADOS = {
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 27,
+     "n": 30,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 27,
+     "pendentes": 30,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.7,
-     "ev_avg": 30.7
+     "odd_avg": 12.24,
+     "ev_avg": 29.1
     }
    ],
    "curva": [
@@ -18138,6 +18408,36 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 8.7,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Julius Randle",
+     "odd": 12.14,
+     "ev": 16.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.57,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Trey Murphy III",
+     "odd": 5.69,
+     "ev": 14.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.35,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Domantas Sabonis",
+     "odd": 6.35,
+     "ev": 13.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.67,
      "pl": null
     }
    ],
