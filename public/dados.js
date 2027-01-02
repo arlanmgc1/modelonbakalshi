@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-02T05:13:50",
- "updated_label": "02 Jan 2027 · 05:13",
+ "updated": "2027-01-02T05:24:22",
+ "updated_label": "02 Jan 2027 · 05:24",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -12958,11 +12958,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 35,
-   "stake": 17.5,
-   "ev_avg": 26.8,
-   "odd_avg": 11.74,
-   "ev_expected": 4.69,
+   "n": 37,
+   "stake": 18.5,
+   "ev_avg": 26.4,
+   "odd_avg": 11.71,
+   "ev_expected": 4.89,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -12971,7 +12971,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 35,
+   "aguardando": 37,
    "data": "2027-01-02"
   },
   "games": [
@@ -13070,9 +13070,9 @@ window.DADOS = {
     "home_color": "ce1141",
     "tip": "",
     "date": "",
-    "n": 7,
-    "ev_avg": 43.8,
-    "odd_avg": 13.69,
+    "n": 8,
+    "ev_avg": 41.0,
+    "odd_avg": 12.36,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13205,9 +13205,9 @@ window.DADOS = {
     "home_color": "007ac1",
     "tip": "",
     "date": "",
-    "n": 1,
-    "ev_avg": 16.1,
-    "odd_avg": 8.82,
+    "n": 2,
+    "ev_avg": 17.5,
+    "odd_avg": 14.13,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -14246,6 +14246,69 @@ window.DADOS = {
     "rank": 14
    },
    {
+    "id": 36,
+    "player": "Walker Kessler",
+    "game": "27JAN02LALCHI",
+    "odd": 2.98,
+    "ev": 21.2,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T05:24",
+    "resultado": null,
+    "motivo": null,
+    "pg": 0.99,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 67,
+      "ticker": "KXNBAPTS-27JAN02LALCHI-LALWKESSLER14-10",
+      "player": "Walker Kessler",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 83,
+      "ticker": "KXNBAREB-27JAN02LALCHI-LALWKESSLER14-8",
+      "player": "Walker Kessler",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 84
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 54,
+      "ticker": "KXNBAAST-27JAN02LALCHI-LALWKESSLER14-2",
+      "player": "Walker Kessler",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 58
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910246",
+    "player_id": "4433136",
+    "ok": 0,
+    "min": null,
+    "rank": 15
+   },
+   {
     "id": 26,
     "player": "CJ McCollum",
     "game": "27JAN02DALATL",
@@ -14317,7 +14380,7 @@ window.DADOS = {
     "player_id": "2490149",
     "ok": 0,
     "min": null,
-    "rank": 15
+    "rank": 16
    },
    {
     "id": 20,
@@ -14391,7 +14454,7 @@ window.DADOS = {
     "player_id": "4278053",
     "ok": 0,
     "min": null,
-    "rank": 16
+    "rank": 17
    },
    {
     "id": 23,
@@ -14465,7 +14528,81 @@ window.DADOS = {
     "player_id": "5107173",
     "ok": 0,
     "min": null,
-    "rank": 17
+    "rank": 18
+   },
+   {
+    "id": 37,
+    "player": "Keyonte George",
+    "game": "27JAN02UTAOKC",
+    "odd": 19.44,
+    "ev": 18.9,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T05:24",
+    "resultado": null,
+    "motivo": null,
+    "pg": 9.22,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "25+ pts",
+      "ask": 21,
+      "ticker": "KXNBAPTS-27JAN02UTAOKC-UTAKGEORGE3-25",
+      "player": "Keyonte George",
+      "need": 25,
+      "got": null,
+      "met": false,
+      "pm": 29
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 84,
+      "ticker": "KXNBAREB-27JAN02UTAOKC-UTAKGEORGE3-2",
+      "player": "Keyonte George",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 77,
+      "ticker": "KXNBAAST-27JAN02UTAOKC-UTAKGEORGE3-6",
+      "player": "Keyonte George",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 59
+     },
+     {
+      "stat": "3PT",
+      "line": "4+ 3pt",
+      "ask": 24,
+      "ticker": "KXNBA3PT-27JAN02UTAOKC-UTAKGEORGE3-4",
+      "player": "Keyonte George",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 27
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910247",
+    "player_id": "4433627",
+    "ok": 0,
+    "min": null,
+    "rank": 19
    },
    {
     "id": 8,
@@ -14539,7 +14676,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 18
+    "rank": 20
    },
    {
     "id": 27,
@@ -14613,7 +14750,7 @@ window.DADOS = {
     "player_id": "4397002",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 21
    },
    {
     "id": 28,
@@ -14687,7 +14824,7 @@ window.DADOS = {
     "player_id": "3064514",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 22
    },
    {
     "id": 35,
@@ -14761,7 +14898,7 @@ window.DADOS = {
     "player_id": "4066336",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 23
    },
    {
     "id": 7,
@@ -14835,7 +14972,7 @@ window.DADOS = {
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 24
    },
    {
     "id": 24,
@@ -14909,7 +15046,7 @@ window.DADOS = {
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 25
    },
    {
     "id": 31,
@@ -14983,7 +15120,7 @@ window.DADOS = {
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 26
    },
    {
     "id": 29,
@@ -15046,7 +15183,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 27
    },
    {
     "id": 30,
@@ -15109,7 +15246,7 @@ window.DADOS = {
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 28
    },
    {
     "id": 34,
@@ -15172,7 +15309,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 29
    },
    {
     "id": 9,
@@ -15246,7 +15383,7 @@ window.DADOS = {
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 30
    },
    {
     "id": 1,
@@ -15309,7 +15446,7 @@ window.DADOS = {
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 31
    },
    {
     "id": 21,
@@ -15383,7 +15520,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 32
    },
    {
     "id": 32,
@@ -15446,7 +15583,7 @@ window.DADOS = {
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 33
    },
    {
     "id": 33,
@@ -15520,7 +15657,7 @@ window.DADOS = {
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 34
    },
    {
     "id": 22,
@@ -15594,7 +15731,7 @@ window.DADOS = {
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 35
    },
    {
     "id": 13,
@@ -15668,7 +15805,7 @@ window.DADOS = {
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 36
    },
    {
     "id": 25,
@@ -15731,21 +15868,21 @@ window.DADOS = {
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 37
    }
   ],
   "modelo": {
-   "n": 195,
+   "n": 197,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 35,
+   "abertos": 37,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.71,
-   "ev_avg": 32.3,
+   "odd_avg": 11.7,
+   "ev_avg": 32.1,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -15821,12 +15958,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 35,
+     "pendentes": 37,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.74,
-     "ev_avg": 26.8,
+     "odd_avg": 11.71,
+     "ev_avg": 26.4,
      "cum": -35.02
     }
    ],
@@ -15894,17 +16031,17 @@ window.DADOS = {
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 35,
+     "n": 37,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 35,
+     "pendentes": 37,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.74,
-     "ev_avg": 26.8
+     "odd_avg": 11.71,
+     "ev_avg": 26.4
     }
    ],
    "curva": [
@@ -19670,6 +19807,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 3.91,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Walker Kessler",
+     "odd": 2.98,
+     "ev": 21.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 0.99,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Keyonte George",
+     "odd": 19.44,
+     "ev": 18.9,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 9.22,
      "pl": null
     }
    ],
