@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-02T10:46:58",
- "updated_label": "02 Jan 2027 · 10:46",
+ "updated": "2027-01-02T10:56:43",
+ "updated_label": "02 Jan 2027 · 10:56",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 90,
-  "stake": 44.6,
-  "ev_avg": 27.1,
-  "odd_avg": 9.7,
-  "ev_expected": 12.09,
+  "n": 91,
+  "stake": 45.0,
+  "ev_avg": 27.0,
+  "odd_avg": 9.69,
+  "ev_expected": 12.19,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 90,
+  "aguardando": 91,
   "data": "2027-01-02"
  },
  "games": [
@@ -145,9 +145,9 @@
    "home_color": "ce1141",
    "tip": "",
    "date": "",
-   "n": 13,
-   "ev_avg": 28.8,
-   "odd_avg": 8.15,
+   "n": 14,
+   "ev_avg": 28.3,
+   "odd_avg": 8.2,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -5066,6 +5066,76 @@
    "rank": 70
   },
   {
+   "id": 91,
+   "player": "Walker Kessler",
+   "game": "27JAN02LALCHI",
+   "odd": 8.85,
+   "ev": 22.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.44,
+   "data": "2027-01-02T10:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.45,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-27JAN02LALCHI-LALWKESSLER14-15",
+     "player": "Walker Kessler",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 67,
+     "ticker": "KXNBAREB-27JAN02LALCHI-LALWKESSLER14-10",
+     "player": "Walker Kessler",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 55,
+     "ticker": "KXNBAAST-27JAN02LALCHI-LALWKESSLER14-2",
+     "player": "Walker Kessler",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "2+ blk",
+     "ask": 70,
+     "ticker": "KXNBABLK-27JAN02LALCHI-LALWKESSLER14-2",
+     "player": "Walker Kessler",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910246",
+   "player_id": "4433136",
+   "ok": 0,
+   "min": null,
+   "rank": 71
+  },
+  {
    "id": 63,
    "player": "Devin Booker",
    "game": "27JAN02SACPHX",
@@ -5133,7 +5203,7 @@
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 67,
@@ -5203,7 +5273,7 @@
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 79,
@@ -5273,7 +5343,7 @@
    "player_id": "5095151",
    "ok": 0,
    "min": null,
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 58,
@@ -5333,7 +5403,7 @@
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 5,
@@ -5403,7 +5473,7 @@
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 80,
@@ -5473,7 +5543,7 @@
    "player_id": "4278585",
    "ok": 0,
    "min": null,
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 82,
@@ -5533,7 +5603,7 @@
    "player_id": "5174983",
    "ok": 0,
    "min": null,
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 88,
@@ -5603,7 +5673,7 @@
    "player_id": "4278402",
    "ok": 0,
    "min": null,
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 21,
@@ -5673,7 +5743,7 @@
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 79
+   "rank": 80
   },
   {
    "id": 22,
@@ -5733,7 +5803,7 @@
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 80
+   "rank": 81
   },
   {
    "id": 17,
@@ -5803,7 +5873,7 @@
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 81
+   "rank": 82
   },
   {
    "id": 55,
@@ -5873,7 +5943,7 @@
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 82
+   "rank": 83
   },
   {
    "id": 59,
@@ -5933,7 +6003,7 @@
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 83
+   "rank": 84
   },
   {
    "id": 68,
@@ -5993,7 +6063,7 @@
    "player_id": "4395628",
    "ok": 0,
    "min": null,
-   "rank": 84
+   "rank": 85
   },
   {
    "id": 69,
@@ -6063,7 +6133,7 @@
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 85
+   "rank": 86
   },
   {
    "id": 83,
@@ -6133,7 +6203,7 @@
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 86
+   "rank": 87
   },
   {
    "id": 3,
@@ -6203,7 +6273,7 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 87
+   "rank": 88
   },
   {
    "id": 70,
@@ -6263,7 +6333,7 @@
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 88
+   "rank": 89
   },
   {
    "id": 84,
@@ -6333,7 +6403,7 @@
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 89
+   "rank": 90
   },
   {
    "id": 90,
@@ -6403,16 +6473,16 @@
    "player_id": "5241364",
    "ok": 0,
    "min": null,
-   "rank": 90
+   "rank": 91
   }
  ],
  "nosso": {
-  "n": 420,
+  "n": 421,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 90,
+  "abertos": 91,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
@@ -6509,12 +6579,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 90,
+    "pendentes": 91,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.7,
-    "ev_avg": 27.1,
+    "odd_avg": 9.69,
+    "ev_avg": 27.0,
     "cum": -21.02
    }
   ],
@@ -6597,17 +6667,17 @@
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 90,
+    "n": 91,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 90,
+    "pendentes": 91,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.7,
-    "ev_avg": 27.1
+    "odd_avg": 9.69,
+    "ev_avg": 27.0
    }
   ],
   "curva": [
@@ -14603,6 +14673,16 @@
     "res": null,
     "unidade": 0.44,
     "pg": 3.39,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Walker Kessler",
+    "odd": 8.85,
+    "ev": 22.0,
+    "res": null,
+    "unidade": 0.44,
+    "pg": 3.45,
     "pl": null
    }
   ]
