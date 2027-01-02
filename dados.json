@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T16:04:43",
- "updated_label": "02 Jan 2027 · 16:04",
+ "updated": "2027-01-02T16:15:25",
+ "updated_label": "02 Jan 2027 · 16:15",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -95,12 +95,12 @@
    "ev_avg": 26.8,
    "odd_avg": 11.03,
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
-   "period": 2,
+   "desc": "In Progress",
+   "clock": "10:20",
+   "period": 3,
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241"
   },
@@ -677,7 +677,7 @@
      "ticker": "KXNBAREB-27JAN02CLECHA-CLEPWATSON8-6",
      "player": "Peyton Watson",
      "need": 6,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -703,16 +703,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "4576087",
    "ok": 1,
-   "min": "16",
+   "min": "17",
    "rank": 6
   },
   {
@@ -973,11 +973,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "5060701",
@@ -1697,8 +1697,8 @@
      "ticker": "KXNBAPTS-27JAN02CLECHA-CHANREID0-15",
      "player": "Naz Reid",
      "need": 15,
-     "got": 13,
-     "met": false
+     "got": 19,
+     "met": true
     },
     {
      "stat": "REB",
@@ -1707,7 +1707,7 @@
      "ticker": "KXNBAREB-27JAN02CLECHA-CHANREID0-12",
      "player": "Naz Reid",
      "need": 12,
-     "got": 3,
+     "got": 4,
      "met": false
     },
     {
@@ -1727,22 +1727,22 @@
      "ticker": "KXNBA3PT-27JAN02CLECHA-CHANREID0-4",
      "player": "Naz Reid",
      "need": 4,
-     "got": 2,
-     "met": false
+     "got": 4,
+     "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "4396971",
-   "ok": 1,
-   "min": "20",
+   "ok": 3,
+   "min": "21",
    "rank": 21
   },
   {
@@ -2787,7 +2787,7 @@
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-30",
      "player": "Donovan Mitchell",
      "need": 30,
-     "got": 9,
+     "got": 12,
      "met": false
     },
     {
@@ -2817,22 +2817,22 @@
      "ticker": "KXNBA3PT-27JAN02CLECHA-CLEDMITCHELL45-4",
      "player": "Donovan Mitchell",
      "need": 4,
-     "got": 1,
+     "got": 2,
      "met": false
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "3908809",
    "ok": 2,
-   "min": "18",
+   "min": "20",
    "rank": 37
   },
   {
@@ -4853,16 +4853,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "4066757",
    "ok": 2,
-   "min": "16",
+   "min": "17",
    "rank": 67
   },
   {
@@ -4993,16 +4993,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "4432158",
    "ok": 1,
-   "min": "16",
+   "min": "18",
    "rank": 69
   },
   {
@@ -5167,7 +5167,7 @@
      "ticker": "KXNBAREB-27JAN02CLECHA-CHADSCHRODERPG-2",
      "player": "Dennis Schröder",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -5177,7 +5177,7 @@
      "ticker": "KXNBAAST-27JAN02CLECHA-CHADSCHRODERPG-4",
      "player": "Dennis Schröder",
      "need": 4,
-     "got": 4,
+     "got": 5,
      "met": true
     },
     {
@@ -5193,16 +5193,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "3032979",
    "ok": 2,
-   "min": "15",
+   "min": "17",
    "rank": 72
   },
   {
@@ -5743,16 +5743,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "3992",
    "ok": 2,
-   "min": "18",
+   "min": "20",
    "rank": 80
   },
   {
@@ -6613,16 +6613,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "Halftime",
-   "clock": "0.0",
+   "desc": "In Progress",
+   "clock": "10:20",
    "score": [
-    "57",
-    "49"
+    "60",
+    "58"
    ],
    "espn_event": "401910241",
    "player_id": "4433287",
    "ok": 2,
-   "min": "15",
+   "min": "16",
    "rank": 93
   },
   {
@@ -15184,12 +15184,12 @@
     "ev_avg": 29.0,
     "odd_avg": 9.34,
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
-    "period": 2,
+    "desc": "In Progress",
+    "clock": "10:20",
+    "period": 3,
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241"
    },
@@ -15890,16 +15890,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "4432158",
     "ok": 1,
-    "min": "16",
+    "min": "18",
     "rank": 7
    },
    {
@@ -16038,16 +16038,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "3992",
     "ok": 1,
-    "min": "18",
+    "min": "20",
     "rank": 9
    },
    {
@@ -16231,7 +16231,7 @@
       "ticker": "KXNBAREB-27JAN02CLECHA-CLEPWATSON8-4",
       "player": "Peyton Watson",
       "need": 4,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 67
      },
@@ -16260,16 +16260,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "4576087",
     "ok": 1,
-    "min": "16",
+    "min": "17",
     "rank": 12
    },
    {
@@ -16556,16 +16556,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "3135045",
     "ok": 0,
-    "min": "14",
+    "min": "15",
     "rank": 16
    },
    {
@@ -17034,7 +17034,7 @@
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
       "player": "Donovan Mitchell",
       "need": 20,
-      "got": 9,
+      "got": 12,
       "met": false,
       "pm": 72
      },
@@ -17063,16 +17063,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "3908809",
     "ok": 0,
-    "min": "18",
+    "min": "20",
     "rank": 23
    },
    {
@@ -18162,16 +18162,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "4066757",
     "ok": 1,
-    "min": "16",
+    "min": "17",
     "rank": 38
    },
    {
@@ -19147,18 +19147,18 @@
       "ticker": "KXNBAAST-27JAN02CLECHA-CHAMDIABATE14-2",
       "player": "Moussa Diabaté",
       "need": 2,
-      "got": 2,
+      "got": 3,
       "met": true,
       "pm": 73
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "Halftime",
-    "clock": "0.0",
+    "desc": "In Progress",
+    "clock": "10:20",
     "score": [
-     "57",
-     "49"
+     "60",
+     "58"
     ],
     "espn_event": "401910241",
     "player_id": "4433249",
