@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-02T01:22:33",
- "updated_label": "02 Jan 2027 · 01:22",
+ "updated": "2027-01-02T01:33:33",
+ "updated_label": "02 Jan 2027 · 01:33",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 68,
-  "stake": 34.0,
-  "ev_avg": 27.2,
-  "odd_avg": 8.93,
-  "ev_expected": 9.23,
+  "n": 70,
+  "stake": 35.0,
+  "ev_avg": 27.0,
+  "odd_avg": 8.8,
+  "ev_expected": 9.45,
   "liquidados": 48,
   "greens": 8,
   "reds": 40,
@@ -19,7 +19,7 @@
   "stake_liq": 24.0,
   "roi": -7.8,
   "vivos": 13,
-  "aguardando": 3,
+  "aguardando": 5,
   "data": "2027-01-01–2027-01-02"
  },
  "games": [
@@ -42,11 +42,11 @@
    "odd_avg": 7.06,
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
-   "period": 3,
+   "clock": "9:32",
+   "period": 4,
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240"
   },
@@ -64,9 +64,9 @@
    "home_color": "008ca8",
    "tip": "",
    "date": "",
-   "n": 3,
-   "ev_avg": 29.3,
-   "odd_avg": 15.37,
+   "n": 5,
+   "ev_avg": 26.3,
+   "odd_avg": 10.97,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -413,15 +413,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4433627",
    "ok": 1,
-   "min": "25",
+   "min": "28",
    "rank": 3
   },
   {
@@ -446,7 +446,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSBSCHEIERMAN55-15",
      "player": "Baylor Scheierman",
      "need": 15,
-     "got": 2,
+     "got": 4,
      "met": false
     },
     {
@@ -456,8 +456,8 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSBSCHEIERMAN55-4",
      "player": "Baylor Scheierman",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
@@ -466,7 +466,7 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSBSCHEIERMAN55-2",
      "player": "Baylor Scheierman",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -483,15 +483,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4593841",
-   "ok": 1,
-   "min": "16",
+   "ok": 2,
+   "min": "21",
    "rank": 4
   },
   {
@@ -553,10 +553,10 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4065663",
@@ -1733,15 +1733,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4066336",
    "ok": 1,
-   "min": "26",
+   "min": "27",
    "rank": 22
   },
   {
@@ -1873,10 +1873,10 @@
    "sit": "VOID",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4065648",
@@ -2046,7 +2046,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSDWHITE9-15",
      "player": "Derrick White",
      "need": 15,
-     "got": 17,
+     "got": 20,
      "met": true
     },
     {
@@ -2066,7 +2066,7 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSDWHITE9-6",
      "player": "Derrick White",
      "need": 6,
-     "got": 4,
+     "got": 5,
      "met": false
     },
     {
@@ -2083,15 +2083,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "3078576",
    "ok": 2,
-   "min": "23",
+   "min": "28",
    "rank": 27
   },
   {
@@ -2876,7 +2876,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-UTACTHOMAS24-20",
      "player": "Cam Thomas",
      "need": 20,
-     "got": 7,
+     "got": 9,
      "met": false
     },
     {
@@ -2913,15 +2913,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4432174",
    "ok": 3,
-   "min": "10",
+   "min": "13",
    "rank": 39
   },
   {
@@ -3333,15 +3333,15 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4277961",
    "ok": 2,
-   "min": "16",
+   "min": "18",
    "rank": 45
   },
   {
@@ -3506,7 +3506,7 @@
      "ticker": "KXNBAPTS-27JAN01BOSUTA-BOSPGEORGE13-20",
      "player": "Paul George",
      "need": 20,
-     "got": 31,
+     "got": 33,
      "met": true
     },
     {
@@ -3526,8 +3526,8 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSPGEORGE13-4",
      "player": "Paul George",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "3PT",
@@ -3543,16 +3543,86 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4251",
-   "ok": 2,
-   "min": "27",
+   "ok": 3,
+   "min": "30",
    "rank": 48
+  },
+  {
+   "id": 69,
+   "player": "Dennis Schröder",
+   "game": "27JAN02CLECHA",
+   "odd": 5.68,
+   "ev": 22.2,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T01:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.34,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 32,
+     "ticker": "KXNBAPTS-27JAN02CLECHA-CHADSCHRODERPG-15",
+     "player": "Dennis Schröder",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 80,
+     "ticker": "KXNBAREB-27JAN02CLECHA-CHADSCHRODERPG-2",
+     "player": "Dennis Schröder",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 75,
+     "ticker": "KXNBAAST-27JAN02CLECHA-CHADSCHRODERPG-4",
+     "player": "Dennis Schröder",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 72,
+     "ticker": "KXNBA3PT-27JAN02CLECHA-CHADSCHRODERPG-1",
+     "player": "Dennis Schröder",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910241",
+   "player_id": "3032979",
+   "ok": 0,
+   "min": null,
+   "rank": 49
   },
   {
    "id": 39,
@@ -3622,7 +3692,7 @@
    "player_id": "5142718",
    "ok": 4,
    "min": "36",
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 12,
@@ -3656,8 +3726,8 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-UTABSENSABAUGH28-6",
      "player": "Brice Sensabaugh",
      "need": 6,
-     "got": 4,
-     "met": false
+     "got": 6,
+     "met": true
     },
     {
      "stat": "AST",
@@ -3683,16 +3753,16 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "5105839",
-   "ok": 1,
-   "min": "18",
-   "rank": 50
+   "ok": 2,
+   "min": "23",
+   "rank": 51
   },
   {
    "id": 19,
@@ -3726,7 +3796,7 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-BOSPPRITCHARD11-2",
      "player": "Payton Pritchard",
      "need": 2,
-     "got": 2,
+     "got": 3,
      "met": true
     },
     {
@@ -3736,7 +3806,7 @@
      "ticker": "KXNBAAST-27JAN01BOSUTA-BOSPPRITCHARD11-4",
      "player": "Payton Pritchard",
      "need": 4,
-     "got": 4,
+     "got": 6,
      "met": true
     },
     {
@@ -3753,16 +3823,16 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4066354",
    "ok": 2,
-   "min": "16",
-   "rank": 51
+   "min": "21",
+   "rank": 52
   },
   {
    "id": 22,
@@ -3796,7 +3866,7 @@
      "ticker": "KXNBAREB-27JAN01BOSUTA-UTASMYKHAILIUK10-2",
      "player": "Svi Mykhailiuk",
      "need": 2,
-     "got": 3,
+     "got": 4,
      "met": true
     },
     {
@@ -3823,16 +3893,16 @@
    "sit": "GREEN!",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "3133602",
    "ok": 4,
-   "min": "24",
-   "rank": 52
+   "min": "26",
+   "rank": 53
   },
   {
    "id": 33,
@@ -3902,7 +3972,7 @@
    "player_id": "3913176",
    "ok": 0,
    "min": "21",
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 46,
@@ -3972,7 +4042,7 @@
    "player_id": "4397140",
    "ok": 4,
    "min": "29",
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 59,
@@ -4042,7 +4112,7 @@
    "player_id": "5160992",
    "ok": 1,
    "min": "26",
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 40,
@@ -4112,7 +4182,7 @@
    "player_id": "4395625",
    "ok": 2,
    "min": "26",
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 17,
@@ -4163,16 +4233,86 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4397424",
    "ok": 0,
    "min": "14",
-   "rank": 57
+   "rank": 58
+  },
+  {
+   "id": 70,
+   "player": "James Harden",
+   "game": "27JAN02CLECHA",
+   "odd": 3.05,
+   "ev": 21.4,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-02T01:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.03,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 70,
+     "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-15",
+     "player": "James Harden",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 90,
+     "ticker": "KXNBAREB-27JAN02CLECHA-CLEJHARDEN1-2",
+     "player": "James Harden",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 62,
+     "ticker": "KXNBAAST-27JAN02CLECHA-CLEJHARDEN1-6",
+     "player": "James Harden",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 72,
+     "ticker": "KXNBA3PT-27JAN02CLECHA-CLEJHARDEN1-2",
+     "player": "James Harden",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910241",
+   "player_id": "3992",
+   "ok": 0,
+   "min": null,
+   "rank": 59
   },
   {
    "id": 61,
@@ -4242,7 +4382,7 @@
    "player_id": "4432582",
    "ok": 1,
    "min": "14",
-   "rank": 58
+   "rank": 60
   },
   {
    "id": 41,
@@ -4312,7 +4452,7 @@
    "player_id": "5037871",
    "ok": 4,
    "min": "32",
-   "rank": 59
+   "rank": 61
   },
   {
    "id": 54,
@@ -4373,16 +4513,16 @@
    "sit": "VIVO",
    "state": "in",
    "desc": "In Progress",
-   "clock": "2:06",
+   "clock": "9:32",
    "score": [
-    "94",
-    "88"
+    "106",
+    "90"
    ],
    "espn_event": "401910240",
    "player_id": "4683689",
    "ok": 2,
    "min": "16",
-   "rank": 60
+   "rank": 62
   },
   {
    "id": 23,
@@ -4452,7 +4592,7 @@
    "player_id": "6478",
    "ok": 4,
    "min": "27",
-   "rank": 61
+   "rank": 63
   },
   {
    "id": 50,
@@ -4522,7 +4662,7 @@
    "player_id": "4066372",
    "ok": 1,
    "min": "29",
-   "rank": 62
+   "rank": 64
   },
   {
    "id": 15,
@@ -4582,7 +4722,7 @@
    "player_id": "5211175",
    "ok": 3,
    "min": "34",
-   "rank": 63
+   "rank": 65
   },
   {
    "id": 34,
@@ -4652,7 +4792,7 @@
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 66
   },
   {
    "id": 52,
@@ -4722,7 +4862,7 @@
    "player_id": "4684272",
    "ok": 2,
    "min": "32",
-   "rank": 65
+   "rank": 67
   },
   {
    "id": 68,
@@ -4792,7 +4932,7 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 68
   },
   {
    "id": 44,
@@ -4862,7 +5002,7 @@
    "player_id": "4431678",
    "ok": 3,
    "min": "35",
-   "rank": 67
+   "rank": 69
   },
   {
    "id": 6,
@@ -4932,21 +5072,21 @@
    "player_id": "4593125",
    "ok": 2,
    "min": "34",
-   "rank": 68
+   "rank": 70
   }
  ],
  "nosso": {
-  "n": 333,
+  "n": 335,
   "liquidados": 317,
   "greens": 46,
   "reds": 257,
   "voids": 14,
-  "abertos": 16,
+  "abertos": 18,
   "stake": 150.9,
   "lucro": -16.25,
   "roi": -10.8,
-  "odd_avg": 9.12,
-  "ev_avg": 26.8,
+  "odd_avg": 9.1,
+  "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
   "hist": [
@@ -5038,12 +5178,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 3,
+    "pendentes": 5,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 15.37,
-    "ev_avg": 29.3,
+    "odd_avg": 10.97,
+    "ev_avg": 26.3,
     "cum": -16.24
    }
   ],
@@ -5126,17 +5266,17 @@
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 3,
+    "n": 5,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 3,
+    "pendentes": 5,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 15.37,
-    "ev_avg": 29.3
+    "odd_avg": 10.97,
+    "ev_avg": 26.3
    }
   ],
   "curva": [
@@ -12107,6 +12247,26 @@
     "unidade": 0.5,
     "pg": 11.62,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Dennis Schröder",
+    "odd": 5.68,
+    "ev": 22.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.34,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "James Harden",
+    "odd": 3.05,
+    "ev": 21.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.03,
+    "pl": null
    }
   ]
  },
@@ -12154,11 +12314,11 @@
     "odd_avg": 15.17,
     "state": "in",
     "desc": "In Progress",
-    "clock": "2:06",
-    "period": 3,
+    "clock": "9:32",
+    "period": 4,
     "score": [
-     "94",
-     "88"
+     "106",
+     "90"
     ],
     "espn_event": "401910240"
    },
@@ -14491,10 +14651,10 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "2:06",
+    "clock": "9:32",
     "score": [
-     "94",
-     "88"
+     "106",
+     "90"
     ],
     "espn_event": "401910240",
     "player_id": "4397424",
@@ -14776,10 +14936,10 @@
     "sit": "VOID",
     "state": "in",
     "desc": "In Progress",
-    "clock": "2:06",
+    "clock": "9:32",
     "score": [
-     "94",
-     "88"
+     "106",
+     "90"
     ],
     "espn_event": "401910240",
     "player_id": "4065648",
@@ -14883,7 +15043,7 @@
       "ticker": "KXNBAPTS-27JAN01BOSUTA-UTACTHOMAS24-15",
       "player": "Cam Thomas",
       "need": 15,
-      "got": 7,
+      "got": 9,
       "met": false,
       "pm": 40
      },
@@ -14924,15 +15084,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "2:06",
+    "clock": "9:32",
     "score": [
-     "94",
-     "88"
+     "106",
+     "90"
     ],
     "espn_event": "401910240",
     "player_id": "4432174",
     "ok": 2,
-    "min": "10",
+    "min": "13",
     "rank": 36
    },
    {
@@ -15124,15 +15284,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "2:06",
+    "clock": "9:32",
     "score": [
-     "94",
-     "88"
+     "106",
+     "90"
     ],
     "espn_event": "401910240",
     "player_id": "4433627",
     "ok": 1,
-    "min": "25",
+    "min": "28",
     "rank": 39
    },
    {
@@ -15409,15 +15569,15 @@
     "sit": "VIVO",
     "state": "in",
     "desc": "In Progress",
-    "clock": "2:06",
+    "clock": "9:32",
     "score": [
-     "94",
-     "88"
+     "106",
+     "90"
     ],
     "espn_event": "401910240",
     "player_id": "4277961",
     "ok": 1,
-    "min": "16",
+    "min": "18",
     "rank": 43
    }
   ],
