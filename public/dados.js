@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T02:42:25",
- "updated_label": "02 Jan 2027 · 02:42",
+ "updated": "2027-01-02T02:52:36",
+ "updated_label": "02 Jan 2027 · 02:52",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 43,
-  "stake": 21.5,
-  "ev_avg": 27.8,
-  "odd_avg": 10.14,
-  "ev_expected": 5.98,
+  "n": 51,
+  "stake": 25.5,
+  "ev_avg": 28.0,
+  "odd_avg": 10.54,
+  "ev_expected": 7.15,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 43,
+  "aguardando": 51,
   "data": "2027-01-02"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "fdb927",
    "tip": "",
    "date": "",
-   "n": 7,
+   "n": 8,
    "ev_avg": 28.1,
-   "odd_avg": 11.79,
+   "odd_avg": 12.93,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -78,6 +78,33 @@ window.DADOS = {
    "espn_event": "401910241"
   },
   {
+   "key": "27JAN02DALATL",
+   "slug": "",
+   "short": "DAL @ ATL",
+   "away": "Dallas Mavericks",
+   "home": "Atlanta Hawks",
+   "away_abbr": "DAL",
+   "home_abbr": "ATL",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+   "away_color": "0064b1",
+   "home_color": "c8102e",
+   "tip": "",
+   "date": "",
+   "n": 5,
+   "ev_avg": 31.5,
+   "odd_avg": 13.15,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910245"
+  },
+  {
    "key": "27JAN02LALCHI",
    "slug": "",
    "short": "LAL @ CHI",
@@ -91,9 +118,9 @@ window.DADOS = {
    "home_color": "ce1141",
    "tip": "",
    "date": "",
-   "n": 10,
-   "ev_avg": 30.4,
-   "odd_avg": 8.55,
+   "n": 12,
+   "ev_avg": 29.4,
+   "odd_avg": 8.37,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -215,6 +242,76 @@ window.DADOS = {
  ],
  "picks": [
   {
+   "id": 44,
+   "player": "Luguentz Dort",
+   "game": "27JAN02DALATL",
+   "odd": 6.55,
+   "ev": 40.9,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.77,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 70,
+     "ticker": "KXNBAPTS-27JAN02DALATL-ATLLDORT0-10",
+     "player": "Luguentz Dort",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-27JAN02DALATL-ATLLDORT0-4",
+     "player": "Luguentz Dort",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 70,
+     "ticker": "KXNBAAST-27JAN02DALATL-ATLLDORT0-2",
+     "player": "Luguentz Dort",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 33,
+     "ticker": "KXNBA3PT-27JAN02DALATL-ATLLDORT0-4",
+     "player": "Luguentz Dort",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910245",
+   "player_id": "4397020",
+   "ok": 0,
+   "min": null,
+   "rank": 1
+  },
+  {
    "id": 37,
    "player": "Josh Giddey",
    "game": "27JAN02LALCHI",
@@ -282,7 +379,7 @@ window.DADOS = {
    "player_id": "4871145",
    "ok": 0,
    "min": null,
-   "rank": 1
+   "rank": 2
   },
   {
    "id": 7,
@@ -342,7 +439,77 @@ window.DADOS = {
    "player_id": "3032976",
    "ok": 0,
    "min": null,
-   "rank": 2
+   "rank": 3
+  },
+  {
+   "id": 45,
+   "player": "Nickeil Alexander-Walker",
+   "game": "27JAN02DALATL",
+   "odd": 13.71,
+   "ev": 36.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.35,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 71,
+     "ticker": "KXNBAPTS-27JAN02DALATL-ATLNALEXANDERWALKER7-20",
+     "player": "Nickeil Alexander-Walker",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 69,
+     "ticker": "KXNBAREB-27JAN02DALATL-ATLNALEXANDERWALKER7-4",
+     "player": "Nickeil Alexander-Walker",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 31,
+     "ticker": "KXNBAAST-27JAN02DALATL-ATLNALEXANDERWALKER7-6",
+     "player": "Nickeil Alexander-Walker",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "6+ 3pt",
+     "ask": 30,
+     "ticker": "KXNBA3PT-27JAN02DALATL-ATLNALEXANDERWALKER7-6",
+     "player": "Nickeil Alexander-Walker",
+     "need": 6,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910245",
+   "player_id": "4278039",
+   "ok": 0,
+   "min": null,
+   "rank": 4
   },
   {
    "id": 14,
@@ -412,7 +579,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 3
+   "rank": 5
   },
   {
    "id": 1,
@@ -482,7 +649,7 @@ window.DADOS = {
    "player_id": "5060701",
    "ok": 0,
    "min": null,
-   "rank": 4
+   "rank": 6
   },
   {
    "id": 23,
@@ -542,7 +709,7 @@ window.DADOS = {
    "player_id": "4395626",
    "ok": 0,
    "min": null,
-   "rank": 5
+   "rank": 7
   },
   {
    "id": 38,
@@ -612,7 +779,7 @@ window.DADOS = {
    "player_id": "5101761",
    "ok": 0,
    "min": null,
-   "rank": 6
+   "rank": 8
   },
   {
    "id": 24,
@@ -682,7 +849,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 0,
    "min": null,
-   "rank": 7
+   "rank": 9
   },
   {
    "id": 25,
@@ -752,7 +919,7 @@ window.DADOS = {
    "player_id": "3907498",
    "ok": 0,
    "min": null,
-   "rank": 8
+   "rank": 10
   },
   {
    "id": 26,
@@ -822,7 +989,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 0,
    "min": null,
-   "rank": 9
+   "rank": 11
   },
   {
    "id": 27,
@@ -892,7 +1059,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 10
+   "rank": 12
   },
   {
    "id": 2,
@@ -962,7 +1129,7 @@ window.DADOS = {
    "player_id": "4396971",
    "ok": 0,
    "min": null,
-   "rank": 11
+   "rank": 13
   },
   {
    "id": 15,
@@ -1032,7 +1199,7 @@ window.DADOS = {
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 14
   },
   {
    "id": 28,
@@ -1092,7 +1259,7 @@ window.DADOS = {
    "player_id": "5175737",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 15
   },
   {
    "id": 29,
@@ -1162,7 +1329,7 @@ window.DADOS = {
    "player_id": "6475",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 16
   },
   {
    "id": 18,
@@ -1232,7 +1399,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 17
   },
   {
    "id": 39,
@@ -1302,7 +1469,7 @@ window.DADOS = {
    "player_id": "4592691",
    "ok": 0,
    "min": null,
-   "rank": 16
+   "rank": 18
   },
   {
    "id": 19,
@@ -1372,7 +1539,77 @@ window.DADOS = {
    "player_id": "3907497",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 19
+  },
+  {
+   "id": 46,
+   "player": "Dyson Daniels",
+   "game": "27JAN02DALATL",
+   "odd": 12.98,
+   "ev": 29.5,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 5.99,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 32,
+     "ticker": "KXNBAPTS-27JAN02DALATL-ATLDDANIELS5-15",
+     "player": "Dyson Daniels",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "12+ reb",
+     "ask": 30,
+     "ticker": "KXNBAREB-27JAN02DALATL-ATLDDANIELS5-12",
+     "player": "Dyson Daniels",
+     "need": 12,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 79,
+     "ticker": "KXNBAAST-27JAN02DALATL-ATLDDANIELS5-6",
+     "player": "Dyson Daniels",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 65,
+     "ticker": "KXNBA3PT-27JAN02DALATL-ATLDDANIELS5-1",
+     "player": "Dyson Daniels",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910245",
+   "player_id": "4869342",
+   "ok": 0,
+   "min": null,
+   "rank": 20
   },
   {
    "id": 8,
@@ -1432,7 +1669,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 18
+   "rank": 21
   },
   {
    "id": 30,
@@ -1502,7 +1739,147 @@ window.DADOS = {
    "player_id": "4278053",
    "ok": 0,
    "min": null,
-   "rank": 19
+   "rank": 22
+  },
+  {
+   "id": 47,
+   "player": "Kingston Flemings",
+   "game": "27JAN02DALATL",
+   "odd": 3.22,
+   "ev": 28.1,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.11,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 62,
+     "ticker": "KXNBAPTS-27JAN02DALATL-ATLKFLEMINGS4-15",
+     "player": "Kingston Flemings",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-27JAN02DALATL-ATLKFLEMINGS4-4",
+     "player": "Kingston Flemings",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 78,
+     "ticker": "KXNBAAST-27JAN02DALATL-ATLKFLEMINGS4-6",
+     "player": "Kingston Flemings",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 77,
+     "ticker": "KXNBA3PT-27JAN02DALATL-ATLKFLEMINGS4-1",
+     "player": "Kingston Flemings",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910245",
+   "player_id": "5149077",
+   "ok": 0,
+   "min": null,
+   "rank": 23
+  },
+  {
+   "id": 48,
+   "player": "Egor Dëmin",
+   "game": "27JAN02BKNGSW",
+   "odd": 20.88,
+   "ev": 27.9,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 9.94,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 21,
+     "ticker": "KXNBAPTS-27JAN02BKNGSW-BKNEDEMIN8-15",
+     "player": "Egor Dëmin",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 61,
+     "ticker": "KXNBAREB-27JAN02BKNGSW-BKNEDEMIN8-2",
+     "player": "Egor Dëmin",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 65,
+     "ticker": "KXNBAAST-27JAN02BKNGSW-BKNEDEMIN8-2",
+     "player": "Egor Dëmin",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-27JAN02BKNGSW-BKNEDEMIN8-3",
+     "player": "Egor Dëmin",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910248",
+   "player_id": "5175643",
+   "ok": 0,
+   "min": null,
+   "rank": 24
   },
   {
    "id": 40,
@@ -1572,7 +1949,7 @@ window.DADOS = {
    "player_id": "3908809",
    "ok": 0,
    "min": null,
-   "rank": 20
+   "rank": 25
   },
   {
    "id": 31,
@@ -1642,7 +2019,7 @@ window.DADOS = {
    "player_id": "4711294",
    "ok": 0,
    "min": null,
-   "rank": 21
+   "rank": 26
   },
   {
    "id": 32,
@@ -1712,7 +2089,77 @@ window.DADOS = {
    "player_id": "6583",
    "ok": 0,
    "min": null,
-   "rank": 22
+   "rank": 27
+  },
+  {
+   "id": 49,
+   "player": "Luka Dončić",
+   "game": "27JAN02LALCHI",
+   "odd": 10.06,
+   "ev": 25.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.53,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "35+ pts",
+     "ask": 50,
+     "ticker": "KXNBAPTS-27JAN02LALCHI-LALLDONCIC77-35",
+     "player": "Luka Dončić",
+     "need": 35,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 66,
+     "ticker": "KXNBAREB-27JAN02LALCHI-LALLDONCIC77-6",
+     "player": "Luka Dončić",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "10+ ast",
+     "ask": 30,
+     "ticker": "KXNBAAST-27JAN02LALCHI-LALLDONCIC77-10",
+     "player": "Luka Dončić",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 66,
+     "ticker": "KXNBA3PT-27JAN02LALCHI-LALLDONCIC77-4",
+     "player": "Luka Dončić",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910246",
+   "player_id": "3945274",
+   "ok": 0,
+   "min": null,
+   "rank": 28
   },
   {
    "id": 9,
@@ -1782,7 +2229,7 @@ window.DADOS = {
    "player_id": "4395712",
    "ok": 0,
    "min": null,
-   "rank": 23
+   "rank": 29
   },
   {
    "id": 10,
@@ -1852,7 +2299,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 24
+   "rank": 30
   },
   {
    "id": 11,
@@ -1922,7 +2369,7 @@ window.DADOS = {
    "player_id": "4432816",
    "ok": 0,
    "min": null,
-   "rank": 25
+   "rank": 31
   },
   {
    "id": 41,
@@ -1992,7 +2439,7 @@ window.DADOS = {
    "player_id": "3975",
    "ok": 0,
    "min": null,
-   "rank": 26
+   "rank": 32
   },
   {
    "id": 12,
@@ -2062,7 +2509,7 @@ window.DADOS = {
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 27
+   "rank": 33
   },
   {
    "id": 16,
@@ -2132,7 +2579,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 28
+   "rank": 34
   },
   {
    "id": 42,
@@ -2202,7 +2649,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 35
   },
   {
    "id": 20,
@@ -2272,7 +2719,7 @@ window.DADOS = {
    "player_id": "4066383",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 36
   },
   {
    "id": 33,
@@ -2332,7 +2779,7 @@ window.DADOS = {
    "player_id": "4278067",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 37
   },
   {
    "id": 13,
@@ -2392,7 +2839,7 @@ window.DADOS = {
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 38
   },
   {
    "id": 34,
@@ -2462,7 +2909,7 @@ window.DADOS = {
    "player_id": "4397688",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 39
   },
   {
    "id": 35,
@@ -2522,7 +2969,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 40
   },
   {
    "id": 36,
@@ -2592,7 +3039,7 @@ window.DADOS = {
    "player_id": "2595516",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 41
   },
   {
    "id": 43,
@@ -2662,7 +3109,7 @@ window.DADOS = {
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 42
   },
   {
    "id": 6,
@@ -2732,7 +3179,137 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 43
+  },
+  {
+   "id": 50,
+   "player": "Quentin Grimes",
+   "game": "27JAN02LALCHI",
+   "odd": 4.89,
+   "ev": 22.4,
+   "n": 3,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.94,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-27JAN02LALCHI-LALQGRIMES5-15",
+     "player": "Quentin Grimes",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 81,
+     "ticker": "KXNBAREB-27JAN02LALCHI-LALQGRIMES5-2",
+     "player": "Quentin Grimes",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 73,
+     "ticker": "KXNBAAST-27JAN02LALCHI-LALQGRIMES5-2",
+     "player": "Quentin Grimes",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910246",
+   "player_id": "4397014",
+   "ok": 0,
+   "min": null,
+   "rank": 44
+  },
+  {
+   "id": 51,
+   "player": "Onyeka Okongwu",
+   "game": "27JAN02DALATL",
+   "odd": 29.3,
+   "ev": 22.3,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 14.15,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-27JAN02DALATL-ATLOOKONGWU17-25",
+     "player": "Onyeka Okongwu",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 68,
+     "ticker": "KXNBAREB-27JAN02DALATL-ATLOOKONGWU17-8",
+     "player": "Onyeka Okongwu",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 21,
+     "ticker": "KXNBAAST-27JAN02DALATL-ATLOOKONGWU17-6",
+     "player": "Onyeka Okongwu",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 63,
+     "ticker": "KXNBA3PT-27JAN02DALATL-ATLOOKONGWU17-3",
+     "player": "Onyeka Okongwu",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910245",
+   "player_id": "4431680",
+   "ok": 0,
+   "min": null,
+   "rank": 45
   },
   {
    "id": 4,
@@ -2802,7 +3379,7 @@ window.DADOS = {
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 46
   },
   {
    "id": 5,
@@ -2872,7 +3449,7 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 47
   },
   {
    "id": 21,
@@ -2942,7 +3519,7 @@ window.DADOS = {
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 48
   },
   {
    "id": 22,
@@ -3002,7 +3579,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 49
   },
   {
    "id": 17,
@@ -3072,7 +3649,7 @@ window.DADOS = {
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 50
   },
   {
    "id": 3,
@@ -3142,20 +3719,20 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 51
   }
  ],
  "nosso": {
-  "n": 373,
+  "n": 381,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 43,
+  "abertos": 51,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.19,
+  "odd_avg": 9.26,
   "ev_avg": 26.9,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -3248,12 +3825,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 43,
+    "pendentes": 51,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.14,
-    "ev_avg": 27.8,
+    "odd_avg": 10.54,
+    "ev_avg": 28.0,
     "cum": -21.02
    }
   ],
@@ -3336,17 +3913,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 43,
+    "n": 51,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 43,
+    "pendentes": 51,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.14,
-    "ev_avg": 27.8
+    "odd_avg": 10.54,
+    "ev_avg": 28.0
    }
   ],
   "curva": [
@@ -10872,6 +11449,86 @@ window.DADOS = {
     "res": null,
     "unidade": 0.5,
     "pg": 2.68,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Luguentz Dort",
+    "odd": 6.55,
+    "ev": 40.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.77,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Nickeil Alexander-Walker",
+    "odd": 13.71,
+    "ev": 36.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.35,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Dyson Daniels",
+    "odd": 12.98,
+    "ev": 29.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.99,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Kingston Flemings",
+    "odd": 3.22,
+    "ev": 28.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.11,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Egor Dëmin",
+    "odd": 20.88,
+    "ev": 27.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 9.94,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Luka Dončić",
+    "odd": 10.06,
+    "ev": 25.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.53,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Quentin Grimes",
+    "odd": 4.89,
+    "ev": 22.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.94,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Onyeka Okongwu",
+    "odd": 29.3,
+    "ev": 22.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 14.15,
     "pl": null
    }
   ]
