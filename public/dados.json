@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T07:32:55",
- "updated_label": "02 Jan 2027 · 07:32",
+ "updated": "2027-01-02T07:43:13",
+ "updated_label": "02 Jan 2027 · 07:43",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -14535,11 +14535,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 58,
-   "stake": 29.0,
-   "ev_avg": 25.1,
-   "odd_avg": 11.22,
-   "ev_expected": 7.27,
+   "n": 59,
+   "stake": 29.5,
+   "ev_avg": 24.8,
+   "odd_avg": 11.29,
+   "ev_expected": 7.33,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -14548,7 +14548,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 58,
+   "aguardando": 59,
    "data": "2027-01-02"
   },
   "games": [
@@ -14782,9 +14782,9 @@
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 5,
-    "ev_avg": 16.8,
-    "odd_avg": 14.06,
+    "n": 6,
+    "ev_avg": 15.8,
+    "odd_avg": 14.24,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -18744,6 +18744,80 @@
     "rank": 54
    },
    {
+    "id": 59,
+    "player": "Khaman Maluach",
+    "game": "27JAN02SACPHX",
+    "odd": 15.16,
+    "ev": 10.7,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T07:43",
+    "resultado": null,
+    "motivo": null,
+    "pg": 7.08,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 35,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-PHXKMALUACH10-10",
+      "player": "Khaman Maluach",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 33
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 66,
+      "ticker": "KXNBAREB-27JAN02SACPHX-PHXKMALUACH10-6",
+      "player": "Khaman Maluach",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 70
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 27,
+      "ticker": "KXNBAAST-27JAN02SACPHX-PHXKMALUACH10-2",
+      "player": "Khaman Maluach",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 30
+     },
+     {
+      "stat": "BLK",
+      "line": "1+ blk",
+      "ask": 63,
+      "ticker": "KXNBABLK-27JAN02SACPHX-PHXKMALUACH10-1",
+      "player": "Khaman Maluach",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 65
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "5203685",
+    "ok": 0,
+    "min": null,
+    "rank": 55
+   },
+   {
     "id": 39,
     "player": "Anthony Davis",
     "game": "27JAN02BKNGSW",
@@ -18815,7 +18889,7 @@
     "player_id": "6583",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 49,
@@ -18889,7 +18963,7 @@
     "player_id": "4278355",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 13,
@@ -18963,7 +19037,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    },
    {
     "id": 25,
@@ -19026,21 +19100,21 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 58
+    "rank": 59
    }
   ],
   "modelo": {
-   "n": 218,
+   "n": 219,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 58,
+   "abertos": 59,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.57,
-   "ev_avg": 31.2,
+   "odd_avg": 11.59,
+   "ev_avg": 31.1,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -19116,12 +19190,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 58,
+     "pendentes": 59,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.22,
-     "ev_avg": 25.1,
+     "odd_avg": 11.29,
+     "ev_avg": 24.8,
      "cum": -35.02
     }
    ],
@@ -19189,17 +19263,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 58,
+     "n": 59,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 58,
+     "pendentes": 59,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.22,
-     "ev_avg": 25.1
+     "odd_avg": 11.29,
+     "ev_avg": 24.8
     }
    ],
    "curva": [
@@ -23195,6 +23269,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 3.15,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Khaman Maluach",
+     "odd": 15.16,
+     "ev": 10.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 7.08,
      "pl": null
     }
    ],
