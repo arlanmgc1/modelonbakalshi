@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T17:25:31",
- "updated_label": "02 Jan 2027 · 17:25",
+ "updated": "2027-01-02T17:35:37",
+ "updated_label": "02 Jan 2027 · 17:35",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -18,7 +18,7 @@
   "lucro": 0,
   "stake_liq": 0,
   "roi": null,
-  "vivos": 9,
+  "vivos": 0,
   "aguardando": 91,
   "data": "2027-01-02"
  },
@@ -76,33 +76,6 @@
     "0"
    ],
    "espn_event": "401910250"
-  },
-  {
-   "key": "27JAN02CLECHA",
-   "slug": "",
-   "short": "CLE @ CHA",
-   "away": "Cleveland Cavaliers",
-   "home": "Charlotte Hornets",
-   "away_abbr": "CLE",
-   "home_abbr": "CHA",
-   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-   "away_color": "860038",
-   "home_color": "008ca8",
-   "tip": "",
-   "date": "",
-   "n": 9,
-   "ev_avg": 26.8,
-   "odd_avg": 11.03,
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
-   "period": 4,
-   "score": [
-    "114",
-    "109"
-   ],
-   "espn_event": "401910241"
   },
   {
    "key": "27JAN02DALATL",
@@ -292,6 +265,33 @@
     "0"
    ],
    "espn_event": "401910247"
+  },
+  {
+   "key": "27JAN02CLECHA",
+   "slug": "",
+   "short": "CLE @ CHA",
+   "away": "Cleveland Cavaliers",
+   "home": "Charlotte Hornets",
+   "away_abbr": "CLE",
+   "home_abbr": "CHA",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+   "away_color": "860038",
+   "home_color": "008ca8",
+   "tip": "",
+   "date": "",
+   "n": 9,
+   "ev_avg": 26.8,
+   "odd_avg": 11.03,
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
+   "period": 4,
+   "score": [
+    "119",
+    "115"
+   ],
+   "espn_event": "401910241"
   }
  ],
  "picks": [
@@ -737,7 +737,7 @@
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEPWATSON8-10",
      "player": "Peyton Watson",
      "need": 10,
-     "got": 10,
+     "got": 11,
      "met": true
     },
     {
@@ -767,17 +767,17 @@
      "ticker": "KXNBASTL-27JAN02CLECHA-CLEPWATSON8-1",
      "player": "Peyton Watson",
      "need": 1,
-     "got": 1,
+     "got": 2,
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "4576087",
@@ -1041,13 +1041,13 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "5060701",
@@ -1801,13 +1801,13 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "4396971",
@@ -2927,7 +2927,7 @@
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-30",
      "player": "Donovan Mitchell",
      "need": 30,
-     "got": 31,
+     "got": 35,
      "met": true
     },
     {
@@ -2961,13 +2961,13 @@
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "3908809",
@@ -4991,13 +4991,13 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "4066757",
@@ -5131,13 +5131,13 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "4432158",
@@ -5331,13 +5331,13 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "3032979",
@@ -5881,13 +5881,13 @@
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "3992",
@@ -6857,8 +6857,8 @@
      "ticker": "KXNBAPTS-27JAN02CLECHA-CHABMILLER24-30",
      "player": "Brandon Miller",
      "need": 30,
-     "got": 29,
-     "met": false
+     "got": 35,
+     "met": true
     },
     {
      "stat": "REB",
@@ -6887,21 +6887,21 @@
      "ticker": "KXNBA3PT-27JAN02CLECHA-CHABMILLER24-2",
      "player": "Brandon Miller",
      "need": 2,
-     "got": 6,
+     "got": 8,
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "In Progress",
-   "clock": "9.9",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
-    "114",
-    "109"
+    "119",
+    "115"
    ],
    "espn_event": "401910241",
    "player_id": "4433287",
-   "ok": 2,
+   "ok": 3,
    "min": "35",
    "rank": 97
   },
@@ -15420,14 +15420,14 @@
    "ev_avg": 25.7,
    "odd_avg": 11.16,
    "ev_expected": 8.1,
-   "liquidados": 0,
-   "greens": 0,
-   "reds": 0,
+   "liquidados": 7,
+   "greens": 1,
+   "reds": 6,
    "voids": 0,
-   "lucro": 0,
-   "stake_liq": 0,
-   "roi": null,
-   "vivos": 7,
+   "lucro": 4.11,
+   "stake_liq": 3.5,
+   "roi": 117.4,
+   "vivos": 0,
    "aguardando": 56,
    "data": "2027-01-02"
   },
@@ -15485,33 +15485,6 @@
      "0"
     ],
     "espn_event": "401910250"
-   },
-   {
-    "key": "27JAN02CLECHA",
-    "slug": "",
-    "short": "CLE @ CHA",
-    "away": "Cleveland Cavaliers",
-    "home": "Charlotte Hornets",
-    "away_abbr": "CLE",
-    "home_abbr": "CHA",
-    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "away_color": "860038",
-    "home_color": "008ca8",
-    "tip": "",
-    "date": "",
-    "n": 7,
-    "ev_avg": 29.0,
-    "odd_avg": 9.34,
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
-    "period": 4,
-    "score": [
-     "114",
-     "109"
-    ],
-    "espn_event": "401910241"
    },
    {
     "key": "27JAN02DALATL",
@@ -15701,6 +15674,33 @@
      "0"
     ],
     "espn_event": "401910247"
+   },
+   {
+    "key": "27JAN02CLECHA",
+    "slug": "",
+    "short": "CLE @ CHA",
+    "away": "Cleveland Cavaliers",
+    "home": "Charlotte Hornets",
+    "away_abbr": "CLE",
+    "home_abbr": "CHA",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "away_color": "860038",
+    "home_color": "008ca8",
+    "tip": "",
+    "date": "",
+    "n": 7,
+    "ev_avg": 29.0,
+    "odd_avg": 9.34,
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
+    "period": 4,
+    "score": [
+     "119",
+     "115"
+    ],
+    "espn_event": "401910241"
    }
   ],
   "picks": [
@@ -16158,10 +16158,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T01:22",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 4.76,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16208,13 +16208,13 @@
       "pm": 47
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "4432158",
@@ -16306,10 +16306,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T01:22",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 2.94,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16356,13 +16356,13 @@
       "pm": 63
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "3992",
@@ -16528,10 +16528,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T01:22",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 5.23,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16540,7 +16540,7 @@
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEPWATSON8-15",
       "player": "Peyton Watson",
       "need": 15,
-      "got": 10,
+      "got": 11,
       "met": false,
       "pm": 30
      },
@@ -16578,13 +16578,13 @@
       "pm": 70
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "4576087",
@@ -16824,10 +16824,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T01:03",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 5.71,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -16874,13 +16874,13 @@
       "pm": 79
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "3135045",
@@ -17342,10 +17342,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T01:22",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 2.11,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -17354,7 +17354,7 @@
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEDMITCHELL45-20",
       "player": "Donovan Mitchell",
       "need": 20,
-      "got": 31,
+      "got": 35,
       "met": true,
       "pm": 72
      },
@@ -17381,13 +17381,13 @@
       "pm": 45
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "3908809",
@@ -18430,10 +18430,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T01:43",
-    "resultado": null,
+    "resultado": "green",
     "motivo": null,
     "pg": 7.11,
-    "pl": null,
+    "pl": 7.11,
     "legs": [
      {
       "stat": "PTS",
@@ -18480,13 +18480,13 @@
       "pm": 23
      }
     ],
-    "sit": "GREEN!",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "GREEN",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "4066757",
@@ -19433,10 +19433,10 @@
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-02T00:53",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 1.35,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -19472,13 +19472,13 @@
       "pm": 73
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "In Progress",
-    "clock": "9.9",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
-     "114",
-     "109"
+     "119",
+     "115"
     ],
     "espn_event": "401910241",
     "player_id": "4433249",
@@ -20281,14 +20281,14 @@
   ],
   "modelo": {
    "n": 223,
-   "liquidados": 160,
-   "greens": 11,
-   "reds": 140,
+   "liquidados": 167,
+   "greens": 12,
+   "reds": 146,
    "voids": 9,
-   "abertos": 63,
-   "stake": 75.5,
-   "lucro": -35.02,
-   "roi": -46.4,
+   "abertos": 56,
+   "stake": 79.0,
+   "lucro": -30.92,
+   "roi": -39.1,
    "odd_avg": 11.55,
    "ev_avg": 31.3,
    "desde": "2026-12-29",
@@ -20362,17 +20362,17 @@
      "date": "2027-01-02",
      "datebr": "02/01",
      "n": 5,
-     "liquidados": 0,
-     "greens": 0,
-     "reds": 0,
+     "liquidados": 7,
+     "greens": 1,
+     "reds": 6,
      "voids": 0,
-     "pendentes": 63,
-     "stake": 0,
-     "lucro": 0,
-     "roi": null,
+     "pendentes": 56,
+     "stake": 3.5,
+     "lucro": 4.11,
+     "roi": 117.4,
      "odd_avg": 11.16,
      "ev_avg": 25.7,
-     "cum": -35.02
+     "cum": -30.91
     }
    ],
    "calendario": [
@@ -20440,14 +20440,14 @@
      "date": "2027-01-02",
      "datebr": "02/01",
      "n": 63,
-     "liquidados": 0,
-     "greens": 0,
-     "reds": 0,
+     "liquidados": 7,
+     "greens": 1,
+     "reds": 6,
      "voids": 0,
-     "pendentes": 63,
-     "stake": 0,
-     "lucro": 0,
-     "roi": null,
+     "pendentes": 56,
+     "stake": 3.5,
+     "lucro": 4.11,
+     "roi": 117.4,
      "odd_avg": 11.16,
      "ev_avg": 25.7
     }
@@ -22264,6 +22264,90 @@
      "cum": -35.02,
      "u": 0.5,
      "ev": 48.7
+    },
+    {
+     "n": 152,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "Moussa Diabaté",
+     "odd": 3.69,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -35.52,
+     "u": 0.5,
+     "ev": 11.6
+    },
+    {
+     "n": 153,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "Grayson Allen",
+     "odd": 12.42,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -36.02,
+     "u": 0.5,
+     "ev": 31.2
+    },
+    {
+     "n": 154,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "Evan Mobley",
+     "odd": 10.52,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -36.52,
+     "u": 0.5,
+     "ev": 45.9
+    },
+    {
+     "n": 155,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "James Harden",
+     "odd": 6.88,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -37.02,
+     "u": 0.5,
+     "ev": 41.5
+    },
+    {
+     "n": 156,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "Peyton Watson",
+     "odd": 11.46,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -37.52,
+     "u": 0.5,
+     "ev": 36.3
+    },
+    {
+     "n": 157,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "Donovan Mitchell",
+     "odd": 5.23,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -38.02,
+     "u": 0.5,
+     "ev": 21.4
+    },
+    {
+     "n": 158,
+     "date": "2027-01-02",
+     "datebr": "02/01",
+     "player": "Sam Merrill",
+     "odd": 15.21,
+     "res": "green",
+     "pnl": 7.11,
+     "cum": -30.92,
+     "u": 0.5,
+     "ev": 15.4
     }
    ],
    "picks": [
@@ -23872,70 +23956,70 @@
      "player": "Moussa Diabaté",
      "odd": 3.69,
      "ev": 11.6,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 1.35,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
      "player": "Grayson Allen",
      "odd": 12.42,
      "ev": 31.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.71,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
      "player": "Evan Mobley",
      "odd": 10.52,
      "ev": 45.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 4.76,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
      "player": "James Harden",
      "odd": 6.88,
      "ev": 41.5,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 2.94,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
      "player": "Peyton Watson",
      "odd": 11.46,
      "ev": 36.3,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.23,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
      "player": "Donovan Mitchell",
      "odd": 5.23,
      "ev": 21.4,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 2.11,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-02",
      "player": "Sam Merrill",
      "odd": 15.21,
      "ev": 15.4,
-     "res": null,
+     "res": "green",
      "unidade": 0.5,
      "pg": 7.11,
-     "pl": null
+     "pl": 7.11
     },
     {
      "data": "2027-01-02",
