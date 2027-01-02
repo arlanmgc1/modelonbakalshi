@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T08:14:25",
- "updated_label": "02 Jan 2027 · 08:14",
+ "updated": "2027-01-02T08:24:17",
+ "updated_label": "02 Jan 2027 · 08:24",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 89,
-  "stake": 44.2,
-  "ev_avg": 27.2,
-  "odd_avg": 9.71,
-  "ev_expected": 12.0,
+  "n": 90,
+  "stake": 44.6,
+  "ev_avg": 27.1,
+  "odd_avg": 9.7,
+  "ev_expected": 12.09,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 89,
+  "aguardando": 90,
   "data": "2027-01-02"
  },
  "games": [
@@ -280,9 +280,9 @@ window.DADOS = {
    "home_color": "007ac1",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 22.9,
-   "odd_avg": 5.49,
+   "n": 9,
+   "ev_avg": 22.5,
+   "odd_avg": 5.84,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -6334,15 +6334,85 @@ window.DADOS = {
    "ok": 0,
    "min": null,
    "rank": 89
+  },
+  {
+   "id": 90,
+   "player": "Bennett Stirtz",
+   "game": "27JAN02UTAOKC",
+   "odd": 8.7,
+   "ev": 20.0,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.44,
+   "data": "2027-01-02T08:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.39,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 52,
+     "ticker": "KXNBAPTS-27JAN02UTAOKC-OKCBSTIRTZ14-10",
+     "player": "Bennett Stirtz",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 70,
+     "ticker": "KXNBAREB-27JAN02UTAOKC-OKCBSTIRTZ14-2",
+     "player": "Bennett Stirtz",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 65,
+     "ticker": "KXNBAAST-27JAN02UTAOKC-OKCBSTIRTZ14-2",
+     "player": "Bennett Stirtz",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 33,
+     "ticker": "KXNBA3PT-27JAN02UTAOKC-OKCBSTIRTZ14-3",
+     "player": "Bennett Stirtz",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910247",
+   "player_id": "5241364",
+   "ok": 0,
+   "min": null,
+   "rank": 90
   }
  ],
  "nosso": {
-  "n": 419,
+  "n": 420,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 89,
+  "abertos": 90,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
@@ -6439,12 +6509,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 89,
+    "pendentes": 90,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.71,
-    "ev_avg": 27.2,
+    "odd_avg": 9.7,
+    "ev_avg": 27.1,
     "cum": -21.02
    }
   ],
@@ -6527,17 +6597,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 89,
+    "n": 90,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 89,
+    "pendentes": 90,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.71,
-    "ev_avg": 27.2
+    "odd_avg": 9.7,
+    "ev_avg": 27.1
    }
   ],
   "curva": [
@@ -14523,6 +14593,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.45,
     "pg": 1.34,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Bennett Stirtz",
+    "odd": 8.7,
+    "ev": 20.0,
+    "res": null,
+    "unidade": 0.44,
+    "pg": 3.39,
     "pl": null
    }
   ]
