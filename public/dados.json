@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T06:34:05",
- "updated_label": "02 Jan 2027 · 06:34",
+ "updated": "2027-01-02T06:44:18",
+ "updated_label": "02 Jan 2027 · 06:44",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -13835,11 +13835,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 49,
-   "stake": 24.5,
-   "ev_avg": 26.0,
-   "odd_avg": 11.26,
-   "ev_expected": 6.37,
+   "n": 51,
+   "stake": 25.5,
+   "ev_avg": 25.6,
+   "odd_avg": 11.24,
+   "ev_expected": 6.52,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -13848,7 +13848,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 49,
+   "aguardando": 51,
    "data": "2027-01-02"
   },
   "games": [
@@ -14001,9 +14001,9 @@
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 13.7,
-    "odd_avg": 7.72,
+    "n": 4,
+    "ev_avg": 14.3,
+    "odd_avg": 8.52,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -14082,9 +14082,9 @@
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 4,
-    "ev_avg": 17.6,
-    "odd_avg": 14.95,
+    "n": 5,
+    "ev_avg": 16.8,
+    "odd_avg": 14.06,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -16101,6 +16101,80 @@
     "rank": 27
    },
    {
+    "id": 50,
+    "player": "Jalen Green",
+    "game": "27JAN02MIANOP",
+    "odd": 10.92,
+    "ev": 16.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:44",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.96,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 81,
+      "ticker": "KXNBAPTS-27JAN02MIANOP-NOPJGREEN4-10",
+      "player": "Jalen Green",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 86,
+      "ticker": "KXNBAREB-27JAN02MIANOP-NOPJGREEN4-2",
+      "player": "Jalen Green",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 83
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 39,
+      "ticker": "KXNBAAST-27JAN02MIANOP-NOPJGREEN4-4",
+      "player": "Jalen Green",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 39
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 24,
+      "ticker": "KXNBASTL-27JAN02MIANOP-NOPJGREEN4-2",
+      "player": "Jalen Green",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 29
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910244",
+    "player_id": "4437244",
+    "ok": 0,
+    "min": null,
+    "rank": 28
+   },
+   {
     "id": 35,
     "player": "Lauri Markkanen",
     "game": "27JAN02UTAOKC",
@@ -16172,7 +16246,7 @@
     "player_id": "4066336",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 7,
@@ -16246,7 +16320,7 @@
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 24,
@@ -16320,7 +16394,7 @@
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 45,
@@ -16394,7 +16468,7 @@
     "player_id": "3995",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 47,
@@ -16468,7 +16542,7 @@
     "player_id": "4278073",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 31,
@@ -16542,7 +16616,7 @@
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 29,
@@ -16605,7 +16679,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 48,
@@ -16679,7 +16753,81 @@
     "player_id": "3112335",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
+   },
+   {
+    "id": 51,
+    "player": "Jordan Goodwin",
+    "game": "27JAN02SACPHX",
+    "odd": 10.49,
+    "ev": 13.4,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:44",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.74,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 39,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-PHXJGOODWIN23-10",
+      "player": "Jordan Goodwin",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 38
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 70,
+      "ticker": "KXNBAREB-27JAN02SACPHX-PHXJGOODWIN23-4",
+      "player": "Jordan Goodwin",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 67,
+      "ticker": "KXNBAAST-27JAN02SACPHX-PHXJGOODWIN23-2",
+      "player": "Jordan Goodwin",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 34,
+      "ticker": "KXNBASTL-27JAN02SACPHX-PHXJGOODWIN23-2",
+      "player": "Jordan Goodwin",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 44
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "4278402",
+    "ok": 0,
+    "min": null,
+    "rank": 37
    },
    {
     "id": 30,
@@ -16742,7 +16890,7 @@
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 38
    },
    {
     "id": 38,
@@ -16816,7 +16964,7 @@
     "player_id": "4431671",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 39
    },
    {
     "id": 34,
@@ -16879,7 +17027,7 @@
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 40
    },
    {
     "id": 9,
@@ -16953,7 +17101,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 41
    },
    {
     "id": 1,
@@ -17016,7 +17164,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 40
+    "rank": 42
    },
    {
     "id": 46,
@@ -17090,7 +17238,7 @@
     "player_id": "5174983",
     "ok": 0,
     "min": null,
-    "rank": 41
+    "rank": 43
    },
    {
     "id": 21,
@@ -17164,7 +17312,7 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 42
+    "rank": 44
    },
    {
     "id": 32,
@@ -17227,7 +17375,7 @@
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 43
+    "rank": 45
    },
    {
     "id": 33,
@@ -17301,7 +17449,7 @@
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 44
+    "rank": 46
    },
    {
     "id": 22,
@@ -17375,7 +17523,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 45
+    "rank": 47
    },
    {
     "id": 39,
@@ -17449,7 +17597,7 @@
     "player_id": "6583",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 48
    },
    {
     "id": 49,
@@ -17523,7 +17671,7 @@
     "player_id": "4278355",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 49
    },
    {
     "id": 13,
@@ -17597,7 +17745,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 50
    },
    {
     "id": 25,
@@ -17660,21 +17808,21 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 51
    }
   ],
   "modelo": {
-   "n": 209,
+   "n": 211,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 49,
+   "abertos": 51,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.6,
-   "ev_avg": 31.7,
+   "odd_avg": 11.59,
+   "ev_avg": 31.5,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -17750,12 +17898,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 49,
+     "pendentes": 51,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.26,
-     "ev_avg": 26.0,
+     "odd_avg": 11.23,
+     "ev_avg": 25.6,
      "cum": -35.02
     }
    ],
@@ -17823,17 +17971,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 49,
+     "n": 51,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 49,
+     "pendentes": 51,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.26,
-     "ev_avg": 26.0
+     "odd_avg": 11.23,
+     "ev_avg": 25.6
     }
    ],
    "curva": [
@@ -21739,6 +21887,26 @@
      "res": null,
      "unidade": 0.5,
      "pg": 4.31,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Jalen Green",
+     "odd": 10.92,
+     "ev": 16.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.96,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Jordan Goodwin",
+     "odd": 10.49,
+     "ev": 13.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.74,
      "pl": null
     }
    ],
