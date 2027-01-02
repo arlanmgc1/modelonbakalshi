@@ -1,6 +1,6 @@
 window.DADOS = {
- "updated": "2027-01-02T05:43:34",
- "updated_label": "02 Jan 2027 · 05:43",
+ "updated": "2027-01-02T05:54:29",
+ "updated_label": "02 Jan 2027 · 05:54",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -13108,11 +13108,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 37,
-   "stake": 18.5,
-   "ev_avg": 26.4,
-   "odd_avg": 11.71,
-   "ev_expected": 4.89,
+   "n": 39,
+   "stake": 19.5,
+   "ev_avg": 25.7,
+   "odd_avg": 11.57,
+   "ev_expected": 5.01,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -13121,7 +13121,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 37,
+   "aguardando": 39,
    "data": "2027-01-02"
   },
   "games": [
@@ -13139,9 +13139,9 @@ window.DADOS = {
     "home_color": "fdb927",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 27.9,
-    "odd_avg": 11.21,
+    "n": 7,
+    "ev_avg": 25.4,
+    "odd_avg": 11.12,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13274,9 +13274,9 @@ window.DADOS = {
     "home_color": "0c2340",
     "tip": "",
     "date": "",
-    "n": 3,
-    "ev_avg": 24.0,
-    "odd_avg": 13.83,
+    "n": 4,
+    "ev_avg": 21.2,
+    "odd_avg": 12.21,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -15399,6 +15399,80 @@ window.DADOS = {
     "rank": 28
    },
    {
+    "id": 38,
+    "player": "Jaden McDaniels",
+    "game": "27JAN02MININD",
+    "odd": 7.34,
+    "ev": 13.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T05:54",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.17,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 73,
+      "ticker": "KXNBAPTS-27JAN02MININD-MINJMCDANIELS3-15",
+      "player": "Jaden McDaniels",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 83,
+      "ticker": "KXNBAREB-27JAN02MININD-MINJMCDANIELS3-4",
+      "player": "Jaden McDaniels",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 86
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 47,
+      "ticker": "KXNBAAST-27JAN02MININD-MINJMCDANIELS3-4",
+      "player": "Jaden McDaniels",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 50
+     },
+     {
+      "stat": "STL",
+      "line": "2+ stl",
+      "ask": 35,
+      "ticker": "KXNBASTL-27JAN02MININD-MINJMCDANIELS3-2",
+      "player": "Jaden McDaniels",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 43
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910243",
+    "player_id": "4431671",
+    "ok": 0,
+    "min": null,
+    "rank": 29
+   },
+   {
     "id": 34,
     "player": "Day'Ron Sharpe",
     "game": "27JAN02BKNGSW",
@@ -15459,7 +15533,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 9,
@@ -15533,7 +15607,7 @@ window.DADOS = {
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 1,
@@ -15596,7 +15670,7 @@ window.DADOS = {
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 21,
@@ -15670,7 +15744,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 32,
@@ -15733,7 +15807,7 @@ window.DADOS = {
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 33,
@@ -15807,7 +15881,7 @@ window.DADOS = {
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 22,
@@ -15881,7 +15955,81 @@ window.DADOS = {
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
+   },
+   {
+    "id": 39,
+    "player": "Anthony Davis",
+    "game": "27JAN02BKNGSW",
+    "odd": 10.54,
+    "ev": 10.6,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T05:54",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.77,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "25+ pts",
+      "ask": 38,
+      "ticker": "KXNBAPTS-27JAN02BKNGSW-GSWADAVIS23-25",
+      "player": "Anthony Davis",
+      "need": 25,
+      "got": null,
+      "met": false,
+      "pm": 44
+     },
+     {
+      "stat": "REB",
+      "line": "10+ reb",
+      "ask": 60,
+      "ticker": "KXNBAREB-27JAN02BKNGSW-GSWADAVIS23-10",
+      "player": "Anthony Davis",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 68
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 35,
+      "ticker": "KXNBAAST-27JAN02BKNGSW-GSWADAVIS23-4",
+      "player": "Anthony Davis",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 32
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 78,
+      "ticker": "KXNBASTL-27JAN02BKNGSW-GSWADAVIS23-1",
+      "player": "Anthony Davis",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 74
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910248",
+    "player_id": "6583",
+    "ok": 0,
+    "min": null,
+    "rank": 37
    },
    {
     "id": 13,
@@ -15955,7 +16103,7 @@ window.DADOS = {
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 38
    },
    {
     "id": 25,
@@ -16018,21 +16166,21 @@ window.DADOS = {
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 39
    }
   ],
   "modelo": {
-   "n": 197,
+   "n": 199,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 37,
+   "abertos": 39,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.7,
-   "ev_avg": 32.1,
+   "odd_avg": 11.68,
+   "ev_avg": 31.9,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -16108,12 +16256,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 37,
+     "pendentes": 39,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.71,
-     "ev_avg": 26.4,
+     "odd_avg": 11.57,
+     "ev_avg": 25.7,
      "cum": -35.02
     }
    ],
@@ -16181,17 +16329,17 @@ window.DADOS = {
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 37,
+     "n": 39,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 37,
+     "pendentes": 39,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.71,
-     "ev_avg": 26.4
+     "odd_avg": 11.57,
+     "ev_avg": 25.7
     }
    ],
    "curva": [
@@ -19977,6 +20125,26 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 9.22,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Jaden McDaniels",
+     "odd": 7.34,
+     "ev": 13.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.17,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Anthony Davis",
+     "odd": 10.54,
+     "ev": 10.6,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.77,
      "pl": null
     }
    ],
