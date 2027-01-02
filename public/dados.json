@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T04:34:02",
- "updated_label": "02 Jan 2027 · 04:34",
+ "updated": "2027-01-02T04:44:22",
+ "updated_label": "02 Jan 2027 · 04:44",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -12541,11 +12541,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 33,
-   "stake": 16.5,
-   "ev_avg": 27.6,
-   "odd_avg": 12.09,
-   "ev_expected": 4.55,
+   "n": 34,
+   "stake": 17.0,
+   "ev_avg": 27.1,
+   "odd_avg": 11.82,
+   "ev_expected": 4.61,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -12554,7 +12554,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 33,
+   "aguardando": 34,
    "data": "2027-01-02"
   },
   "games": [
@@ -12572,9 +12572,9 @@
     "home_color": "fdb927",
     "tip": "",
     "date": "",
-    "n": 5,
-    "ev_avg": 31.0,
-    "odd_avg": 12.83,
+    "n": 6,
+    "ev_avg": 27.9,
+    "odd_avg": 11.21,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -14594,6 +14594,69 @@
     "rank": 25
    },
    {
+    "id": 34,
+    "player": "Day'Ron Sharpe",
+    "game": "27JAN02BKNGSW",
+    "odd": 3.14,
+    "ev": 12.4,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T04:44",
+    "resultado": null,
+    "motivo": null,
+    "pg": 1.07,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "5+ pts",
+      "ask": 80,
+      "ticker": "KXNBAPTS-27JAN02BKNGSW-BKNDSHARPE20-5",
+      "player": "Day'Ron Sharpe",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 76,
+      "ticker": "KXNBAREB-27JAN02BKNGSW-BKNDSHARPE20-6",
+      "player": "Day'Ron Sharpe",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 72
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 47,
+      "ticker": "KXNBAAST-27JAN02BKNGSW-BKNDSHARPE20-4",
+      "player": "Day'Ron Sharpe",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 56
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910248",
+    "player_id": "4432194",
+    "ok": 0,
+    "min": null,
+    "rank": 26
+   },
+   {
     "id": 9,
     "player": "Jamal Murray",
     "game": "27JAN02NYKDEN",
@@ -14665,7 +14728,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 1,
@@ -14728,7 +14791,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 21,
@@ -14802,7 +14865,7 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 32,
@@ -14865,7 +14928,7 @@
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 33,
@@ -14939,7 +15002,7 @@
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 22,
@@ -15013,7 +15076,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 13,
@@ -15087,7 +15150,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 25,
@@ -15150,21 +15213,21 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    }
   ],
   "modelo": {
-   "n": 193,
+   "n": 194,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 33,
+   "abertos": 34,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.77,
-   "ev_avg": 32.4,
+   "odd_avg": 11.72,
+   "ev_avg": 32.3,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -15240,12 +15303,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 33,
+     "pendentes": 34,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.09,
-     "ev_avg": 27.6,
+     "odd_avg": 11.82,
+     "ev_avg": 27.1,
      "cum": -35.02
     }
    ],
@@ -15313,17 +15376,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 33,
+     "n": 34,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 33,
+     "pendentes": 34,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.09,
-     "ev_avg": 27.6
+     "odd_avg": 11.82,
+     "ev_avg": 27.1
     }
    ],
    "curva": [
@@ -19069,6 +19132,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 2.81,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Day'Ron Sharpe",
+     "odd": 3.14,
+     "ev": 12.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 1.07,
      "pl": null
     }
    ],
