@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T03:02:32",
- "updated_label": "02 Jan 2027 · 03:02",
+ "updated": "2027-01-02T03:13:29",
+ "updated_label": "02 Jan 2027 · 03:13",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 54,
-  "stake": 27.0,
-  "ev_avg": 28.1,
-  "odd_avg": 10.48,
-  "ev_expected": 7.58,
+  "n": 55,
+  "stake": 27.5,
+  "ev_avg": 27.9,
+  "odd_avg": 10.35,
+  "ev_expected": 7.68,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 54,
+  "aguardando": 55,
   "data": "2027-01-02"
  },
  "games": [
@@ -145,9 +145,9 @@ window.DADOS = {
    "home_color": "0a2240",
    "tip": "",
    "date": "",
-   "n": 3,
-   "ev_avg": 27.7,
-   "odd_avg": 5.49,
+   "n": 4,
+   "ev_avg": 26.0,
+   "odd_avg": 4.88,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -3852,6 +3852,76 @@ window.DADOS = {
    "rank": 53
   },
   {
+   "id": 55,
+   "player": "Bam Adebayo",
+   "game": "27JAN02MIANOP",
+   "odd": 3.04,
+   "ev": 21.0,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-02T03:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.02,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 77,
+     "ticker": "KXNBAPTS-27JAN02MIANOP-MIABADEBAYO13-15",
+     "player": "Bam Adebayo",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-27JAN02MIANOP-MIABADEBAYO13-8",
+     "player": "Bam Adebayo",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 84,
+     "ticker": "KXNBAAST-27JAN02MIANOP-MIABADEBAYO13-2",
+     "player": "Bam Adebayo",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-27JAN02MIANOP-MIABADEBAYO13-1",
+     "player": "Bam Adebayo",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910244",
+   "player_id": "4066261",
+   "ok": 0,
+   "min": null,
+   "rank": 54
+  },
+  {
    "id": 3,
    "player": "Brandon Miller",
    "game": "27JAN02CLECHA",
@@ -3919,20 +3989,20 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   }
  ],
  "nosso": {
-  "n": 384,
+  "n": 385,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 54,
+  "abertos": 55,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.27,
+  "odd_avg": 9.25,
   "ev_avg": 26.9,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -4025,12 +4095,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 54,
+    "pendentes": 55,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.48,
-    "ev_avg": 28.1,
+    "odd_avg": 10.35,
+    "ev_avg": 27.9,
     "cum": -21.02
    }
   ],
@@ -4113,17 +4183,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 54,
+    "n": 55,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 54,
+    "pendentes": 55,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.48,
-    "ev_avg": 28.1
+    "odd_avg": 10.35,
+    "ev_avg": 27.9
    }
   ],
   "curva": [
@@ -11760,6 +11830,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 5.08,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Bam Adebayo",
+    "odd": 3.04,
+    "ev": 21.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.02,
+    "pl": null
    }
   ]
  },
@@ -11771,11 +11851,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 26,
-   "stake": 13.0,
-   "ev_avg": 31.2,
-   "odd_avg": 12.48,
-   "ev_expected": 4.06,
+   "n": 27,
+   "stake": 13.5,
+   "ev_avg": 30.7,
+   "odd_avg": 12.7,
+   "ev_expected": 4.14,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -11784,7 +11864,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 26,
+   "aguardando": 27,
    "data": "2027-01-02"
   },
   "games": [
@@ -11937,9 +12017,9 @@ window.DADOS = {
     "home_color": "0c2340",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 27.8,
-    "odd_avg": 11.54,
+    "n": 3,
+    "ev_avg": 24.0,
+    "odd_avg": 13.83,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -13328,6 +13408,80 @@ window.DADOS = {
     "rank": 18
    },
    {
+    "id": 27,
+    "player": "Ayo Dosunmu",
+    "game": "27JAN02MININD",
+    "odd": 18.4,
+    "ev": 16.4,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:13",
+    "resultado": null,
+    "motivo": null,
+    "pg": 8.7,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 66,
+      "ticker": "KXNBAPTS-27JAN02MININD-MINADOSUNMU13-15",
+      "player": "Ayo Dosunmu",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 60
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 90,
+      "ticker": "KXNBAREB-27JAN02MININD-MINADOSUNMU13-2",
+      "player": "Ayo Dosunmu",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 86
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 20,
+      "ticker": "KXNBAAST-27JAN02MININD-MINADOSUNMU13-6",
+      "player": "Ayo Dosunmu",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 23
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 29,
+      "ticker": "KXNBA3PT-27JAN02MININD-MINADOSUNMU13-3",
+      "player": "Ayo Dosunmu",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 33
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910243",
+    "player_id": "4397002",
+    "ok": 0,
+    "min": null,
+    "rank": 19
+   },
+   {
     "id": 7,
     "player": "Sam Merrill",
     "game": "27JAN02CLECHA",
@@ -13399,7 +13553,7 @@ window.DADOS = {
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 24,
@@ -13473,7 +13627,7 @@ window.DADOS = {
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 9,
@@ -13547,7 +13701,7 @@ window.DADOS = {
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 1,
@@ -13610,7 +13764,7 @@ window.DADOS = {
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 21,
@@ -13684,7 +13838,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 22,
@@ -13758,7 +13912,7 @@ window.DADOS = {
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 13,
@@ -13832,7 +13986,7 @@ window.DADOS = {
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 25,
@@ -13895,20 +14049,20 @@ window.DADOS = {
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    }
   ],
   "modelo": {
-   "n": 186,
+   "n": 187,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 26,
+   "abertos": 27,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.81,
+   "odd_avg": 11.85,
    "ev_avg": 33.1,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
@@ -13985,12 +14139,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 26,
+     "pendentes": 27,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.48,
-     "ev_avg": 31.2,
+     "odd_avg": 12.7,
+     "ev_avg": 30.7,
      "cum": -35.02
     }
    ],
@@ -14058,17 +14212,17 @@ window.DADOS = {
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 26,
+     "n": 27,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 26,
+     "pendentes": 27,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.48,
-     "ev_avg": 31.2
+     "odd_avg": 12.7,
+     "ev_avg": 30.7
     }
    ],
    "curva": [
@@ -17744,6 +17898,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 3.71,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Ayo Dosunmu",
+     "odd": 18.4,
+     "ev": 16.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 8.7,
      "pl": null
     }
    ],
