@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T13:13:43",
- "updated_label": "02 Jan 2027 · 13:13",
+ "updated": "2027-01-02T13:24:58",
+ "updated_label": "02 Jan 2027 · 13:24",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 92,
-  "stake": 45.5,
+  "n": 93,
+  "stake": 45.9,
   "ev_avg": 27.0,
-  "odd_avg": 9.75,
-  "ev_expected": 12.3,
+  "odd_avg": 9.82,
+  "ev_expected": 12.38,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 92,
+  "aguardando": 93,
   "data": "2027-01-02"
  },
  "games": [
@@ -37,9 +37,9 @@ window.DADOS = {
    "home_color": "fdb927",
    "tip": "",
    "date": "",
-   "n": 10,
-   "ev_avg": 26.7,
-   "odd_avg": 12.64,
+   "n": 11,
+   "ev_avg": 26.1,
+   "odd_avg": 12.99,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -6276,6 +6276,76 @@ window.DADOS = {
    "rank": 88
   },
   {
+   "id": 93,
+   "player": "Day'Ron Sharpe",
+   "game": "27JAN02BKNGSW",
+   "odd": 16.4,
+   "ev": 20.4,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.43,
+   "data": "2027-01-02T13:20",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.62,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "5+ pts",
+     "ask": 81,
+     "ticker": "KXNBAPTS-27JAN02BKNGSW-BKNDSHARPE20-5",
+     "player": "Day'Ron Sharpe",
+     "need": 5,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 79,
+     "ticker": "KXNBAREB-27JAN02BKNGSW-BKNDSHARPE20-6",
+     "player": "Day'Ron Sharpe",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-27JAN02BKNGSW-BKNDSHARPE20-6",
+     "player": "Day'Ron Sharpe",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "BLK",
+     "line": "2+ blk",
+     "ask": 31,
+     "ticker": "KXNBABLK-27JAN02BKNGSW-BKNDSHARPE20-2",
+     "player": "Day'Ron Sharpe",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910248",
+   "player_id": "4432194",
+   "ok": 0,
+   "min": null,
+   "rank": 89
+  },
+  {
    "id": 3,
    "player": "Brandon Miller",
    "game": "27JAN02CLECHA",
@@ -6343,7 +6413,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 89
+   "rank": 90
   },
   {
    "id": 70,
@@ -6403,7 +6473,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 90
+   "rank": 91
   },
   {
    "id": 84,
@@ -6473,7 +6543,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 91
+   "rank": 92
   },
   {
    "id": 90,
@@ -6543,20 +6613,20 @@ window.DADOS = {
    "player_id": "5241364",
    "ok": 0,
    "min": null,
-   "rank": 92
+   "rank": 93
   }
  ],
  "nosso": {
-  "n": 422,
+  "n": 423,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 92,
+  "abertos": 93,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.22,
+  "odd_avg": 9.23,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -6649,11 +6719,11 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 92,
+    "pendentes": 93,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.75,
+    "odd_avg": 9.82,
     "ev_avg": 27.0,
     "cum": -21.02
    }
@@ -6737,16 +6807,16 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 92,
+    "n": 93,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 92,
+    "pendentes": 93,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.75,
+    "odd_avg": 9.82,
     "ev_avg": 27.0
    }
   ],
@@ -14763,6 +14833,16 @@ window.DADOS = {
     "res": null,
     "unidade": 0.43,
     "pg": 6.01,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Day'Ron Sharpe",
+    "odd": 16.4,
+    "ev": 20.4,
+    "res": null,
+    "unidade": 0.43,
+    "pg": 6.62,
     "pl": null
    }
   ]
