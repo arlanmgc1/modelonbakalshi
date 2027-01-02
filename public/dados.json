@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T08:34:53",
- "updated_label": "02 Jan 2027 · 08:34",
+ "updated": "2027-01-02T08:44:49",
+ "updated_label": "02 Jan 2027 · 08:44",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -14615,11 +14615,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 59,
-   "stake": 29.5,
-   "ev_avg": 24.8,
-   "odd_avg": 11.29,
-   "ev_expected": 7.33,
+   "n": 60,
+   "stake": 30.0,
+   "ev_avg": 24.6,
+   "odd_avg": 11.21,
+   "ev_expected": 7.39,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -14628,7 +14628,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 59,
+   "aguardando": 60,
    "data": "2027-01-02"
   },
   "games": [
@@ -14781,9 +14781,9 @@
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 14.4,
-    "odd_avg": 9.97,
+    "n": 7,
+    "ev_avg": 14.1,
+    "odd_avg": 9.5,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -18191,6 +18191,80 @@
     "rank": 45
    },
    {
+    "id": 60,
+    "player": "Jeremiah Fears",
+    "game": "27JAN02MIANOP",
+    "odd": 6.68,
+    "ev": 12.6,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2027-01-02T08:44",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.84,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 85,
+      "ticker": "KXNBAPTS-27JAN02MIANOP-NOPJFEARS0-10",
+      "player": "Jeremiah Fears",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 82
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 60,
+      "ticker": "KXNBAREB-27JAN02MIANOP-NOPJFEARS0-4",
+      "player": "Jeremiah Fears",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 61
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 69,
+      "ticker": "KXNBAAST-27JAN02MIANOP-NOPJFEARS0-4",
+      "player": "Jeremiah Fears",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 70
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 32,
+      "ticker": "KXNBA3PT-27JAN02MIANOP-NOPJFEARS0-2",
+      "player": "Jeremiah Fears",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 36
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910244",
+    "player_id": "5144091",
+    "ok": 0,
+    "min": null,
+    "rank": 46
+   },
+   {
     "id": 34,
     "player": "Day'Ron Sharpe",
     "game": "27JAN02BKNGSW",
@@ -18251,7 +18325,7 @@
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 46
+    "rank": 47
    },
    {
     "id": 9,
@@ -18325,7 +18399,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 47
+    "rank": 48
    },
    {
     "id": 1,
@@ -18388,7 +18462,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 48
+    "rank": 49
    },
    {
     "id": 54,
@@ -18462,7 +18536,7 @@
     "player_id": "4869780",
     "ok": 0,
     "min": null,
-    "rank": 49
+    "rank": 50
    },
    {
     "id": 46,
@@ -18536,7 +18610,7 @@
     "player_id": "5174983",
     "ok": 0,
     "min": null,
-    "rank": 50
+    "rank": 51
    },
    {
     "id": 21,
@@ -18610,7 +18684,7 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 32,
@@ -18673,7 +18747,7 @@
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 33,
@@ -18747,7 +18821,7 @@
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 22,
@@ -18821,7 +18895,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 59,
@@ -18895,7 +18969,7 @@
     "player_id": "5203685",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 39,
@@ -18969,7 +19043,7 @@
     "player_id": "6583",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 49,
@@ -19043,7 +19117,7 @@
     "player_id": "4278355",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    },
    {
     "id": 13,
@@ -19117,7 +19191,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 58
+    "rank": 59
    },
    {
     "id": 25,
@@ -19180,21 +19254,21 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 59
+    "rank": 60
    }
   ],
   "modelo": {
-   "n": 219,
+   "n": 220,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 59,
+   "abertos": 60,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.59,
-   "ev_avg": 31.1,
+   "odd_avg": 11.57,
+   "ev_avg": 31.0,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -19270,12 +19344,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 59,
+     "pendentes": 60,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.29,
-     "ev_avg": 24.8,
+     "odd_avg": 11.21,
+     "ev_avg": 24.6,
      "cum": -35.02
     }
    ],
@@ -19343,17 +19417,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 59,
+     "n": 60,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 59,
+     "pendentes": 60,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.29,
-     "ev_avg": 24.8
+     "odd_avg": 11.21,
+     "ev_avg": 24.6
     }
    ],
    "curva": [
@@ -23359,6 +23433,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 7.08,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Jeremiah Fears",
+     "odd": 6.68,
+     "ev": 12.6,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.84,
      "pl": null
     }
    ],
