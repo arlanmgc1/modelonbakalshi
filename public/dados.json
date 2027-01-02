@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T15:24:29",
- "updated_label": "02 Jan 2027 · 15:24",
+ "updated": "2027-01-02T15:34:13",
+ "updated_label": "02 Jan 2027 · 15:34",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -95,12 +95,12 @@
    "ev_avg": 26.8,
    "odd_avg": 11.03,
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "period": 1,
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241"
   },
@@ -697,17 +697,17 @@
      "ticker": "KXNBASTL-27JAN02CLECHA-CLEPWATSON8-1",
      "player": "Peyton Watson",
      "need": 1,
-     "got": 2,
+     "got": 1,
      "met": true
     }
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "4576087",
@@ -973,11 +973,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "5060701",
@@ -1733,11 +1733,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "4396971",
@@ -2797,7 +2797,7 @@
      "ticker": "KXNBAREB-27JAN02CLECHA-CLEDMITCHELL45-2",
      "player": "Donovan Mitchell",
      "need": 2,
-     "got": 0,
+     "got": 1,
      "met": false
     },
     {
@@ -2807,7 +2807,7 @@
      "ticker": "KXNBAAST-27JAN02CLECHA-CLEDMITCHELL45-4",
      "player": "Donovan Mitchell",
      "need": 4,
-     "got": 0,
+     "got": 3,
      "met": false
     },
     {
@@ -2823,16 +2823,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "3908809",
    "ok": 0,
-   "min": "5",
+   "min": "9",
    "rank": 37
   },
   {
@@ -4853,11 +4853,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "4066757",
@@ -4993,11 +4993,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "4432158",
@@ -5193,11 +5193,11 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "3032979",
@@ -5707,7 +5707,7 @@
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-15",
      "player": "James Harden",
      "need": 15,
-     "got": 3,
+     "got": 5,
      "met": false
     },
     {
@@ -5743,16 +5743,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "3992",
    "ok": 0,
-   "min": "8",
+   "min": "10",
    "rank": 80
   },
   {
@@ -6587,8 +6587,8 @@
      "ticker": "KXNBAREB-27JAN02CLECHA-CHABMILLER24-4",
      "player": "Brandon Miller",
      "need": 4,
-     "got": 3,
-     "met": false
+     "got": 4,
+     "met": true
     },
     {
      "stat": "AST",
@@ -6613,16 +6613,16 @@
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "4:12",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "14",
-    "17"
+    "23",
+    "24"
    ],
    "espn_event": "401910241",
    "player_id": "4433287",
-   "ok": 1,
-   "min": "7",
+   "ok": 2,
+   "min": "9",
    "rank": 93
   },
   {
@@ -15184,12 +15184,12 @@
     "ev_avg": 29.0,
     "odd_avg": 9.34,
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "period": 1,
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241"
    },
@@ -15816,11 +15816,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "4432158",
@@ -15924,7 +15924,7 @@
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-20",
       "player": "James Harden",
       "need": 20,
-      "got": 3,
+      "got": 5,
       "met": false,
       "pm": 45
      },
@@ -15964,16 +15964,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "3992",
     "ok": 0,
-    "min": "8",
+    "min": "10",
     "rank": 8
    },
    {
@@ -16186,11 +16186,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "4576087",
@@ -16482,16 +16482,16 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "3135045",
     "ok": 0,
-    "min": "5",
+    "min": "7",
     "rank": 15
    },
    {
@@ -16971,7 +16971,7 @@
       "ticker": "KXNBAREB-27JAN02CLECHA-CLEDMITCHELL45-4",
       "player": "Donovan Mitchell",
       "need": 4,
-      "got": 0,
+      "got": 1,
       "met": false,
       "pm": 60
      },
@@ -16982,23 +16982,23 @@
       "ticker": "KXNBAAST-27JAN02CLECHA-CLEDMITCHELL45-6",
       "player": "Donovan Mitchell",
       "need": 6,
-      "got": 0,
+      "got": 3,
       "met": false,
       "pm": 45
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "3908809",
     "ok": 0,
-    "min": "5",
+    "min": "9",
     "rank": 22
    },
    {
@@ -18088,11 +18088,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "4066757",
@@ -19080,11 +19080,11 @@
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "4:12",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "14",
-     "17"
+     "23",
+     "24"
     ],
     "espn_event": "401910241",
     "player_id": "4433249",
