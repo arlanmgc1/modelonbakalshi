@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T18:04:22",
- "updated_label": "02 Jan 2027 · 18:04",
+ "updated": "2027-01-02T18:14:47",
+ "updated_label": "02 Jan 2027 · 18:14",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
@@ -15523,11 +15523,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 63,
-   "stake": 31.5,
-   "ev_avg": 25.7,
-   "odd_avg": 11.16,
-   "ev_expected": 8.1,
+   "n": 64,
+   "stake": 32.0,
+   "ev_avg": 25.5,
+   "odd_avg": 11.17,
+   "ev_expected": 8.15,
    "liquidados": 7,
    "greens": 1,
    "reds": 6,
@@ -15536,7 +15536,7 @@
    "stake_liq": 3.5,
    "roi": 117.4,
    "vivos": 0,
-   "aguardando": 56,
+   "aguardando": 57,
    "data": "2027-01-02"
   },
   "games": [
@@ -15743,9 +15743,9 @@
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 6,
-    "ev_avg": 15.8,
-    "odd_avg": 14.24,
+    "n": 7,
+    "ev_avg": 15.2,
+    "odd_avg": 13.92,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -19458,6 +19458,80 @@
     "rank": 50
    },
    {
+    "id": 64,
+    "player": "Miles Bridges",
+    "game": "27JAN02SACPHX",
+    "odd": 11.96,
+    "ev": 12.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T18:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.48,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 90,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-PHXMBRIDGES22-10",
+      "player": "Miles Bridges",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 30,
+      "ticker": "KXNBAREB-27JAN02SACPHX-PHXMBRIDGES22-8",
+      "player": "Miles Bridges",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 32
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 34,
+      "ticker": "KXNBAAST-27JAN02SACPHX-PHXMBRIDGES22-4",
+      "player": "Miles Bridges",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 39
+     },
+     {
+      "stat": "STL",
+      "line": "1+ stl",
+      "ask": 61,
+      "ticker": "KXNBASTL-27JAN02SACPHX-PHXMBRIDGES22-1",
+      "player": "Miles Bridges",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 66
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "4066383",
+    "ok": 0,
+    "min": null,
+    "rank": 51
+   },
+   {
     "id": 9,
     "player": "Jamal Murray",
     "game": "27JAN02NYKDEN",
@@ -19529,7 +19603,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 51
+    "rank": 52
    },
    {
     "id": 1,
@@ -19592,7 +19666,7 @@
     "player_id": "4433249",
     "ok": 2,
     "min": "35",
-    "rank": 52
+    "rank": 53
    },
    {
     "id": 54,
@@ -19666,7 +19740,7 @@
     "player_id": "4869780",
     "ok": 0,
     "min": null,
-    "rank": 53
+    "rank": 54
    },
    {
     "id": 46,
@@ -19740,7 +19814,7 @@
     "player_id": "5174983",
     "ok": 0,
     "min": null,
-    "rank": 54
+    "rank": 55
    },
    {
     "id": 21,
@@ -19814,7 +19888,7 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 55
+    "rank": 56
    },
    {
     "id": 32,
@@ -19877,7 +19951,7 @@
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 56
+    "rank": 57
    },
    {
     "id": 33,
@@ -19951,7 +20025,7 @@
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 57
+    "rank": 58
    },
    {
     "id": 22,
@@ -20025,7 +20099,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 58
+    "rank": 59
    },
    {
     "id": 59,
@@ -20099,7 +20173,7 @@
     "player_id": "5203685",
     "ok": 0,
     "min": null,
-    "rank": 59
+    "rank": 60
    },
    {
     "id": 39,
@@ -20173,7 +20247,7 @@
     "player_id": "6583",
     "ok": 0,
     "min": null,
-    "rank": 60
+    "rank": 61
    },
    {
     "id": 49,
@@ -20247,7 +20321,7 @@
     "player_id": "4278355",
     "ok": 0,
     "min": null,
-    "rank": 61
+    "rank": 62
    },
    {
     "id": 13,
@@ -20321,7 +20395,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 62
+    "rank": 63
    },
    {
     "id": 25,
@@ -20384,21 +20458,21 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 63
+    "rank": 64
    }
   ],
   "modelo": {
-   "n": 223,
+   "n": 224,
    "liquidados": 167,
    "greens": 12,
    "reds": 146,
    "voids": 9,
-   "abertos": 56,
+   "abertos": 57,
    "stake": 79.0,
    "lucro": -30.92,
    "roi": -39.1,
    "odd_avg": 11.55,
-   "ev_avg": 31.3,
+   "ev_avg": 31.2,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -20474,12 +20548,12 @@
      "greens": 1,
      "reds": 6,
      "voids": 0,
-     "pendentes": 56,
+     "pendentes": 57,
      "stake": 3.5,
      "lucro": 4.11,
      "roi": 117.4,
-     "odd_avg": 11.16,
-     "ev_avg": 25.7,
+     "odd_avg": 11.17,
+     "ev_avg": 25.5,
      "cum": -30.91
     }
    ],
@@ -20547,17 +20621,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 63,
+     "n": 64,
      "liquidados": 7,
      "greens": 1,
      "reds": 6,
      "voids": 0,
-     "pendentes": 56,
+     "pendentes": 57,
      "stake": 3.5,
      "lucro": 4.11,
      "roi": 117.4,
-     "odd_avg": 11.16,
-     "ev_avg": 25.7
+     "odd_avg": 11.17,
+     "ev_avg": 25.5
     }
    ],
    "curva": [
@@ -24687,6 +24761,16 @@
      "res": null,
      "unidade": 0.5,
      "pg": 4.62,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Miles Bridges",
+     "odd": 11.96,
+     "ev": 12.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.48,
      "pl": null
     }
    ],
