@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T02:02:51",
- "updated_label": "02 Jan 2027 · 02:02",
+ "updated": "2027-01-02T02:12:26",
+ "updated_label": "02 Jan 2027 · 02:12",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 17,
-  "stake": 8.5,
-  "ev_avg": 26.9,
-  "odd_avg": 11.18,
-  "ev_expected": 2.29,
+  "n": 21,
+  "stake": 10.5,
+  "ev_avg": 26.8,
+  "odd_avg": 11.19,
+  "ev_expected": 2.82,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 17,
+  "aguardando": 21,
   "data": "2027-01-02"
  },
  "games": [
@@ -91,9 +91,9 @@ window.DADOS = {
    "home_color": "0e2240",
    "tip": "",
    "date": "",
-   "n": 5,
-   "ev_avg": 28.2,
-   "odd_avg": 11.63,
+   "n": 7,
+   "ev_avg": 27.5,
+   "odd_avg": 10.41,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -103,6 +103,33 @@ window.DADOS = {
     "0"
    ],
    "espn_event": "401910242"
+  },
+  {
+   "key": "27JAN02SACPHX",
+   "slug": "",
+   "short": "SAC @ PHX",
+   "away": "Sacramento Kings",
+   "home": "Phoenix Suns",
+   "away_abbr": "SAC",
+   "home_abbr": "PHX",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+   "away_color": "5a2d81",
+   "home_color": "29127a",
+   "tip": "",
+   "date": "",
+   "n": 2,
+   "ev_avg": 27.1,
+   "odd_avg": 15.07,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249"
   }
  ],
  "picks": [
@@ -447,6 +474,146 @@ window.DADOS = {
    "rank": 5
   },
   {
+   "id": 18,
+   "player": "OG Anunoby",
+   "game": "27JAN02NYKDEN",
+   "odd": 3.68,
+   "ev": 30.3,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-02T02:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.34,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 62,
+     "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKOANUNOBY8-15",
+     "player": "OG Anunoby",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 76,
+     "ticker": "KXNBAREB-27JAN02NYKDEN-NYKOANUNOBY8-4",
+     "player": "OG Anunoby",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 66,
+     "ticker": "KXNBAAST-27JAN02NYKDEN-NYKOANUNOBY8-2",
+     "player": "OG Anunoby",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 71,
+     "ticker": "KXNBA3PT-27JAN02NYKDEN-NYKOANUNOBY8-2",
+     "player": "OG Anunoby",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910242",
+   "player_id": "3934719",
+   "ok": 0,
+   "min": null,
+   "rank": 6
+  },
+  {
+   "id": 19,
+   "player": "Dejounte Murray",
+   "game": "27JAN02SACPHX",
+   "odd": 26.19,
+   "ev": 29.9,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 12.6,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 71,
+     "ticker": "KXNBAPTS-27JAN02SACPHX-PHXDMURRAY5-10",
+     "player": "Dejounte Murray",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 21,
+     "ticker": "KXNBAREB-27JAN02SACPHX-PHXDMURRAY5-6",
+     "player": "Dejounte Murray",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-27JAN02SACPHX-PHXDMURRAY5-6",
+     "player": "Dejounte Murray",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 72,
+     "ticker": "KXNBA3PT-27JAN02SACPHX-PHXDMURRAY5-1",
+     "player": "Dejounte Murray",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249",
+   "player_id": "3907497",
+   "ok": 0,
+   "min": null,
+   "rank": 7
+  },
+  {
    "id": 8,
    "player": "Ivica Zubac",
    "game": "27JAN02MININD",
@@ -504,7 +671,7 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 6
+   "rank": 8
   },
   {
    "id": 9,
@@ -574,7 +741,7 @@ window.DADOS = {
    "player_id": "4395712",
    "ok": 0,
    "min": null,
-   "rank": 7
+   "rank": 9
   },
   {
    "id": 10,
@@ -644,7 +811,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 8
+   "rank": 10
   },
   {
    "id": 11,
@@ -714,7 +881,7 @@ window.DADOS = {
    "player_id": "4432816",
    "ok": 0,
    "min": null,
-   "rank": 9
+   "rank": 11
   },
   {
    "id": 12,
@@ -784,7 +951,7 @@ window.DADOS = {
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 10
+   "rank": 12
   },
   {
    "id": 16,
@@ -854,7 +1021,77 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 11
+   "rank": 13
+  },
+  {
+   "id": 20,
+   "player": "Miles Bridges",
+   "game": "27JAN02SACPHX",
+   "odd": 3.94,
+   "ev": 24.3,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-02T02:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.47,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 68,
+     "ticker": "KXNBAPTS-27JAN02SACPHX-PHXMBRIDGES22-15",
+     "player": "Miles Bridges",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-27JAN02SACPHX-PHXMBRIDGES22-6",
+     "player": "Miles Bridges",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 78,
+     "ticker": "KXNBAAST-27JAN02SACPHX-PHXMBRIDGES22-2",
+     "player": "Miles Bridges",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 62,
+     "ticker": "KXNBA3PT-27JAN02SACPHX-PHXMBRIDGES22-2",
+     "player": "Miles Bridges",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249",
+   "player_id": "4066383",
+   "ok": 0,
+   "min": null,
+   "rank": 14
   },
   {
    "id": 13,
@@ -914,7 +1151,7 @@ window.DADOS = {
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 15
   },
   {
    "id": 6,
@@ -984,7 +1221,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 16
   },
   {
    "id": 4,
@@ -1054,7 +1291,7 @@ window.DADOS = {
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 17
   },
   {
    "id": 5,
@@ -1124,7 +1361,77 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 18
+  },
+  {
+   "id": 21,
+   "player": "Karl-Anthony Towns",
+   "game": "27JAN02NYKDEN",
+   "odd": 11.03,
+   "ev": 21.1,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T02:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 5.01,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-27JAN02NYKDEN-NYKKTOWNS32-25",
+     "player": "Karl-Anthony Towns",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "16+ reb",
+     "ask": 31,
+     "ticker": "KXNBAREB-27JAN02NYKDEN-NYKKTOWNS32-16",
+     "player": "Karl-Anthony Towns",
+     "need": 16,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 88,
+     "ticker": "KXNBAAST-27JAN02NYKDEN-NYKKTOWNS32-2",
+     "player": "Karl-Anthony Towns",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "1+ 3pt",
+     "ask": 78,
+     "ticker": "KXNBA3PT-27JAN02NYKDEN-NYKKTOWNS32-1",
+     "player": "Karl-Anthony Towns",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910242",
+   "player_id": "3136195",
+   "ok": 0,
+   "min": null,
+   "rank": 19
   },
   {
    "id": 17,
@@ -1194,7 +1501,7 @@ window.DADOS = {
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 16
+   "rank": 20
   },
   {
    "id": 3,
@@ -1264,20 +1571,20 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 21
   }
  ],
  "nosso": {
-  "n": 347,
+  "n": 351,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 17,
+  "abertos": 21,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.17,
+  "odd_avg": 9.19,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -1370,12 +1677,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 17,
+    "pendentes": 21,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 11.18,
-    "ev_avg": 26.9,
+    "odd_avg": 11.19,
+    "ev_avg": 26.8,
     "cum": -21.02
    }
   ],
@@ -1458,17 +1765,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 17,
+    "n": 21,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 17,
+    "pendentes": 21,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 11.18,
-    "ev_avg": 26.9
+    "odd_avg": 11.19,
+    "ev_avg": 26.8
    }
   ],
   "curva": [
@@ -8735,6 +9042,46 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 7.74,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "OG Anunoby",
+    "odd": 3.68,
+    "ev": 30.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.34,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Dejounte Murray",
+    "odd": 26.19,
+    "ev": 29.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 12.6,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Miles Bridges",
+    "odd": 3.94,
+    "ev": 24.3,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.47,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Karl-Anthony Towns",
+    "odd": 11.03,
+    "ev": 21.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.01,
+    "pl": null
    }
   ]
  },
@@ -8746,11 +9093,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 10,
-   "stake": 5.0,
-   "ev_avg": 26.0,
-   "odd_avg": 10.01,
-   "ev_expected": 1.3,
+   "n": 13,
+   "stake": 6.5,
+   "ev_avg": 25.4,
+   "odd_avg": 12.03,
+   "ev_expected": 1.65,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -8759,7 +9106,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 10,
+   "aguardando": 13,
    "data": "2027-01-02"
   },
   "games": [
@@ -8804,9 +9151,9 @@ window.DADOS = {
     "home_color": "0c2340",
     "tip": "",
     "date": "",
-    "n": 1,
-    "ev_avg": 27.2,
-    "odd_avg": 12.85,
+    "n": 2,
+    "ev_avg": 27.8,
+    "odd_avg": 11.54,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -8831,9 +9178,9 @@ window.DADOS = {
     "home_color": "0e2240",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 14.8,
-    "odd_avg": 10.91,
+    "n": 3,
+    "ev_avg": 13.3,
+    "odd_avg": 13.54,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -8843,6 +9190,33 @@ window.DADOS = {
      "0"
     ],
     "espn_event": "401910242"
+   },
+   {
+    "key": "27JAN02SACPHX",
+    "slug": "",
+    "short": "SAC @ PHX",
+    "away": "Sacramento Kings",
+    "home": "Phoenix Suns",
+    "away_abbr": "SAC",
+    "home_abbr": "PHX",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "away_color": "5a2d81",
+    "home_color": "29127a",
+    "tip": "",
+    "date": "",
+    "n": 1,
+    "ev_avg": 31.5,
+    "odd_avg": 27.3,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249"
    }
   ],
   "picks": [
@@ -9069,6 +9443,80 @@ window.DADOS = {
     "rank": 3
    },
    {
+    "id": 11,
+    "player": "Dejounte Murray",
+    "game": "27JAN02SACPHX",
+    "odd": 27.3,
+    "ev": 31.5,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T02:12",
+    "resultado": null,
+    "motivo": null,
+    "pg": 13.15,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 71,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-PHXDMURRAY5-10",
+      "player": "Dejounte Murray",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 52
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 20,
+      "ticker": "KXNBAREB-27JAN02SACPHX-PHXDMURRAY5-6",
+      "player": "Dejounte Murray",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 26
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 20,
+      "ticker": "KXNBAAST-27JAN02SACPHX-PHXDMURRAY5-6",
+      "player": "Dejounte Murray",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 26
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 72,
+      "ticker": "KXNBA3PT-27JAN02SACPHX-PHXDMURRAY5-1",
+      "player": "Dejounte Murray",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 74
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "3907497",
+    "ok": 0,
+    "min": null,
+    "rank": 4
+   },
+   {
     "id": 2,
     "player": "Grayson Allen",
     "game": "27JAN02CLECHA",
@@ -9140,7 +9588,81 @@ window.DADOS = {
     "player_id": "3135045",
     "ok": 0,
     "min": null,
-    "rank": 4
+    "rank": 5
+   },
+   {
+    "id": 12,
+    "player": "Pascal Siakam",
+    "game": "27JAN02MININD",
+    "odd": 10.24,
+    "ev": 28.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T02:12",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.62,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 81,
+      "ticker": "KXNBAPTS-27JAN02MININD-INDPSIAKAM43-15",
+      "player": "Pascal Siakam",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 75
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 20,
+      "ticker": "KXNBAREB-27JAN02MININD-INDPSIAKAM43-8",
+      "player": "Pascal Siakam",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 25
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 83,
+      "ticker": "KXNBAAST-27JAN02MININD-INDPSIAKAM43-2",
+      "player": "Pascal Siakam",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 88
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 53,
+      "ticker": "KXNBA3PT-27JAN02MININD-INDPSIAKAM43-2",
+      "player": "Pascal Siakam",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 57
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910243",
+    "player_id": "3149673",
+    "ok": 0,
+    "min": null,
+    "rank": 6
    },
    {
     "id": 10,
@@ -9214,7 +9736,7 @@ window.DADOS = {
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 5
+    "rank": 7
    },
    {
     "id": 6,
@@ -9277,7 +9799,7 @@ window.DADOS = {
     "player_id": "3908809",
     "ok": 0,
     "min": null,
-    "rank": 6
+    "rank": 8
    },
    {
     "id": 8,
@@ -9351,7 +9873,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 7
+    "rank": 9
    },
    {
     "id": 7,
@@ -9425,7 +9947,7 @@ window.DADOS = {
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 8
+    "rank": 10
    },
    {
     "id": 9,
@@ -9499,7 +10021,7 @@ window.DADOS = {
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 9
+    "rank": 11
    },
    {
     "id": 1,
@@ -9562,21 +10084,95 @@ window.DADOS = {
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 10
+    "rank": 12
+   },
+   {
+    "id": 13,
+    "player": "Christian Braun",
+    "game": "27JAN02NYKDEN",
+    "odd": 18.79,
+    "ev": 10.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T02:12",
+    "resultado": null,
+    "motivo": null,
+    "pg": 8.89,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 32,
+      "ticker": "KXNBAPTS-27JAN02NYKDEN-DENCBRAUN0-15",
+      "player": "Christian Braun",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 38
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 67,
+      "ticker": "KXNBAREB-27JAN02NYKDEN-DENCBRAUN0-4",
+      "player": "Christian Braun",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 62
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 74,
+      "ticker": "KXNBAAST-27JAN02NYKDEN-DENCBRAUN0-2",
+      "player": "Christian Braun",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 65
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 20,
+      "ticker": "KXNBA3PT-27JAN02NYKDEN-DENCBRAUN0-3",
+      "player": "Christian Braun",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 22
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910242",
+    "player_id": "4431767",
+    "ok": 0,
+    "min": null,
+    "rank": 13
    }
   ],
   "modelo": {
-   "n": 170,
+   "n": 173,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 10,
+   "abertos": 13,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.6,
-   "ev_avg": 33.0,
+   "odd_avg": 11.73,
+   "ev_avg": 32.8,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -9652,12 +10248,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 10,
+     "pendentes": 13,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.01,
-     "ev_avg": 26.0,
+     "odd_avg": 12.03,
+     "ev_avg": 25.4,
      "cum": -35.02
     }
    ],
@@ -9725,17 +10321,17 @@ window.DADOS = {
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 10,
+     "n": 13,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 10,
+     "pendentes": 13,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 10.01,
-     "ev_avg": 26.0
+     "odd_avg": 12.03,
+     "ev_avg": 25.4
     }
    ],
    "curva": [
@@ -13251,6 +13847,36 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 5.92,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Dejounte Murray",
+     "odd": 27.3,
+     "ev": 31.5,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 13.15,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Pascal Siakam",
+     "odd": 10.24,
+     "ev": 28.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.62,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Christian Braun",
+     "odd": 18.79,
+     "ev": 10.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 8.89,
      "pl": null
     }
    ],
