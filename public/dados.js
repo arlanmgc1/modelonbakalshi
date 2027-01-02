@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T06:03:11",
- "updated_label": "02 Jan 2027 · 06:03",
+ "updated": "2027-01-02T06:14:20",
+ "updated_label": "02 Jan 2027 · 06:14",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 71,
-  "stake": 35.5,
-  "ev_avg": 27.1,
-  "odd_avg": 10.32,
-  "ev_expected": 9.63,
+  "n": 78,
+  "stake": 39.0,
+  "ev_avg": 27.4,
+  "odd_avg": 10.11,
+  "ev_expected": 10.7,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 71,
+  "aguardando": 78,
   "data": "2027-01-02"
  },
  "games": [
@@ -49,6 +49,33 @@ window.DADOS = {
     "0"
    ],
    "espn_event": "401910248"
+  },
+  {
+   "key": "27JAN02BOSPOR",
+   "slug": "",
+   "short": "BOS @ POR",
+   "away": "Boston Celtics",
+   "home": "Portland Trail Blazers",
+   "away_abbr": "BOS",
+   "home_abbr": "POR",
+   "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+   "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+   "away_color": "008348",
+   "home_color": "e03a3e",
+   "tip": "",
+   "date": "",
+   "n": 7,
+   "ev_avg": 30.6,
+   "odd_avg": 7.97,
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "period": 0,
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250"
   },
   {
    "key": "27JAN02CLECHA",
@@ -339,6 +366,76 @@ window.DADOS = {
    "rank": 1
   },
   {
+   "id": 72,
+   "player": "Deni Avdija",
+   "game": "27JAN02BOSPOR",
+   "odd": 14.22,
+   "ev": 41.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 6.61,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 71,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-PORDAVDIJA8-20",
+     "player": "Deni Avdija",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 30,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-PORDAVDIJA8-10",
+     "player": "Deni Avdija",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 63,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-PORDAVDIJA8-6",
+     "player": "Deni Avdija",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 32,
+     "ticker": "KXNBA3PT-27JAN02BOSPOR-PORDAVDIJA8-4",
+     "player": "Deni Avdija",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "4683021",
+   "ok": 0,
+   "min": null,
+   "rank": 2
+  },
+  {
    "id": 44,
    "player": "Luguentz Dort",
    "game": "27JAN02DALATL",
@@ -406,7 +503,7 @@ window.DADOS = {
    "player_id": "4397020",
    "ok": 0,
    "min": null,
-   "rank": 2
+   "rank": 3
   },
   {
    "id": 37,
@@ -476,7 +573,7 @@ window.DADOS = {
    "player_id": "4871145",
    "ok": 0,
    "min": null,
-   "rank": 3
+   "rank": 4
   },
   {
    "id": 7,
@@ -536,7 +633,7 @@ window.DADOS = {
    "player_id": "3032976",
    "ok": 0,
    "min": null,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": 45,
@@ -606,7 +703,7 @@ window.DADOS = {
    "player_id": "4278039",
    "ok": 0,
    "min": null,
-   "rank": 5
+   "rank": 6
   },
   {
    "id": 14,
@@ -676,7 +773,7 @@ window.DADOS = {
    "player_id": "3936299",
    "ok": 0,
    "min": null,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": 1,
@@ -746,7 +843,77 @@ window.DADOS = {
    "player_id": "5060701",
    "ok": 0,
    "min": null,
-   "rank": 7
+   "rank": 8
+  },
+  {
+   "id": 73,
+   "player": "Toumani Camara",
+   "game": "27JAN02BOSPOR",
+   "odd": 12.32,
+   "ev": 35.2,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 5.66,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-PORTCAMARA33-20",
+     "player": "Toumani Camara",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 77,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-PORTCAMARA33-4",
+     "player": "Toumani Camara",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 30,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-PORTCAMARA33-4",
+     "player": "Toumani Camara",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 78,
+     "ticker": "KXNBA3PT-27JAN02BOSPOR-PORTCAMARA33-2",
+     "player": "Toumani Camara",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "4431736",
+   "ok": 0,
+   "min": null,
+   "rank": 9
   },
   {
    "id": 23,
@@ -806,7 +973,7 @@ window.DADOS = {
    "player_id": "4395626",
    "ok": 0,
    "min": null,
-   "rank": 8
+   "rank": 10
   },
   {
    "id": 38,
@@ -876,7 +1043,7 @@ window.DADOS = {
    "player_id": "5101761",
    "ok": 0,
    "min": null,
-   "rank": 9
+   "rank": 11
   },
   {
    "id": 24,
@@ -946,7 +1113,7 @@ window.DADOS = {
    "player_id": "4066457",
    "ok": 0,
    "min": null,
-   "rank": 10
+   "rank": 12
   },
   {
    "id": 25,
@@ -1016,7 +1183,7 @@ window.DADOS = {
    "player_id": "3907498",
    "ok": 0,
    "min": null,
-   "rank": 11
+   "rank": 13
   },
   {
    "id": 57,
@@ -1086,7 +1253,7 @@ window.DADOS = {
    "player_id": "4997528",
    "ok": 0,
    "min": null,
-   "rank": 12
+   "rank": 14
   },
   {
    "id": 26,
@@ -1156,7 +1323,7 @@ window.DADOS = {
    "player_id": "2990984",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 15
   },
   {
    "id": 27,
@@ -1226,7 +1393,7 @@ window.DADOS = {
    "player_id": "3064514",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 16
   },
   {
    "id": 52,
@@ -1296,7 +1463,7 @@ window.DADOS = {
    "player_id": "4280151",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 17
   },
   {
    "id": 2,
@@ -1366,7 +1533,7 @@ window.DADOS = {
    "player_id": "4396971",
    "ok": 0,
    "min": null,
-   "rank": 16
+   "rank": 18
   },
   {
    "id": 53,
@@ -1426,7 +1593,7 @@ window.DADOS = {
    "player_id": "5041939",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 19
   },
   {
    "id": 15,
@@ -1496,7 +1663,7 @@ window.DADOS = {
    "player_id": "3062679",
    "ok": 0,
    "min": null,
-   "rank": 18
+   "rank": 20
   },
   {
    "id": 28,
@@ -1556,7 +1723,7 @@ window.DADOS = {
    "player_id": "5175737",
    "ok": 0,
    "min": null,
-   "rank": 19
+   "rank": 21
   },
   {
    "id": 29,
@@ -1626,7 +1793,7 @@ window.DADOS = {
    "player_id": "6475",
    "ok": 0,
    "min": null,
-   "rank": 20
+   "rank": 22
   },
   {
    "id": 18,
@@ -1696,7 +1863,7 @@ window.DADOS = {
    "player_id": "3934719",
    "ok": 0,
    "min": null,
-   "rank": 21
+   "rank": 23
   },
   {
    "id": 39,
@@ -1766,7 +1933,7 @@ window.DADOS = {
    "player_id": "4592691",
    "ok": 0,
    "min": null,
-   "rank": 22
+   "rank": 24
   },
   {
    "id": 19,
@@ -1836,7 +2003,7 @@ window.DADOS = {
    "player_id": "3907497",
    "ok": 0,
    "min": null,
-   "rank": 23
+   "rank": 25
   },
   {
    "id": 46,
@@ -1906,7 +2073,77 @@ window.DADOS = {
    "player_id": "4869342",
    "ok": 0,
    "min": null,
-   "rank": 24
+   "rank": 26
+  },
+  {
+   "id": 74,
+   "player": "Derrick White",
+   "game": "27JAN02BOSPOR",
+   "odd": 3.25,
+   "ev": 29.5,
+   "n": 4,
+   "fav": 4,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.13,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 70,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-BOSDWHITE9-15",
+     "player": "Derrick White",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-BOSDWHITE9-4",
+     "player": "Derrick White",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 78,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-BOSDWHITE9-4",
+     "player": "Derrick White",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 76,
+     "ticker": "KXNBA3PT-27JAN02BOSPOR-BOSDWHITE9-2",
+     "player": "Derrick White",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "3078576",
+   "ok": 0,
+   "min": null,
+   "rank": 27
   },
   {
    "id": 8,
@@ -1966,7 +2203,77 @@ window.DADOS = {
    "player_id": "4017837",
    "ok": 0,
    "min": null,
-   "rank": 25
+   "rank": 28
+  },
+  {
+   "id": 75,
+   "player": "Jrue Holiday",
+   "game": "27JAN02BOSPOR",
+   "odd": 7.41,
+   "ev": 29.1,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.2,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-PORJHOLIDAY5-20",
+     "player": "Jrue Holiday",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 65,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-PORJHOLIDAY5-4",
+     "player": "Jrue Holiday",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 72,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-PORJHOLIDAY5-4",
+     "player": "Jrue Holiday",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 67,
+     "ticker": "KXNBA3PT-27JAN02BOSPOR-PORJHOLIDAY5-2",
+     "player": "Jrue Holiday",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "3995",
+   "ok": 0,
+   "min": null,
+   "rank": 29
   },
   {
    "id": 30,
@@ -2036,7 +2343,7 @@ window.DADOS = {
    "player_id": "4278053",
    "ok": 0,
    "min": null,
-   "rank": 26
+   "rank": 30
   },
   {
    "id": 47,
@@ -2106,7 +2413,7 @@ window.DADOS = {
    "player_id": "5149077",
    "ok": 0,
    "min": null,
-   "rank": 27
+   "rank": 31
   },
   {
    "id": 48,
@@ -2176,7 +2483,7 @@ window.DADOS = {
    "player_id": "5175643",
    "ok": 0,
    "min": null,
-   "rank": 28
+   "rank": 32
   },
   {
    "id": 40,
@@ -2246,7 +2553,67 @@ window.DADOS = {
    "player_id": "3908809",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 33
+  },
+  {
+   "id": 76,
+   "player": "Donovan Clingan",
+   "game": "27JAN02BOSPOR",
+   "odd": 5.69,
+   "ev": 27.4,
+   "n": 3,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.34,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 65,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-PORDCLINGAN23-10",
+     "player": "Donovan Clingan",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 72,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-PORDCLINGAN23-10",
+     "player": "Donovan Clingan",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 31,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-PORDCLINGAN23-4",
+     "player": "Donovan Clingan",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "5105565",
+   "ok": 0,
+   "min": null,
+   "rank": 34
   },
   {
    "id": 31,
@@ -2316,7 +2683,7 @@ window.DADOS = {
    "player_id": "4711294",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 35
   },
   {
    "id": 65,
@@ -2386,7 +2753,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 36
   },
   {
    "id": 32,
@@ -2456,7 +2823,77 @@ window.DADOS = {
    "player_id": "6583",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 37
+  },
+  {
+   "id": 77,
+   "player": "Damian Lillard",
+   "game": "27JAN02BOSPOR",
+   "odd": 9.92,
+   "ev": 25.9,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.46,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 72,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-PORDLILLARD0-15",
+     "player": "Damian Lillard",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 85,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-PORDLILLARD0-2",
+     "player": "Damian Lillard",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "8+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-PORDLILLARD0-8",
+     "player": "Damian Lillard",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "3+ 3pt",
+     "ask": 60,
+     "ticker": "KXNBA3PT-27JAN02BOSPOR-PORDLILLARD0-3",
+     "player": "Damian Lillard",
+     "need": 3,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "6606",
+   "ok": 0,
+   "min": null,
+   "rank": 38
   },
   {
    "id": 49,
@@ -2526,7 +2963,7 @@ window.DADOS = {
    "player_id": "3945274",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 39
   },
   {
    "id": 9,
@@ -2596,7 +3033,67 @@ window.DADOS = {
    "player_id": "4395712",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 40
+  },
+  {
+   "id": 78,
+   "player": "Neemias Queta",
+   "game": "27JAN02BOSPOR",
+   "odd": 3.0,
+   "ev": 25.4,
+   "n": 3,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T06:10",
+   "resultado": null,
+   "motivo": null,
+   "pg": 1.0,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 70,
+     "ticker": "KXNBAPTS-27JAN02BOSPOR-BOSNQUETA88-10",
+     "player": "Neemias Queta",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "8+ reb",
+     "ask": 61,
+     "ticker": "KXNBAREB-27JAN02BOSPOR-BOSNQUETA88-8",
+     "player": "Neemias Queta",
+     "need": 8,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 69,
+     "ticker": "KXNBAAST-27JAN02BOSPOR-BOSNQUETA88-2",
+     "player": "Neemias Queta",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910250",
+   "player_id": "4397424",
+   "ok": 0,
+   "min": null,
+   "rank": 41
   },
   {
    "id": 10,
@@ -2666,7 +3163,7 @@ window.DADOS = {
    "player_id": "4397002",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 42
   },
   {
    "id": 11,
@@ -2736,7 +3233,7 @@ window.DADOS = {
    "player_id": "4432816",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 43
   },
   {
    "id": 41,
@@ -2806,7 +3303,7 @@ window.DADOS = {
    "player_id": "3975",
    "ok": 0,
    "min": null,
-   "rank": 37
+   "rank": 44
   },
   {
    "id": 12,
@@ -2876,7 +3373,7 @@ window.DADOS = {
    "player_id": "3112335",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 45
   },
   {
    "id": 16,
@@ -2946,7 +3443,7 @@ window.DADOS = {
    "player_id": "3934672",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 46
   },
   {
    "id": 42,
@@ -3016,7 +3513,7 @@ window.DADOS = {
    "player_id": "4432822",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 47
   },
   {
    "id": 60,
@@ -3076,7 +3573,7 @@ window.DADOS = {
    "player_id": "3155942",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 48
   },
   {
    "id": 20,
@@ -3146,7 +3643,7 @@ window.DADOS = {
    "player_id": "4066383",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 49
   },
   {
    "id": 33,
@@ -3206,7 +3703,7 @@ window.DADOS = {
    "player_id": "4278067",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 50
   },
   {
    "id": 13,
@@ -3266,7 +3763,7 @@ window.DADOS = {
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 51
   },
   {
    "id": 34,
@@ -3336,7 +3833,7 @@ window.DADOS = {
    "player_id": "4397688",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 52
   },
   {
    "id": 35,
@@ -3396,7 +3893,7 @@ window.DADOS = {
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 53
   },
   {
    "id": 66,
@@ -3466,7 +3963,7 @@ window.DADOS = {
    "player_id": "4433627",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 54
   },
   {
    "id": 36,
@@ -3536,7 +4033,7 @@ window.DADOS = {
    "player_id": "2595516",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 55
   },
   {
    "id": 61,
@@ -3606,7 +4103,7 @@ window.DADOS = {
    "player_id": "3064440",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 56
   },
   {
    "id": 43,
@@ -3676,7 +4173,7 @@ window.DADOS = {
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 57
   },
   {
    "id": 62,
@@ -3746,7 +4243,7 @@ window.DADOS = {
    "player_id": "5142620",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 58
   },
   {
    "id": 6,
@@ -3816,7 +4313,7 @@ window.DADOS = {
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 59
   },
   {
    "id": 54,
@@ -3886,7 +4383,7 @@ window.DADOS = {
    "player_id": "4432158",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 60
   },
   {
    "id": 50,
@@ -3946,7 +4443,7 @@ window.DADOS = {
    "player_id": "4397014",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 61
   },
   {
    "id": 51,
@@ -4016,7 +4513,7 @@ window.DADOS = {
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 62
   },
   {
    "id": 4,
@@ -4086,7 +4583,7 @@ window.DADOS = {
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 63
   },
   {
    "id": 64,
@@ -4156,7 +4653,7 @@ window.DADOS = {
    "player_id": "3138196",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 64
   },
   {
    "id": 71,
@@ -4226,7 +4723,7 @@ window.DADOS = {
    "player_id": "4997536",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 65
   },
   {
    "id": 63,
@@ -4296,7 +4793,7 @@ window.DADOS = {
    "player_id": "3136193",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 66
   },
   {
    "id": 67,
@@ -4366,7 +4863,7 @@ window.DADOS = {
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 67
   },
   {
    "id": 58,
@@ -4426,7 +4923,7 @@ window.DADOS = {
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 68
   },
   {
    "id": 5,
@@ -4496,7 +4993,7 @@ window.DADOS = {
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 69
   },
   {
    "id": 21,
@@ -4566,7 +5063,7 @@ window.DADOS = {
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 70
   },
   {
    "id": 22,
@@ -4626,7 +5123,7 @@ window.DADOS = {
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 71
   },
   {
    "id": 17,
@@ -4696,7 +5193,7 @@ window.DADOS = {
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 65
+   "rank": 72
   },
   {
    "id": 55,
@@ -4766,7 +5263,7 @@ window.DADOS = {
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 66
+   "rank": 73
   },
   {
    "id": 59,
@@ -4826,7 +5323,7 @@ window.DADOS = {
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 67
+   "rank": 74
   },
   {
    "id": 68,
@@ -4886,7 +5383,7 @@ window.DADOS = {
    "player_id": "4395628",
    "ok": 0,
    "min": null,
-   "rank": 68
+   "rank": 75
   },
   {
    "id": 69,
@@ -4956,7 +5453,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 69
+   "rank": 76
   },
   {
    "id": 3,
@@ -5026,7 +5523,7 @@ window.DADOS = {
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 70
+   "rank": 77
   },
   {
    "id": 70,
@@ -5086,21 +5583,21 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 71
+   "rank": 78
   }
  ],
  "nosso": {
-  "n": 401,
+  "n": 408,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 71,
+  "abertos": 78,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.29,
-  "ev_avg": 26.8,
+  "odd_avg": 9.27,
+  "ev_avg": 26.9,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
   "hist": [
@@ -5192,12 +5689,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 71,
+    "pendentes": 78,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.32,
-    "ev_avg": 27.1,
+    "odd_avg": 10.11,
+    "ev_avg": 27.4,
     "cum": -21.02
    }
   ],
@@ -5280,17 +5777,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 71,
+    "n": 78,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 71,
+    "pendentes": 78,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.32,
-    "ev_avg": 27.1
+    "odd_avg": 10.11,
+    "ev_avg": 27.4
    }
   ],
   "curva": [
@@ -13097,6 +13594,76 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 8.61,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Deni Avdija",
+    "odd": 14.22,
+    "ev": 41.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 6.61,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Toumani Camara",
+    "odd": 12.32,
+    "ev": 35.2,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.66,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Derrick White",
+    "odd": 3.25,
+    "ev": 29.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.13,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Jrue Holiday",
+    "odd": 7.41,
+    "ev": 29.1,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.2,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Donovan Clingan",
+    "odd": 5.69,
+    "ev": 27.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 2.34,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Damian Lillard",
+    "odd": 9.92,
+    "ev": 25.9,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.46,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Neemias Queta",
+    "odd": 3.0,
+    "ev": 25.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 1.0,
+    "pl": null
    }
   ]
  },
@@ -13108,11 +13675,11 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 39,
-   "stake": 19.5,
-   "ev_avg": 25.7,
-   "odd_avg": 11.57,
-   "ev_expected": 5.01,
+   "n": 45,
+   "stake": 22.5,
+   "ev_avg": 27.2,
+   "odd_avg": 11.54,
+   "ev_expected": 6.12,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -13121,7 +13688,7 @@ window.DADOS = {
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 39,
+   "aguardando": 45,
    "data": "2027-01-02"
   },
   "games": [
@@ -13151,6 +13718,33 @@ window.DADOS = {
      "0"
     ],
     "espn_event": "401910248"
+   },
+   {
+    "key": "27JAN02BOSPOR",
+    "slug": "",
+    "short": "BOS @ POR",
+    "away": "Boston Celtics",
+    "home": "Portland Trail Blazers",
+    "away_abbr": "BOS",
+    "home_abbr": "POR",
+    "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "away_color": "008348",
+    "home_color": "e03a3e",
+    "tip": "",
+    "date": "",
+    "n": 6,
+    "ev_avg": 37.0,
+    "odd_avg": 11.33,
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "period": 0,
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250"
    },
    {
     "key": "27JAN02CLECHA",
@@ -13445,6 +14039,80 @@ window.DADOS = {
     "rank": 1
    },
    {
+    "id": 40,
+    "player": "Damian Lillard",
+    "game": "27JAN02BOSPOR",
+    "odd": 7.53,
+    "ev": 93.8,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 3.26,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 38,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-PORDLILLARD0-20",
+      "player": "Damian Lillard",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 58
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 77,
+      "ticker": "KXNBAREB-27JAN02BOSPOR-PORDLILLARD0-2",
+      "player": "Damian Lillard",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 43,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-PORDLILLARD0-4",
+      "player": "Damian Lillard",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 58
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 76,
+      "ticker": "KXNBA3PT-27JAN02BOSPOR-PORDLILLARD0-2",
+      "player": "Damian Lillard",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250",
+    "player_id": "6606",
+    "ok": 0,
+    "min": null,
+    "rank": 2
+   },
+   {
     "id": 15,
     "player": "Egor Dëmin",
     "game": "27JAN02BKNGSW",
@@ -13516,7 +14184,7 @@ window.DADOS = {
     "player_id": "5175643",
     "ok": 0,
     "min": null,
-    "rank": 2
+    "rank": 3
    },
    {
     "id": 16,
@@ -13590,7 +14258,7 @@ window.DADOS = {
     "player_id": "3945274",
     "ok": 0,
     "min": null,
-    "rank": 3
+    "rank": 4
    },
    {
     "id": 3,
@@ -13664,7 +14332,7 @@ window.DADOS = {
     "player_id": "4432158",
     "ok": 0,
     "min": null,
-    "rank": 4
+    "rank": 5
    },
    {
     "id": 17,
@@ -13738,7 +14406,7 @@ window.DADOS = {
     "player_id": "4066457",
     "ok": 0,
     "min": null,
-    "rank": 5
+    "rank": 6
    },
    {
     "id": 4,
@@ -13812,7 +14480,81 @@ window.DADOS = {
     "player_id": "3992",
     "ok": 0,
     "min": null,
-    "rank": 6
+    "rank": 7
+   },
+   {
+    "id": 41,
+    "player": "Ja Morant",
+    "game": "27JAN02BOSPOR",
+    "odd": 10.93,
+    "ev": 37.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 4.96,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 25,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-PORJMORANT1-20",
+      "player": "Ja Morant",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 39
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 81,
+      "ticker": "KXNBAREB-27JAN02BOSPOR-PORJMORANT1-2",
+      "player": "Ja Morant",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 69
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 81,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-PORJMORANT1-4",
+      "player": "Ja Morant",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 74
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 39,
+      "ticker": "KXNBA3PT-27JAN02BOSPOR-PORJMORANT1-2",
+      "player": "Ja Morant",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 44
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250",
+    "player_id": "4279888",
+    "ok": 0,
+    "min": null,
+    "rank": 8
    },
    {
     "id": 5,
@@ -13886,7 +14628,7 @@ window.DADOS = {
     "player_id": "4576087",
     "ok": 0,
     "min": null,
-    "rank": 7
+    "rank": 9
    },
    {
     "id": 18,
@@ -13960,7 +14702,7 @@ window.DADOS = {
     "player_id": "5175737",
     "ok": 0,
     "min": null,
-    "rank": 8
+    "rank": 10
    },
    {
     "id": 11,
@@ -14034,7 +14776,7 @@ window.DADOS = {
     "player_id": "3907497",
     "ok": 0,
     "min": null,
-    "rank": 9
+    "rank": 11
    },
    {
     "id": 2,
@@ -14108,7 +14850,7 @@ window.DADOS = {
     "player_id": "3135045",
     "ok": 0,
     "min": null,
-    "rank": 10
+    "rank": 12
    },
    {
     "id": 12,
@@ -14182,7 +14924,7 @@ window.DADOS = {
     "player_id": "3149673",
     "ok": 0,
     "min": null,
-    "rank": 11
+    "rank": 13
    },
    {
     "id": 10,
@@ -14256,7 +14998,155 @@ window.DADOS = {
     "player_id": "4395712",
     "ok": 0,
     "min": null,
-    "rank": 12
+    "rank": 14
+   },
+   {
+    "id": 42,
+    "player": "Deni Avdija",
+    "game": "27JAN02BOSPOR",
+    "odd": 6.09,
+    "ev": 26.4,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.54,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 61,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-PORDAVDIJA8-20",
+      "player": "Deni Avdija",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 72
+     },
+     {
+      "stat": "REB",
+      "line": "8+ reb",
+      "ask": 48,
+      "ticker": "KXNBAREB-27JAN02BOSPOR-PORDAVDIJA8-8",
+      "player": "Deni Avdija",
+      "need": 8,
+      "got": null,
+      "met": false,
+      "pm": 49
+     },
+     {
+      "stat": "AST",
+      "line": "4+ ast",
+      "ask": 83,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-PORDAVDIJA8-4",
+      "player": "Deni Avdija",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 82
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 50,
+      "ticker": "KXNBA3PT-27JAN02BOSPOR-PORDAVDIJA8-2",
+      "player": "Deni Avdija",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 56
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250",
+    "player_id": "4683021",
+    "ok": 0,
+    "min": null,
+    "rank": 15
+   },
+   {
+    "id": 43,
+    "player": "Neemias Queta",
+    "game": "27JAN02BOSPOR",
+    "odd": 15.23,
+    "ev": 26.3,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 7.12,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "15+ pts",
+      "ask": 28,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-BOSNQUETA88-15",
+      "player": "Neemias Queta",
+      "need": 15,
+      "got": null,
+      "met": false,
+      "pm": 35
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 74,
+      "ticker": "KXNBAREB-27JAN02BOSPOR-BOSNQUETA88-6",
+      "player": "Neemias Queta",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 65
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 62,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-BOSNQUETA88-2",
+      "player": "Neemias Queta",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 60
+     },
+     {
+      "stat": "3PT",
+      "line": "1+ 3pt",
+      "ask": 31,
+      "ticker": "KXNBA3PT-27JAN02BOSPOR-BOSNQUETA88-1",
+      "player": "Neemias Queta",
+      "need": 1,
+      "got": null,
+      "met": false,
+      "pm": 38
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250",
+    "player_id": "4397424",
+    "ok": 0,
+    "min": null,
+    "rank": 16
    },
    {
     "id": 19,
@@ -14330,7 +15220,81 @@ window.DADOS = {
     "player_id": "4397014",
     "ok": 0,
     "min": null,
-    "rank": 13
+    "rank": 17
+   },
+   {
+    "id": 44,
+    "player": "Jayson Tatum",
+    "game": "27JAN02BOSPOR",
+    "odd": 21.22,
+    "ev": 23.2,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T06:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 10.11,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "35+ pts",
+      "ask": 24,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-BOSJTATUM0-35",
+      "player": "Jayson Tatum",
+      "need": 35,
+      "got": null,
+      "met": false,
+      "pm": 24
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 75,
+      "ticker": "KXNBAREB-27JAN02BOSPOR-BOSJTATUM0-6",
+      "player": "Jayson Tatum",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 66,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-BOSJTATUM0-6",
+      "player": "Jayson Tatum",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 73
+     },
+     {
+      "stat": "3PT",
+      "line": "5+ 3pt",
+      "ask": 23,
+      "ticker": "KXNBA3PT-27JAN02BOSPOR-BOSJTATUM0-5",
+      "player": "Jayson Tatum",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 27
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250",
+    "player_id": "4065648",
+    "ok": 0,
+    "min": null,
+    "rank": 18
    },
    {
     "id": 6,
@@ -14393,7 +15357,7 @@ window.DADOS = {
     "player_id": "3908809",
     "ok": 0,
     "min": null,
-    "rank": 14
+    "rank": 19
    },
    {
     "id": 36,
@@ -14456,7 +15420,7 @@ window.DADOS = {
     "player_id": "4433136",
     "ok": 0,
     "min": null,
-    "rank": 15
+    "rank": 20
    },
    {
     "id": 26,
@@ -14530,7 +15494,7 @@ window.DADOS = {
     "player_id": "2490149",
     "ok": 0,
     "min": null,
-    "rank": 16
+    "rank": 21
    },
    {
     "id": 20,
@@ -14604,7 +15568,7 @@ window.DADOS = {
     "player_id": "4278053",
     "ok": 0,
     "min": null,
-    "rank": 17
+    "rank": 22
    },
    {
     "id": 23,
@@ -14678,7 +15642,7 @@ window.DADOS = {
     "player_id": "5107173",
     "ok": 0,
     "min": null,
-    "rank": 18
+    "rank": 23
    },
    {
     "id": 37,
@@ -14752,7 +15716,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 24
    },
    {
     "id": 8,
@@ -14826,7 +15790,7 @@ window.DADOS = {
     "player_id": "3136195",
     "ok": 0,
     "min": null,
-    "rank": 20
+    "rank": 25
    },
    {
     "id": 27,
@@ -14900,7 +15864,7 @@ window.DADOS = {
     "player_id": "4397002",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 26
    },
    {
     "id": 28,
@@ -14974,7 +15938,7 @@ window.DADOS = {
     "player_id": "3064514",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 27
    },
    {
     "id": 35,
@@ -15048,7 +16012,7 @@ window.DADOS = {
     "player_id": "4066336",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 28
    },
    {
     "id": 7,
@@ -15122,7 +16086,7 @@ window.DADOS = {
     "player_id": "4066757",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 29
    },
    {
     "id": 24,
@@ -15196,7 +16160,81 @@ window.DADOS = {
     "player_id": "2990984",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 30
+   },
+   {
+    "id": 45,
+    "player": "Jrue Holiday",
+    "game": "27JAN02BOSPOR",
+    "odd": 6.99,
+    "ev": 15.2,
+    "n": 4,
+    "fav": 3,
+    "unit": 0.5,
+    "data": "2027-01-02T06:14",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.99,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "10+ pts",
+      "ask": 73,
+      "ticker": "KXNBAPTS-27JAN02BOSPOR-PORJHOLIDAY5-10",
+      "player": "Jrue Holiday",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 78
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 62,
+      "ticker": "KXNBAREB-27JAN02BOSPOR-PORJHOLIDAY5-4",
+      "player": "Jrue Holiday",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 60
+     },
+     {
+      "stat": "AST",
+      "line": "6+ ast",
+      "ask": 36,
+      "ticker": "KXNBAAST-27JAN02BOSPOR-PORJHOLIDAY5-6",
+      "player": "Jrue Holiday",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 37
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 63,
+      "ticker": "KXNBA3PT-27JAN02BOSPOR-PORJHOLIDAY5-2",
+      "player": "Jrue Holiday",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 72
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910250",
+    "player_id": "3995",
+    "ok": 0,
+    "min": null,
+    "rank": 31
    },
    {
     "id": 31,
@@ -15270,7 +16308,7 @@ window.DADOS = {
     "player_id": "5142620",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 32
    },
    {
     "id": 29,
@@ -15333,7 +16371,7 @@ window.DADOS = {
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 33
    },
    {
     "id": 30,
@@ -15396,7 +16434,7 @@ window.DADOS = {
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 34
    },
    {
     "id": 38,
@@ -15470,7 +16508,7 @@ window.DADOS = {
     "player_id": "4431671",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 35
    },
    {
     "id": 34,
@@ -15533,7 +16571,7 @@ window.DADOS = {
     "player_id": "4432194",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 36
    },
    {
     "id": 9,
@@ -15607,7 +16645,7 @@ window.DADOS = {
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 37
    },
    {
     "id": 1,
@@ -15670,7 +16708,7 @@ window.DADOS = {
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 38
    },
    {
     "id": 21,
@@ -15744,7 +16782,7 @@ window.DADOS = {
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 39
    },
    {
     "id": 32,
@@ -15807,7 +16845,7 @@ window.DADOS = {
     "player_id": "4066261",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 40
    },
    {
     "id": 33,
@@ -15881,7 +16919,7 @@ window.DADOS = {
     "player_id": "3064440",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 41
    },
    {
     "id": 22,
@@ -15955,7 +16993,7 @@ window.DADOS = {
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 42
    },
    {
     "id": 39,
@@ -16029,7 +17067,7 @@ window.DADOS = {
     "player_id": "6583",
     "ok": 0,
     "min": null,
-    "rank": 37
+    "rank": 43
    },
    {
     "id": 13,
@@ -16103,7 +17141,7 @@ window.DADOS = {
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 38
+    "rank": 44
    },
    {
     "id": 25,
@@ -16166,21 +17204,21 @@ window.DADOS = {
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 39
+    "rank": 45
    }
   ],
   "modelo": {
-   "n": 199,
+   "n": 205,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 39,
+   "abertos": 45,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.68,
-   "ev_avg": 31.9,
+   "odd_avg": 11.67,
+   "ev_avg": 32.1,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -16256,12 +17294,12 @@ window.DADOS = {
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 39,
+     "pendentes": 45,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.57,
-     "ev_avg": 25.7,
+     "odd_avg": 11.54,
+     "ev_avg": 27.2,
      "cum": -35.02
     }
    ],
@@ -16329,17 +17367,17 @@ window.DADOS = {
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 39,
+     "n": 45,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 39,
+     "pendentes": 45,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 11.57,
-     "ev_avg": 25.7
+     "odd_avg": 11.54,
+     "ev_avg": 27.2
     }
    ],
    "curva": [
@@ -20145,6 +21183,66 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 4.77,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Damian Lillard",
+     "odd": 7.53,
+     "ev": 93.8,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 3.26,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Ja Morant",
+     "odd": 10.93,
+     "ev": 37.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 4.96,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Deni Avdija",
+     "odd": 6.09,
+     "ev": 26.4,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.54,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Neemias Queta",
+     "odd": 15.23,
+     "ev": 26.3,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 7.12,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Jayson Tatum",
+     "odd": 21.22,
+     "ev": 23.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 10.11,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Jrue Holiday",
+     "odd": 6.99,
+     "ev": 15.2,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.99,
      "pl": null
     }
    ],
