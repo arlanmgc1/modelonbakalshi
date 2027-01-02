@@ -1,25 +1,25 @@
 window.DADOS = {
- "updated": "2027-01-01T21:21:30",
- "updated_label": "01 Jan 2027 · 21:21",
+ "updated": "2027-01-01T21:31:37",
+ "updated_label": "01 Jan 2027 · 21:31",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 64,
-  "stake": 32.0,
-  "ev_avg": 26.9,
-  "odd_avg": 8.62,
-  "ev_expected": 8.62,
-  "liquidados": 0,
-  "greens": 0,
-  "reds": 0,
+  "n": 65,
+  "stake": 32.5,
+  "ev_avg": 27.1,
+  "odd_avg": 8.63,
+  "ev_expected": 8.79,
+  "liquidados": 8,
+  "greens": 3,
+  "reds": 5,
   "voids": 1,
-  "lucro": 0,
-  "stake_liq": 0,
-  "roi": null,
-  "vivos": 8,
-  "aguardando": 55,
+  "lucro": 2.19,
+  "stake_liq": 4.0,
+  "roi": 54.8,
+  "vivos": 0,
+  "aguardando": 56,
   "data": "2027-01-01"
  },
  "games": [
@@ -145,8 +145,8 @@ window.DADOS = {
    "home_color": "00471b",
    "tip": "",
    "date": "",
-   "n": 10,
-   "ev_avg": 26.2,
+   "n": 11,
+   "ev_avg": 26.9,
    "odd_avg": 9.74,
    "state": "pre",
    "desc": "Scheduled",
@@ -175,9 +175,9 @@ window.DADOS = {
    "n": 9,
    "ev_avg": 28.6,
    "odd_avg": 8.87,
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "period": 4,
    "score": [
     "120",
@@ -197,10 +197,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T06:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 5.92,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -243,10 +243,10 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -817,10 +817,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2027-01-01T06:10",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 4.81,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -849,7 +849,7 @@ window.DADOS = {
      "ticker": "KXNBAAST-27JAN01SASWAS-WASTYOUNG3-12",
      "player": "Trae Young",
      "need": 12,
-     "got": 7,
+     "got": 8,
      "met": false
     },
     {
@@ -863,10 +863,10 @@ window.DADOS = {
      "met": false
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -934,9 +934,9 @@ window.DADOS = {
     }
    ],
    "sit": "VOID",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -1018,6 +1018,76 @@ window.DADOS = {
    "rank": 12
   },
   {
+   "id": 65,
+   "player": "Anfernee Simons",
+   "game": "27JAN01PHIMIL",
+   "odd": 9.69,
+   "ev": 33.7,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-01T21:30",
+   "resultado": null,
+   "motivo": null,
+   "pg": 4.35,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 30,
+     "ticker": "KXNBAPTS-27JAN01PHIMIL-PHIASIMONS5-15",
+     "player": "Anfernee Simons",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-27JAN01PHIMIL-PHIASIMONS5-2",
+     "player": "Anfernee Simons",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 52,
+     "ticker": "KXNBAAST-27JAN01PHIMIL-PHIASIMONS5-2",
+     "player": "Anfernee Simons",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 71,
+     "ticker": "KXNBA3PT-27JAN01PHIMIL-PHIASIMONS5-2",
+     "player": "Anfernee Simons",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910238",
+   "player_id": "4351851",
+   "ok": 0,
+   "min": null,
+   "rank": 13
+  },
+  {
    "id": 3,
    "player": "Naji Marshall",
    "game": "27JAN01DALHOU",
@@ -1085,7 +1155,7 @@ window.DADOS = {
    "player_id": "4278594",
    "ok": 0,
    "min": null,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 58,
@@ -1155,7 +1225,7 @@ window.DADOS = {
    "player_id": "4065778",
    "ok": 0,
    "min": null,
-   "rank": 14
+   "rank": 15
   },
   {
    "id": 63,
@@ -1225,7 +1295,7 @@ window.DADOS = {
    "player_id": "4395724",
    "ok": 0,
    "min": null,
-   "rank": 15
+   "rank": 16
   },
   {
    "id": 47,
@@ -1237,10 +1307,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2027-01-01T10:40",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 1.35,
-   "pl": null,
+   "pl": 1.35,
    "legs": [
     {
      "stat": "PTS",
@@ -1283,10 +1353,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -1295,7 +1365,7 @@ window.DADOS = {
    "player_id": "4845374",
    "ok": 4,
    "min": "23",
-   "rank": 16
+   "rank": 17
   },
   {
    "id": 28,
@@ -1365,7 +1435,7 @@ window.DADOS = {
    "player_id": "4396907",
    "ok": 0,
    "min": null,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": 64,
@@ -1435,7 +1505,7 @@ window.DADOS = {
    "player_id": "4432241",
    "ok": 0,
    "min": null,
-   "rank": 18
+   "rank": 19
   },
   {
    "id": 14,
@@ -1505,7 +1575,7 @@ window.DADOS = {
    "player_id": "4066336",
    "ok": 0,
    "min": null,
-   "rank": 19
+   "rank": 20
   },
   {
    "id": 49,
@@ -1575,7 +1645,7 @@ window.DADOS = {
    "player_id": "4397475",
    "ok": 0,
    "min": null,
-   "rank": 20
+   "rank": 21
   },
   {
    "id": 8,
@@ -1645,7 +1715,7 @@ window.DADOS = {
    "player_id": "4065648",
    "ok": 0,
    "min": null,
-   "rank": 21
+   "rank": 22
   },
   {
    "id": 42,
@@ -1715,7 +1785,7 @@ window.DADOS = {
    "player_id": "5093267",
    "ok": 0,
    "min": null,
-   "rank": 22
+   "rank": 23
   },
   {
    "id": 29,
@@ -1785,7 +1855,7 @@ window.DADOS = {
    "player_id": "4684742",
    "ok": 0,
    "min": null,
-   "rank": 23
+   "rank": 24
   },
   {
    "id": 9,
@@ -1855,7 +1925,7 @@ window.DADOS = {
    "player_id": "3078576",
    "ok": 0,
    "min": null,
-   "rank": 24
+   "rank": 25
   },
   {
    "id": 60,
@@ -1925,7 +1995,7 @@ window.DADOS = {
    "player_id": "4711272",
    "ok": 0,
    "min": null,
-   "rank": 25
+   "rank": 26
   },
   {
    "id": 56,
@@ -1937,10 +2007,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2027-01-01T17:40",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 1.3,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -1983,10 +2053,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -1995,7 +2065,7 @@ window.DADOS = {
    "player_id": "4395630",
    "ok": 2,
    "min": "28",
-   "rank": 26
+   "rank": 27
   },
   {
    "id": 30,
@@ -2065,7 +2135,7 @@ window.DADOS = {
    "player_id": "4395725",
    "ok": 0,
    "min": null,
-   "rank": 27
+   "rank": 28
   },
   {
    "id": 31,
@@ -2135,7 +2205,7 @@ window.DADOS = {
    "player_id": "3157465",
    "ok": 0,
    "min": null,
-   "rank": 28
+   "rank": 29
   },
   {
    "id": 18,
@@ -2205,7 +2275,7 @@ window.DADOS = {
    "player_id": "4432639",
    "ok": 0,
    "min": null,
-   "rank": 29
+   "rank": 30
   },
   {
    "id": 4,
@@ -2265,7 +2335,7 @@ window.DADOS = {
    "player_id": "4873153",
    "ok": 0,
    "min": null,
-   "rank": 30
+   "rank": 31
   },
   {
    "id": 5,
@@ -2335,7 +2405,7 @@ window.DADOS = {
    "player_id": "3202",
    "ok": 0,
    "min": null,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 45,
@@ -2405,7 +2475,7 @@ window.DADOS = {
    "player_id": "4871144",
    "ok": 0,
    "min": null,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 36,
@@ -2475,7 +2545,7 @@ window.DADOS = {
    "player_id": "3064290",
    "ok": 0,
    "min": null,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 21,
@@ -2545,7 +2615,7 @@ window.DADOS = {
    "player_id": "4432165",
    "ok": 0,
    "min": null,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 57,
@@ -2615,7 +2685,7 @@ window.DADOS = {
    "player_id": "5082206",
    "ok": 0,
    "min": null,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 16,
@@ -2685,7 +2755,7 @@ window.DADOS = {
    "player_id": "4432174",
    "ok": 0,
    "min": null,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 53,
@@ -2697,10 +2767,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T15:50",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 6.32,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -2743,10 +2813,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -2755,7 +2825,7 @@ window.DADOS = {
    "player_id": "6440",
    "ok": 3,
    "min": "18",
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 32,
@@ -2825,7 +2895,7 @@ window.DADOS = {
    "player_id": "1966",
    "ok": 0,
    "min": null,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 48,
@@ -2895,7 +2965,7 @@ window.DADOS = {
    "player_id": "4277847",
    "ok": 0,
    "min": null,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 51,
@@ -2965,7 +3035,7 @@ window.DADOS = {
    "player_id": "3917376",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 37,
@@ -3035,7 +3105,7 @@ window.DADOS = {
    "player_id": "3059318",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 10,
@@ -3105,7 +3175,7 @@ window.DADOS = {
    "player_id": "4277961",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 38,
@@ -3175,7 +3245,7 @@ window.DADOS = {
    "player_id": "5107199",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 43,
@@ -3245,7 +3315,7 @@ window.DADOS = {
    "player_id": "4702352",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 11,
@@ -3315,7 +3385,7 @@ window.DADOS = {
    "player_id": "4251",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 39,
@@ -3327,10 +3397,10 @@ window.DADOS = {
    "fav": 4,
    "unit": 0.5,
    "data": "2027-01-01T06:20",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 1.03,
-   "pl": null,
+   "pl": 1.03,
    "legs": [
     {
      "stat": "PTS",
@@ -3373,10 +3443,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -3385,7 +3455,7 @@ window.DADOS = {
    "player_id": "5142718",
    "ok": 4,
    "min": "36",
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 12,
@@ -3455,7 +3525,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 19,
@@ -3525,7 +3595,7 @@ window.DADOS = {
    "player_id": "4066354",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 22,
@@ -3595,7 +3665,7 @@ window.DADOS = {
    "player_id": "3133602",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 33,
@@ -3665,7 +3735,7 @@ window.DADOS = {
    "player_id": "3913176",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 46,
@@ -3735,7 +3805,7 @@ window.DADOS = {
    "player_id": "4397140",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 59,
@@ -3747,10 +3817,10 @@ window.DADOS = {
    "fav": 2,
    "unit": 0.5,
    "data": "2027-01-01T18:50",
-   "resultado": null,
+   "resultado": "red",
    "motivo": null,
    "pg": 6.14,
-   "pl": null,
+   "pl": -0.5,
    "legs": [
     {
      "stat": "PTS",
@@ -3793,10 +3863,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "VIVO",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "RED",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -3805,7 +3875,7 @@ window.DADOS = {
    "player_id": "5160992",
    "ok": 1,
    "min": "26",
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 40,
@@ -3875,7 +3945,7 @@ window.DADOS = {
    "player_id": "4395625",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 17,
@@ -3935,7 +4005,7 @@ window.DADOS = {
    "player_id": "4397424",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 61,
@@ -4005,7 +4075,7 @@ window.DADOS = {
    "player_id": "4432582",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 41,
@@ -4017,10 +4087,10 @@ window.DADOS = {
    "fav": 3,
    "unit": 0.5,
    "data": "2027-01-01T06:20",
-   "resultado": null,
+   "resultado": "green",
    "motivo": null,
    "pg": 2.31,
-   "pl": null,
+   "pl": 2.31,
    "legs": [
     {
      "stat": "PTS",
@@ -4063,10 +4133,10 @@ window.DADOS = {
      "met": true
     }
    ],
-   "sit": "GREEN!",
-   "state": "in",
-   "desc": "End of Period",
-   "clock": "0.1",
+   "sit": "GREEN",
+   "state": "post",
+   "desc": "Final",
+   "clock": "0.0",
    "score": [
     "120",
     "101"
@@ -4075,7 +4145,7 @@ window.DADOS = {
    "player_id": "5037871",
    "ok": 4,
    "min": "32",
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 54,
@@ -4145,7 +4215,7 @@ window.DADOS = {
    "player_id": "4683689",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 23,
@@ -4215,7 +4285,7 @@ window.DADOS = {
    "player_id": "6478",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 50,
@@ -4285,7 +4355,7 @@ window.DADOS = {
    "player_id": "4066372",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 15,
@@ -4345,7 +4415,7 @@ window.DADOS = {
    "player_id": "5211175",
    "ok": 0,
    "min": null,
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 34,
@@ -4415,7 +4485,7 @@ window.DADOS = {
    "player_id": "5124612",
    "ok": 0,
    "min": null,
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 52,
@@ -4485,7 +4555,7 @@ window.DADOS = {
    "player_id": "4684272",
    "ok": 0,
    "min": null,
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 44,
@@ -4555,7 +4625,7 @@ window.DADOS = {
    "player_id": "4431678",
    "ok": 0,
    "min": null,
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 6,
@@ -4625,19 +4695,19 @@ window.DADOS = {
    "player_id": "4593125",
    "ok": 0,
    "min": null,
-   "rank": 64
+   "rank": 65
   }
  ],
  "nosso": {
-  "n": 329,
-  "liquidados": 266,
-  "greens": 38,
-  "reds": 217,
+  "n": 330,
+  "liquidados": 274,
+  "greens": 41,
+  "reds": 222,
   "voids": 11,
-  "abertos": 63,
-  "stake": 126.9,
-  "lucro": -14.37,
-  "roi": -11.3,
+  "abertos": 56,
+  "stake": 130.9,
+  "lucro": -12.18,
+  "roi": -9.3,
   "odd_avg": 9.07,
   "ev_avg": 26.7,
   "desde": "2026-12-28",
@@ -4711,17 +4781,17 @@ window.DADOS = {
     "date": "2027-01-01",
     "datebr": "01/01",
     "n": 5,
-    "liquidados": 0,
-    "greens": 0,
-    "reds": 0,
+    "liquidados": 8,
+    "greens": 3,
+    "reds": 5,
     "voids": 1,
-    "pendentes": 63,
-    "stake": 0,
-    "lucro": 0,
-    "roi": null,
-    "odd_avg": 8.62,
-    "ev_avg": 26.9,
-    "cum": -14.37
+    "pendentes": 56,
+    "stake": 4.0,
+    "lucro": 2.19,
+    "roi": 54.8,
+    "odd_avg": 8.63,
+    "ev_avg": 27.1,
+    "cum": -12.18
    }
   ],
   "calendario": [
@@ -4788,17 +4858,17 @@ window.DADOS = {
    {
     "date": "2027-01-01",
     "datebr": "01/01",
-    "n": 64,
-    "liquidados": 0,
-    "greens": 0,
-    "reds": 0,
+    "n": 65,
+    "liquidados": 8,
+    "greens": 3,
+    "reds": 5,
     "voids": 1,
-    "pendentes": 63,
-    "stake": 0,
-    "lucro": 0,
-    "roi": null,
-    "odd_avg": 8.62,
-    "ev_avg": 26.9
+    "pendentes": 56,
+    "stake": 4.0,
+    "lucro": 2.19,
+    "roi": 54.8,
+    "odd_avg": 8.63,
+    "ev_avg": 27.1
    }
   ],
   "curva": [
@@ -7861,6 +7931,102 @@ window.DADOS = {
     "cum": -14.37,
     "u": 0.47,
     "ev": 21.7
+   },
+   {
+    "n": 256,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Victor Wembanyama",
+    "odd": 12.85,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -14.87,
+    "u": 0.5,
+    "ev": 41.0
+   },
+   {
+    "n": 257,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Trae Young",
+    "odd": 10.61,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -15.37,
+    "u": 0.5,
+    "ev": 34.7
+   },
+   {
+    "n": 258,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "AJ Dybantsa",
+    "odd": 3.07,
+    "res": "green",
+    "pnl": 1.03,
+    "cum": -14.34,
+    "u": 0.5,
+    "ev": 22.1
+   },
+   {
+    "n": 259,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Dylan Harper",
+    "odd": 5.62,
+    "res": "green",
+    "pnl": 2.31,
+    "cum": -12.03,
+    "u": 0.5,
+    "ev": 20.9
+   },
+   {
+    "n": 260,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Bub Carrington",
+    "odd": 3.7,
+    "res": "green",
+    "pnl": 1.35,
+    "cum": -10.68,
+    "u": 0.5,
+    "ev": 31.0
+   },
+   {
+    "n": 261,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Tobias Harris",
+    "odd": 13.65,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -11.18,
+    "u": 0.5,
+    "ev": 23.9
+   },
+   {
+    "n": 262,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Devin Vassell",
+    "odd": 3.6,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -11.68,
+    "u": 0.5,
+    "ev": 27.5
+   },
+   {
+    "n": 263,
+    "date": "2027-01-01",
+    "datebr": "01/01",
+    "player": "Alex Sarr",
+    "odd": 13.29,
+    "res": "red",
+    "pnl": -0.5,
+    "cum": -12.18,
+    "u": 0.5,
+    "ev": 21.9
    }
   ],
   "picks": [
@@ -10749,10 +10915,10 @@ window.DADOS = {
     "player": "Victor Wembanyama",
     "odd": 12.85,
     "ev": 41.0,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 5.92,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -10779,10 +10945,10 @@ window.DADOS = {
     "player": "Trae Young",
     "odd": 10.61,
     "ev": 34.7,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 4.81,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -10899,10 +11065,10 @@ window.DADOS = {
     "player": "AJ Dybantsa",
     "odd": 3.07,
     "ev": 22.1,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.03,
-    "pl": null
+    "pl": 1.03
    },
    {
     "data": "2027-01-01",
@@ -10919,10 +11085,10 @@ window.DADOS = {
     "player": "Dylan Harper",
     "odd": 5.62,
     "ev": 20.9,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 2.31,
-    "pl": null
+    "pl": 2.31
    },
    {
     "data": "2027-01-01",
@@ -10979,10 +11145,10 @@ window.DADOS = {
     "player": "Bub Carrington",
     "odd": 3.7,
     "ev": 31.0,
-    "res": null,
+    "res": "green",
     "unidade": 0.5,
     "pg": 1.35,
-    "pl": null
+    "pl": 1.35
    },
    {
     "data": "2027-01-01",
@@ -11039,10 +11205,10 @@ window.DADOS = {
     "player": "Tobias Harris",
     "odd": 13.65,
     "ev": 23.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 6.32,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11069,10 +11235,10 @@ window.DADOS = {
     "player": "Devin Vassell",
     "odd": 3.6,
     "ev": 27.5,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 1.3,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11099,10 +11265,10 @@ window.DADOS = {
     "player": "Alex Sarr",
     "odd": 13.29,
     "ev": 21.9,
-    "res": null,
+    "res": "red",
     "unidade": 0.5,
     "pg": 6.14,
-    "pl": null
+    "pl": -0.5
    },
    {
     "data": "2027-01-01",
@@ -11153,6 +11319,16 @@ window.DADOS = {
     "unidade": 0.5,
     "pg": 6.06,
     "pl": null
+   },
+   {
+    "data": "2027-01-01",
+    "player": "Anfernee Simons",
+    "odd": 9.69,
+    "ev": 33.7,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 4.35,
+    "pl": null
    }
   ]
  },
@@ -11164,20 +11340,20 @@ window.DADOS = {
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 36,
-   "stake": 18.0,
-   "ev_avg": 28.9,
-   "odd_avg": 11.72,
-   "ev_expected": 5.21,
-   "liquidados": 0,
+   "n": 37,
+   "stake": 18.5,
+   "ev_avg": 29.5,
+   "odd_avg": 11.7,
+   "ev_expected": 5.45,
+   "liquidados": 4,
    "greens": 0,
-   "reds": 0,
+   "reds": 4,
    "voids": 1,
-   "lucro": 0,
-   "stake_liq": 0,
-   "roi": null,
-   "vivos": 4,
-   "aguardando": 31,
+   "lucro": -2.0,
+   "stake_liq": 2.0,
+   "roi": -100.0,
+   "vivos": 0,
+   "aguardando": 32,
    "data": "2027-01-01"
   },
   "games": [
@@ -11222,9 +11398,9 @@ window.DADOS = {
     "home_color": "ce0e2d",
     "tip": "",
     "date": "",
-    "n": 5,
-    "ev_avg": 29.9,
-    "odd_avg": 9.74,
+    "n": 6,
+    "ev_avg": 33.1,
+    "odd_avg": 9.96,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -11333,9 +11509,9 @@ window.DADOS = {
     "n": 5,
     "ev_avg": 29.2,
     "odd_avg": 11.87,
-    "state": "in",
-    "desc": "End of Period",
-    "clock": "0.1",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "period": 4,
     "score": [
      "120",
@@ -11577,10 +11753,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T06:10",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 6.73,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -11611,7 +11787,7 @@ window.DADOS = {
       "ticker": "KXNBAAST-27JAN01SASWAS-WASTYOUNG3-10",
       "player": "Trae Young",
       "need": 10,
-      "got": 7,
+      "got": 8,
       "met": false,
       "pm": 45
      },
@@ -11627,10 +11803,10 @@ window.DADOS = {
       "pm": 26
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "End of Period",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "120",
      "101"
@@ -11716,6 +11892,80 @@ window.DADOS = {
     "rank": 5
    },
    {
+    "id": 37,
+    "player": "Tari Eason",
+    "game": "27JAN01DALHOU",
+    "odd": 11.07,
+    "ev": 48.7,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-01T21:31",
+    "resultado": null,
+    "motivo": null,
+    "pg": 5.04,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "5+ pts",
+      "ask": 83,
+      "ticker": "KXNBAPTS-27JAN01DALHOU-HOUTEASON17-5",
+      "player": "Tari Eason",
+      "need": 5,
+      "got": null,
+      "met": false,
+      "pm": 87
+     },
+     {
+      "stat": "REB",
+      "line": "4+ reb",
+      "ask": 74,
+      "ticker": "KXNBAREB-27JAN01DALHOU-HOUTEASON17-4",
+      "player": "Tari Eason",
+      "need": 4,
+      "got": null,
+      "met": false,
+      "pm": 76
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 49,
+      "ticker": "KXNBAAST-27JAN01DALHOU-HOUTEASON17-2",
+      "player": "Tari Eason",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 53
+     },
+     {
+      "stat": "BLK",
+      "line": "2+ blk",
+      "ask": 21,
+      "ticker": "KXNBABLK-27JAN01DALHOU-HOUTEASON17-2",
+      "player": "Tari Eason",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 29
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910239",
+    "player_id": "4433192",
+    "ok": 0,
+    "min": null,
+    "rank": 6
+   },
+   {
     "id": 18,
     "player": "Duncan Robinson",
     "game": "27JAN01ORLDET",
@@ -11787,7 +12037,7 @@ window.DADOS = {
     "player_id": "3157465",
     "ok": 0,
     "min": null,
-    "rank": 6
+    "rank": 7
    },
    {
     "id": 11,
@@ -11861,7 +12111,7 @@ window.DADOS = {
     "player_id": "4066320",
     "ok": 0,
     "min": null,
-    "rank": 7
+    "rank": 8
    },
    {
     "id": 19,
@@ -11935,7 +12185,7 @@ window.DADOS = {
     "player_id": "4702382",
     "ok": 0,
     "min": null,
-    "rank": 8
+    "rank": 9
    },
    {
     "id": 20,
@@ -12009,7 +12259,7 @@ window.DADOS = {
     "player_id": "5124612",
     "ok": 0,
     "min": null,
-    "rank": 9
+    "rank": 10
    },
    {
     "id": 21,
@@ -12083,7 +12333,7 @@ window.DADOS = {
     "player_id": "4684742",
     "ok": 0,
     "min": null,
-    "rank": 10
+    "rank": 11
    },
    {
     "id": 22,
@@ -12146,7 +12396,7 @@ window.DADOS = {
     "player_id": "3913176",
     "ok": 0,
     "min": null,
-    "rank": 11
+    "rank": 12
    },
    {
     "id": 9,
@@ -12220,7 +12470,7 @@ window.DADOS = {
     "player_id": "4277847",
     "ok": 0,
     "min": null,
-    "rank": 12
+    "rank": 13
    },
    {
     "id": 28,
@@ -12232,10 +12482,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T06:30",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 7.04,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12282,10 +12532,10 @@ window.DADOS = {
       "pm": 26
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "End of Period",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "120",
      "101"
@@ -12294,7 +12544,7 @@ window.DADOS = {
     "player_id": "4395630",
     "ok": 1,
     "min": "28",
-    "rank": 13
+    "rank": 14
    },
    {
     "id": 31,
@@ -12368,7 +12618,7 @@ window.DADOS = {
     "player_id": "4278562",
     "ok": 0,
     "min": null,
-    "rank": 14
+    "rank": 15
    },
    {
     "id": 2,
@@ -12431,7 +12681,7 @@ window.DADOS = {
     "player_id": "4871144",
     "ok": 0,
     "min": null,
-    "rank": 15
+    "rank": 16
    },
    {
     "id": 10,
@@ -12505,7 +12755,7 @@ window.DADOS = {
     "player_id": "4712849",
     "ok": 0,
     "min": null,
-    "rank": 16
+    "rank": 17
    },
    {
     "id": 23,
@@ -12517,10 +12767,10 @@ window.DADOS = {
     "fav": 2,
     "unit": 0.5,
     "data": "2027-01-01T06:10",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 5.92,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12567,10 +12817,10 @@ window.DADOS = {
       "pm": 37
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "End of Period",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "120",
      "101"
@@ -12579,7 +12829,7 @@ window.DADOS = {
     "player_id": "5104157",
     "ok": 1,
     "min": "28",
-    "rank": 17
+    "rank": 18
    },
    {
     "id": 34,
@@ -12653,7 +12903,7 @@ window.DADOS = {
     "player_id": "4065778",
     "ok": 0,
     "min": null,
-    "rank": 18
+    "rank": 19
    },
    {
     "id": 24,
@@ -12716,7 +12966,7 @@ window.DADOS = {
     "player_id": "4431678",
     "ok": 0,
     "min": null,
-    "rank": 19
+    "rank": 20
    },
    {
     "id": 33,
@@ -12728,10 +12978,10 @@ window.DADOS = {
     "fav": 3,
     "unit": 0.5,
     "data": "2027-01-01T18:41",
-    "resultado": null,
+    "resultado": "red",
     "motivo": null,
     "pg": 4.81,
-    "pl": null,
+    "pl": -0.5,
     "legs": [
      {
       "stat": "PTS",
@@ -12778,10 +13028,10 @@ window.DADOS = {
       "pm": 75
      }
     ],
-    "sit": "VIVO",
-    "state": "in",
-    "desc": "End of Period",
-    "clock": "0.1",
+    "sit": "RED",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "120",
      "101"
@@ -12790,7 +13040,7 @@ window.DADOS = {
     "player_id": "6440",
     "ok": 3,
     "min": "18",
-    "rank": 20
+    "rank": 21
    },
    {
     "id": 3,
@@ -12864,7 +13114,7 @@ window.DADOS = {
     "player_id": "4432639",
     "ok": 0,
     "min": null,
-    "rank": 21
+    "rank": 22
    },
    {
     "id": 25,
@@ -12938,7 +13188,7 @@ window.DADOS = {
     "player_id": "3448",
     "ok": 0,
     "min": null,
-    "rank": 22
+    "rank": 23
    },
    {
     "id": 12,
@@ -13012,7 +13262,7 @@ window.DADOS = {
     "player_id": "4432165",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 7,
@@ -13086,7 +13336,7 @@ window.DADOS = {
     "player_id": "4397424",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 26,
@@ -13160,7 +13410,7 @@ window.DADOS = {
     "player_id": "4396907",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 13,
@@ -13223,7 +13473,7 @@ window.DADOS = {
     "player_id": "4397140",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 35,
@@ -13297,7 +13547,7 @@ window.DADOS = {
     "player_id": "4395724",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
    },
    {
     "id": 4,
@@ -13371,7 +13621,7 @@ window.DADOS = {
     "player_id": "4065648",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 29
    },
    {
     "id": 29,
@@ -13445,7 +13695,7 @@ window.DADOS = {
     "player_id": "3059318",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 30
    },
    {
     "id": 32,
@@ -13519,7 +13769,7 @@ window.DADOS = {
     "player_id": "4432174",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 31
    },
    {
     "id": 36,
@@ -13582,7 +13832,7 @@ window.DADOS = {
     "player_id": "5214640",
     "ok": 0,
     "min": null,
-    "rank": 31
+    "rank": 32
    },
    {
     "id": 5,
@@ -13656,7 +13906,7 @@ window.DADOS = {
     "player_id": "4433627",
     "ok": 0,
     "min": null,
-    "rank": 32
+    "rank": 33
    },
    {
     "id": 8,
@@ -13719,7 +13969,7 @@ window.DADOS = {
     "player_id": "3202",
     "ok": 0,
     "min": null,
-    "rank": 33
+    "rank": 34
    },
    {
     "id": 27,
@@ -13782,9 +14032,9 @@ window.DADOS = {
      }
     ],
     "sit": "VOID",
-    "state": "in",
-    "desc": "End of Period",
-    "clock": "0.1",
+    "state": "post",
+    "desc": "Final",
+    "clock": "0.0",
     "score": [
      "120",
      "101"
@@ -13793,7 +14043,7 @@ window.DADOS = {
     "player_id": "4845367",
     "ok": 0,
     "min": null,
-    "rank": 34
+    "rank": 35
    },
    {
     "id": 30,
@@ -13867,7 +14117,7 @@ window.DADOS = {
     "player_id": "4684740",
     "ok": 0,
     "min": null,
-    "rank": 35
+    "rank": 36
    },
    {
     "id": 6,
@@ -13941,20 +14191,20 @@ window.DADOS = {
     "player_id": "4277961",
     "ok": 0,
     "min": null,
-    "rank": 36
+    "rank": 37
    }
   ],
   "modelo": {
-   "n": 159,
-   "liquidados": 124,
+   "n": 160,
+   "liquidados": 128,
    "greens": 8,
-   "reds": 110,
+   "reds": 114,
    "voids": 6,
-   "abertos": 35,
-   "stake": 59.0,
-   "lucro": -33.42,
-   "roi": -56.6,
-   "odd_avg": 11.71,
+   "abertos": 32,
+   "stake": 61.0,
+   "lucro": -35.42,
+   "roi": -58.1,
+   "odd_avg": 11.7,
    "ev_avg": 33.4,
    "desde": "2026-12-29",
    "ate": "2027-01-01",
@@ -14011,17 +14261,17 @@ window.DADOS = {
      "date": "2027-01-01",
      "datebr": "01/01",
      "n": 4,
-     "liquidados": 0,
+     "liquidados": 4,
      "greens": 0,
-     "reds": 0,
+     "reds": 4,
      "voids": 1,
-     "pendentes": 35,
-     "stake": 0,
-     "lucro": 0,
-     "roi": null,
-     "odd_avg": 11.72,
-     "ev_avg": 28.9,
-     "cum": -33.41
+     "pendentes": 32,
+     "stake": 2.0,
+     "lucro": -2.0,
+     "roi": -100.0,
+     "odd_avg": 11.7,
+     "ev_avg": 29.5,
+     "cum": -35.41
     }
    ],
    "calendario": [
@@ -14073,17 +14323,17 @@ window.DADOS = {
     {
      "date": "2027-01-01",
      "datebr": "01/01",
-     "n": 36,
-     "liquidados": 0,
+     "n": 37,
+     "liquidados": 4,
      "greens": 0,
-     "reds": 0,
+     "reds": 4,
      "voids": 1,
-     "pendentes": 35,
-     "stake": 0,
-     "lucro": 0,
-     "roi": null,
-     "odd_avg": 11.72,
-     "ev_avg": 28.9
+     "pendentes": 32,
+     "stake": 2.0,
+     "lucro": -2.0,
+     "roi": -100.0,
+     "odd_avg": 11.7,
+     "ev_avg": 29.5
     }
    ],
    "curva": [
@@ -15502,6 +15752,54 @@ window.DADOS = {
      "cum": -33.42,
      "u": 0.5,
      "ev": 20.2
+    },
+    {
+     "n": 119,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Trae Young",
+     "odd": 14.47,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -33.92,
+     "u": 0.5,
+     "ev": 52.3
+    },
+    {
+     "n": 120,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Victor Wembanyama",
+     "odd": 12.85,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -34.42,
+     "u": 0.5,
+     "ev": 24.9
+    },
+    {
+     "n": 121,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Devin Vassell",
+     "odd": 15.07,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -34.92,
+     "u": 0.5,
+     "ev": 38.2
+    },
+    {
+     "n": 122,
+     "date": "2027-01-01",
+     "datebr": "01/01",
+     "player": "Tobias Harris",
+     "odd": 10.63,
+     "res": "red",
+     "pnl": -0.5,
+     "cum": -35.42,
+     "u": 0.5,
+     "ev": 19.9
     }
    ],
    "picks": [
@@ -16890,10 +17188,10 @@ window.DADOS = {
      "player": "Trae Young",
      "odd": 14.47,
      "ev": 52.3,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 6.73,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -16960,10 +17258,10 @@ window.DADOS = {
      "player": "Victor Wembanyama",
      "odd": 12.85,
      "ev": 24.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 5.92,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -17010,10 +17308,10 @@ window.DADOS = {
      "player": "Devin Vassell",
      "odd": 15.07,
      "ev": 38.2,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 7.04,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -17060,10 +17358,10 @@ window.DADOS = {
      "player": "Tobias Harris",
      "odd": 10.63,
      "ev": 19.9,
-     "res": null,
+     "res": "red",
      "unidade": 0.5,
      "pg": 4.81,
-     "pl": null
+     "pl": -0.5
     },
     {
      "data": "2027-01-01",
@@ -17093,6 +17391,16 @@ window.DADOS = {
      "res": null,
      "unidade": 0.5,
      "pg": 2.98,
+     "pl": null
+    },
+    {
+     "data": "2027-01-01",
+     "player": "Tari Eason",
+     "odd": 11.07,
+     "ev": 48.7,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 5.04,
      "pl": null
     }
    ],
