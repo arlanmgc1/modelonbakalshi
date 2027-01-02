@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-02T03:43:56",
- "updated_label": "02 Jan 2027 · 03:43",
+ "updated": "2027-01-02T03:53:33",
+ "updated_label": "02 Jan 2027 · 03:53",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 59,
-  "stake": 29.5,
-  "ev_avg": 28.1,
-  "odd_avg": 10.08,
-  "ev_expected": 8.28,
+  "n": 63,
+  "stake": 31.5,
+  "ev_avg": 27.7,
+  "odd_avg": 10.32,
+  "ev_expected": 8.74,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@
   "stake_liq": 0,
   "roi": null,
   "vivos": 0,
-  "aguardando": 59,
+  "aguardando": 63,
   "data": "2027-01-02"
  },
  "games": [
@@ -226,9 +226,9 @@
    "home_color": "29127a",
    "tip": "",
    "date": "",
-   "n": 2,
-   "ev_avg": 27.1,
-   "odd_avg": 15.07,
+   "n": 6,
+   "ev_avg": 24.5,
+   "odd_avg": 14.28,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -2922,6 +2922,66 @@
    "rank": 39
   },
   {
+   "id": 60,
+   "player": "Domantas Sabonis",
+   "game": "27JAN02SACPHX",
+   "odd": 8.55,
+   "ev": 24.5,
+   "n": 3,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T03:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.78,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "10+ pts",
+     "ask": 71,
+     "ticker": "KXNBAPTS-27JAN02SACPHX-SACDSABONIS11-10",
+     "player": "Domantas Sabonis",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "10+ reb",
+     "ask": 62,
+     "ticker": "KXNBAREB-27JAN02SACPHX-SACDSABONIS11-10",
+     "player": "Domantas Sabonis",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "6+ ast",
+     "ask": 21,
+     "ticker": "KXNBAAST-27JAN02SACPHX-SACDSABONIS11-6",
+     "player": "Domantas Sabonis",
+     "need": 6,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249",
+   "player_id": "3155942",
+   "ok": 0,
+   "min": null,
+   "rank": 40
+  },
+  {
    "id": 20,
    "player": "Miles Bridges",
    "game": "27JAN02SACPHX",
@@ -2989,7 +3049,7 @@
    "player_id": "4066383",
    "ok": 0,
    "min": null,
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 33,
@@ -3049,7 +3109,7 @@
    "player_id": "4278067",
    "ok": 0,
    "min": null,
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 13,
@@ -3109,7 +3169,7 @@
    "player_id": "4431767",
    "ok": 0,
    "min": null,
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 34,
@@ -3179,7 +3239,7 @@
    "player_id": "4397688",
    "ok": 0,
    "min": null,
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 35,
@@ -3239,7 +3299,7 @@
    "player_id": "3032977",
    "ok": 0,
    "min": null,
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 36,
@@ -3309,7 +3369,77 @@
    "player_id": "2595516",
    "ok": 0,
    "min": null,
-   "rank": 45
+   "rank": 46
+  },
+  {
+   "id": 61,
+   "player": "Zach LaVine",
+   "game": "27JAN02SACPHX",
+   "odd": 27.14,
+   "ev": 23.4,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T03:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 13.07,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "25+ pts",
+     "ask": 20,
+     "ticker": "KXNBAPTS-27JAN02SACPHX-SACZLAVINE8-25",
+     "player": "Zach LaVine",
+     "need": 25,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "6+ reb",
+     "ask": 21,
+     "ticker": "KXNBAREB-27JAN02SACPHX-SACZLAVINE8-6",
+     "player": "Zach LaVine",
+     "need": 6,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 69,
+     "ticker": "KXNBAAST-27JAN02SACPHX-SACZLAVINE8-2",
+     "player": "Zach LaVine",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 70,
+     "ticker": "KXNBA3PT-27JAN02SACPHX-SACZLAVINE8-2",
+     "player": "Zach LaVine",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249",
+   "player_id": "3064440",
+   "ok": 0,
+   "min": null,
+   "rank": 47
   },
   {
    "id": 43,
@@ -3379,7 +3509,77 @@
    "player_id": "5107173",
    "ok": 0,
    "min": null,
-   "rank": 46
+   "rank": 48
+  },
+  {
+   "id": 62,
+   "player": "Darius Acuff Jr.",
+   "game": "27JAN02SACPHX",
+   "odd": 8.76,
+   "ev": 23.0,
+   "n": 4,
+   "fav": 3,
+   "unit": 0.5,
+   "data": "2027-01-02T03:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 3.88,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "20+ pts",
+     "ask": 74,
+     "ticker": "KXNBAPTS-27JAN02SACPHX-SACDACUFF5-20",
+     "player": "Darius Acuff Jr.",
+     "need": 20,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 81,
+     "ticker": "KXNBAREB-27JAN02SACPHX-SACDACUFF5-2",
+     "player": "Darius Acuff Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "10+ ast",
+     "ask": 20,
+     "ticker": "KXNBAAST-27JAN02SACPHX-SACDACUFF5-10",
+     "player": "Darius Acuff Jr.",
+     "need": 10,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "2+ 3pt",
+     "ask": 72,
+     "ticker": "KXNBA3PT-27JAN02SACPHX-SACDACUFF5-2",
+     "player": "Darius Acuff Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249",
+   "player_id": "5142620",
+   "ok": 0,
+   "min": null,
+   "rank": 49
   },
   {
    "id": 6,
@@ -3449,7 +3649,7 @@
    "player_id": "4066757",
    "ok": 0,
    "min": null,
-   "rank": 47
+   "rank": 50
   },
   {
    "id": 54,
@@ -3519,7 +3719,7 @@
    "player_id": "4432158",
    "ok": 0,
    "min": null,
-   "rank": 48
+   "rank": 51
   },
   {
    "id": 50,
@@ -3579,7 +3779,7 @@
    "player_id": "4397014",
    "ok": 0,
    "min": null,
-   "rank": 49
+   "rank": 52
   },
   {
    "id": 51,
@@ -3649,7 +3849,7 @@
    "player_id": "4431680",
    "ok": 0,
    "min": null,
-   "rank": 50
+   "rank": 53
   },
   {
    "id": 4,
@@ -3719,7 +3919,77 @@
    "player_id": "3032979",
    "ok": 0,
    "min": null,
-   "rank": 51
+   "rank": 54
+  },
+  {
+   "id": 63,
+   "player": "Devin Booker",
+   "game": "27JAN02SACPHX",
+   "odd": 11.09,
+   "ev": 21.8,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.5,
+   "data": "2027-01-02T03:50",
+   "resultado": null,
+   "motivo": null,
+   "pg": 5.05,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "35+ pts",
+     "ask": 31,
+     "ticker": "KXNBAPTS-27JAN02SACPHX-PHXDBOOKER15-35",
+     "player": "Devin Booker",
+     "need": 35,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "2+ reb",
+     "ask": 82,
+     "ticker": "KXNBAREB-27JAN02SACPHX-PHXDBOOKER15-2",
+     "player": "Devin Booker",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "4+ ast",
+     "ask": 79,
+     "ticker": "KXNBAAST-27JAN02SACPHX-PHXDBOOKER15-4",
+     "player": "Devin Booker",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "3PT",
+     "line": "4+ 3pt",
+     "ask": 31,
+     "ticker": "KXNBA3PT-27JAN02SACPHX-PHXDBOOKER15-4",
+     "player": "Devin Booker",
+     "need": 4,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910249",
+   "player_id": "3136193",
+   "ok": 0,
+   "min": null,
+   "rank": 55
   },
   {
    "id": 58,
@@ -3779,7 +4049,7 @@
    "player_id": "2490149",
    "ok": 0,
    "min": null,
-   "rank": 52
+   "rank": 56
   },
   {
    "id": 5,
@@ -3849,7 +4119,7 @@
    "player_id": "3992",
    "ok": 0,
    "min": null,
-   "rank": 53
+   "rank": 57
   },
   {
    "id": 21,
@@ -3919,7 +4189,7 @@
    "player_id": "3136195",
    "ok": 0,
    "min": null,
-   "rank": 54
+   "rank": 58
   },
   {
    "id": 22,
@@ -3979,7 +4249,7 @@
    "player_id": "3149673",
    "ok": 0,
    "min": null,
-   "rank": 55
+   "rank": 59
   },
   {
    "id": 17,
@@ -4049,7 +4319,7 @@
    "player_id": "4431671",
    "ok": 0,
    "min": null,
-   "rank": 56
+   "rank": 60
   },
   {
    "id": 55,
@@ -4119,7 +4389,7 @@
    "player_id": "4066261",
    "ok": 0,
    "min": null,
-   "rank": 57
+   "rank": 61
   },
   {
    "id": 59,
@@ -4179,7 +4449,7 @@
    "player_id": "4431772",
    "ok": 0,
    "min": null,
-   "rank": 58
+   "rank": 62
   },
   {
    "id": 3,
@@ -4249,20 +4519,20 @@
    "player_id": "4433287",
    "ok": 0,
    "min": null,
-   "rank": 59
+   "rank": 63
   }
  ],
  "nosso": {
-  "n": 389,
+  "n": 393,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 59,
+  "abertos": 63,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.22,
+  "odd_avg": 9.27,
   "ev_avg": 26.9,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -4355,12 +4625,12 @@
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 59,
+    "pendentes": 63,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.08,
-    "ev_avg": 28.1,
+    "odd_avg": 10.32,
+    "ev_avg": 27.7,
     "cum": -21.02
    }
   ],
@@ -4443,17 +4713,17 @@
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 59,
+    "n": 63,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 59,
+    "pendentes": 63,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 10.08,
-    "ev_avg": 28.1
+    "odd_avg": 10.32,
+    "ev_avg": 27.7
    }
   ],
   "curva": [
@@ -12140,6 +12410,46 @@
     "unidade": 0.5,
     "pg": 0.78,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Domantas Sabonis",
+    "odd": 8.55,
+    "ev": 24.5,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.78,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Zach LaVine",
+    "odd": 27.14,
+    "ev": 23.4,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 13.07,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Darius Acuff Jr.",
+    "odd": 8.76,
+    "ev": 23.0,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 3.88,
+    "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Devin Booker",
+    "odd": 11.09,
+    "ev": 21.8,
+    "res": null,
+    "unidade": 0.5,
+    "pg": 5.05,
+    "pl": null
    }
   ]
  },
@@ -12151,11 +12461,11 @@
  "medias": {
   "nome": "Modelo B · Médias do jogador",
   "today": {
-   "n": 30,
-   "stake": 15.0,
-   "ev_avg": 29.1,
-   "odd_avg": 12.24,
-   "ev_expected": 4.36,
+   "n": 33,
+   "stake": 16.5,
+   "ev_avg": 27.6,
+   "odd_avg": 12.09,
+   "ev_expected": 4.55,
    "liquidados": 0,
    "greens": 0,
    "reds": 0,
@@ -12164,7 +12474,7 @@
    "stake_liq": 0,
    "roi": null,
    "vivos": 0,
-   "aguardando": 30,
+   "aguardando": 33,
    "data": "2027-01-02"
   },
   "games": [
@@ -12290,9 +12600,9 @@
     "home_color": "0a2240",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 15.0,
-    "odd_avg": 8.77,
+    "n": 3,
+    "ev_avg": 13.7,
+    "odd_avg": 7.72,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -12371,9 +12681,9 @@
     "home_color": "29127a",
     "tip": "",
     "date": "",
-    "n": 2,
-    "ev_avg": 22.4,
-    "odd_avg": 16.82,
+    "n": 4,
+    "ev_avg": 17.6,
+    "odd_avg": 14.95,
     "state": "pre",
     "desc": "Scheduled",
     "clock": "0.0",
@@ -14004,6 +14314,80 @@
     "rank": 22
    },
    {
+    "id": 31,
+    "player": "Darius Acuff Jr.",
+    "game": "27JAN02SACPHX",
+    "odd": 19.54,
+    "ev": 14.8,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:53",
+    "resultado": null,
+    "motivo": null,
+    "pg": 9.27,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "30+ pts",
+      "ask": 27,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-SACDACUFF5-30",
+      "player": "Darius Acuff Jr.",
+      "need": 30,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 81,
+      "ticker": "KXNBAREB-27JAN02SACPHX-SACDACUFF5-2",
+      "player": "Darius Acuff Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 78
+     },
+     {
+      "stat": "AST",
+      "line": "10+ ast",
+      "ask": 20,
+      "ticker": "KXNBAAST-27JAN02SACPHX-SACDACUFF5-10",
+      "player": "Darius Acuff Jr.",
+      "need": 10,
+      "got": null,
+      "met": false,
+      "pm": 22
+     },
+     {
+      "stat": "3PT",
+      "line": "2+ 3pt",
+      "ask": 72,
+      "ticker": "KXNBA3PT-27JAN02SACPHX-SACDACUFF5-2",
+      "player": "Darius Acuff Jr.",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 78
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "5142620",
+    "ok": 0,
+    "min": null,
+    "rank": 23
+   },
+   {
     "id": 29,
     "player": "Trey Murphy III",
     "game": "27JAN02BKNGSW",
@@ -14064,7 +14448,7 @@
     "player_id": "4397688",
     "ok": 0,
     "min": null,
-    "rank": 23
+    "rank": 24
    },
    {
     "id": 30,
@@ -14127,7 +14511,7 @@
     "player_id": "3155942",
     "ok": 0,
     "min": null,
-    "rank": 24
+    "rank": 25
    },
    {
     "id": 9,
@@ -14201,7 +14585,7 @@
     "player_id": "3936299",
     "ok": 0,
     "min": null,
-    "rank": 25
+    "rank": 26
    },
    {
     "id": 1,
@@ -14264,7 +14648,7 @@
     "player_id": "4433249",
     "ok": 0,
     "min": null,
-    "rank": 26
+    "rank": 27
    },
    {
     "id": 21,
@@ -14338,7 +14722,144 @@
     "player_id": "4871145",
     "ok": 0,
     "min": null,
-    "rank": 27
+    "rank": 28
+   },
+   {
+    "id": 32,
+    "player": "Bam Adebayo",
+    "game": "27JAN02MIANOP",
+    "odd": 5.61,
+    "ev": 11.1,
+    "n": 3,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:53",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.3,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "25+ pts",
+      "ask": 23,
+      "ticker": "KXNBAPTS-27JAN02MIANOP-MIABADEBAYO13-25",
+      "player": "Bam Adebayo",
+      "need": 25,
+      "got": null,
+      "met": false,
+      "pm": 28
+     },
+     {
+      "stat": "REB",
+      "line": "6+ reb",
+      "ask": 81,
+      "ticker": "KXNBAREB-27JAN02MIANOP-MIABADEBAYO13-6",
+      "player": "Bam Adebayo",
+      "need": 6,
+      "got": null,
+      "met": false,
+      "pm": 80
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 85,
+      "ticker": "KXNBAAST-27JAN02MIANOP-MIABADEBAYO13-2",
+      "player": "Bam Adebayo",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 77
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910244",
+    "player_id": "4066261",
+    "ok": 0,
+    "min": null,
+    "rank": 29
+   },
+   {
+    "id": 33,
+    "player": "Zach LaVine",
+    "game": "27JAN02SACPHX",
+    "odd": 6.61,
+    "ev": 11.0,
+    "n": 4,
+    "fav": 2,
+    "unit": 0.5,
+    "data": "2027-01-02T03:53",
+    "resultado": null,
+    "motivo": null,
+    "pg": 2.81,
+    "pl": null,
+    "legs": [
+     {
+      "stat": "PTS",
+      "line": "20+ pts",
+      "ask": 41,
+      "ticker": "KXNBAPTS-27JAN02SACPHX-SACZLAVINE8-20",
+      "player": "Zach LaVine",
+      "need": 20,
+      "got": null,
+      "met": false,
+      "pm": 45
+     },
+     {
+      "stat": "REB",
+      "line": "2+ reb",
+      "ask": 84,
+      "ticker": "KXNBAREB-27JAN02SACPHX-SACZLAVINE8-2",
+      "player": "Zach LaVine",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 79
+     },
+     {
+      "stat": "AST",
+      "line": "2+ ast",
+      "ask": 69,
+      "ticker": "KXNBAAST-27JAN02SACPHX-SACZLAVINE8-2",
+      "player": "Zach LaVine",
+      "need": 2,
+      "got": null,
+      "met": false,
+      "pm": 67
+     },
+     {
+      "stat": "3PT",
+      "line": "3+ 3pt",
+      "ask": 47,
+      "ticker": "KXNBA3PT-27JAN02SACPHX-SACZLAVINE8-3",
+      "player": "Zach LaVine",
+      "need": 3,
+      "got": null,
+      "met": false,
+      "pm": 52
+     }
+    ],
+    "sit": "AGUARDANDO",
+    "state": "pre",
+    "desc": "Scheduled",
+    "clock": "0.0",
+    "score": [
+     "0",
+     "0"
+    ],
+    "espn_event": "401910249",
+    "player_id": "3064440",
+    "ok": 0,
+    "min": null,
+    "rank": 30
    },
    {
     "id": 22,
@@ -14412,7 +14933,7 @@
     "player_id": "4592691",
     "ok": 0,
     "min": null,
-    "rank": 28
+    "rank": 31
    },
    {
     "id": 13,
@@ -14486,7 +15007,7 @@
     "player_id": "4431767",
     "ok": 0,
     "min": null,
-    "rank": 29
+    "rank": 32
    },
    {
     "id": 25,
@@ -14549,21 +15070,21 @@
     "player_id": "3032977",
     "ok": 0,
     "min": null,
-    "rank": 30
+    "rank": 33
    }
   ],
   "modelo": {
-   "n": 190,
+   "n": 193,
    "liquidados": 160,
    "greens": 11,
    "reds": 140,
    "voids": 9,
-   "abertos": 30,
+   "abertos": 33,
    "stake": 75.5,
    "lucro": -35.02,
    "roi": -46.4,
-   "odd_avg": 11.79,
-   "ev_avg": 32.8,
+   "odd_avg": 11.77,
+   "ev_avg": 32.4,
    "desde": "2026-12-29",
    "ate": "2027-01-02",
    "hist": [
@@ -14639,12 +15160,12 @@
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 30,
+     "pendentes": 33,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.24,
-     "ev_avg": 29.1,
+     "odd_avg": 12.09,
+     "ev_avg": 27.6,
      "cum": -35.02
     }
    ],
@@ -14712,17 +15233,17 @@
     {
      "date": "2027-01-02",
      "datebr": "02/01",
-     "n": 30,
+     "n": 33,
      "liquidados": 0,
      "greens": 0,
      "reds": 0,
      "voids": 0,
-     "pendentes": 30,
+     "pendentes": 33,
      "stake": 0,
      "lucro": 0,
      "roi": null,
-     "odd_avg": 12.24,
-     "ev_avg": 29.1
+     "odd_avg": 12.09,
+     "ev_avg": 27.6
     }
    ],
    "curva": [
@@ -18438,6 +18959,36 @@
      "res": null,
      "unidade": 0.5,
      "pg": 2.67,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Darius Acuff Jr.",
+     "odd": 19.54,
+     "ev": 14.8,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 9.27,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Bam Adebayo",
+     "odd": 5.61,
+     "ev": 11.1,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.3,
+     "pl": null
+    },
+    {
+     "data": "2027-01-02",
+     "player": "Zach LaVine",
+     "odd": 6.61,
+     "ev": 11.0,
+     "res": null,
+     "unidade": 0.5,
+     "pg": 2.81,
      "pl": null
     }
    ],
