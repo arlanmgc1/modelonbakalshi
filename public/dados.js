@@ -1,16 +1,16 @@
 window.DADOS = {
- "updated": "2027-01-02T16:34:40",
- "updated_label": "02 Jan 2027 · 16:34",
+ "updated": "2027-01-02T16:44:39",
+ "updated_label": "02 Jan 2027 · 16:44",
  "marcas": {
   "nome": "Arlan",
   "produto": "Arlan SGP"
  },
  "today": {
-  "n": 97,
-  "stake": 47.6,
-  "ev_avg": 27.0,
-  "odd_avg": 9.69,
-  "ev_expected": 12.84,
+  "n": 98,
+  "stake": 48.0,
+  "ev_avg": 26.9,
+  "odd_avg": 9.67,
+  "ev_expected": 12.93,
   "liquidados": 0,
   "greens": 0,
   "reds": 0,
@@ -19,7 +19,7 @@ window.DADOS = {
   "stake_liq": 0,
   "roi": null,
   "vivos": 9,
-  "aguardando": 88,
+  "aguardando": 89,
   "data": "2027-01-02"
  },
  "games": [
@@ -95,12 +95,12 @@ window.DADOS = {
    "ev_avg": 26.8,
    "odd_avg": 11.03,
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "period": 3,
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241"
   },
@@ -199,9 +199,9 @@ window.DADOS = {
    "home_color": "0c2340",
    "tip": "",
    "date": "",
-   "n": 8,
-   "ev_avg": 25.8,
-   "odd_avg": 9.47,
+   "n": 9,
+   "ev_avg": 25.2,
+   "odd_avg": 9.27,
    "state": "pre",
    "desc": "Scheduled",
    "clock": "0.0",
@@ -703,11 +703,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "4576087",
@@ -973,11 +973,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "5060701",
@@ -1733,11 +1733,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "4396971",
@@ -2823,16 +2823,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "3908809",
    "ok": 2,
-   "min": "23",
+   "min": "27",
    "rank": 37
   },
   {
@@ -4853,11 +4853,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "4066757",
@@ -4993,11 +4993,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "4432158",
@@ -5193,11 +5193,11 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "3032979",
@@ -5707,7 +5707,7 @@ window.DADOS = {
      "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-15",
      "player": "James Harden",
      "need": 15,
-     "got": 15,
+     "got": 17,
      "met": true
     },
     {
@@ -5743,16 +5743,16 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "3992",
    "ok": 2,
-   "min": "26",
+   "min": "27",
    "rank": 80
   },
   {
@@ -6556,6 +6556,76 @@ window.DADOS = {
    "rank": 92
   },
   {
+   "id": 98,
+   "player": "Kelly Oubre Jr.",
+   "game": "27JAN02MININD",
+   "odd": 7.64,
+   "ev": 20.5,
+   "n": 4,
+   "fav": 2,
+   "unit": 0.41,
+   "data": "2027-01-02T16:40",
+   "resultado": null,
+   "motivo": null,
+   "pg": 2.72,
+   "pl": null,
+   "legs": [
+    {
+     "stat": "PTS",
+     "line": "15+ pts",
+     "ask": 51,
+     "ticker": "KXNBAPTS-27JAN02MININD-INDKOUBRE10-15",
+     "player": "Kelly Oubre Jr.",
+     "need": 15,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "REB",
+     "line": "4+ reb",
+     "ask": 60,
+     "ticker": "KXNBAREB-27JAN02MININD-INDKOUBRE10-4",
+     "player": "Kelly Oubre Jr.",
+     "need": 4,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "AST",
+     "line": "2+ ast",
+     "ask": 42,
+     "ticker": "KXNBAAST-27JAN02MININD-INDKOUBRE10-2",
+     "player": "Kelly Oubre Jr.",
+     "need": 2,
+     "got": null,
+     "met": false
+    },
+    {
+     "stat": "STL",
+     "line": "1+ stl",
+     "ask": 70,
+     "ticker": "KXNBASTL-27JAN02MININD-INDKOUBRE10-1",
+     "player": "Kelly Oubre Jr.",
+     "need": 1,
+     "got": null,
+     "met": false
+    }
+   ],
+   "sit": "AGUARDANDO",
+   "state": "pre",
+   "desc": "Scheduled",
+   "clock": "0.0",
+   "score": [
+    "0",
+    "0"
+   ],
+   "espn_event": "401910243",
+   "player_id": "3133603",
+   "ok": 0,
+   "min": null,
+   "rank": 93
+  },
+  {
    "id": 93,
    "player": "Day'Ron Sharpe",
    "game": "27JAN02BKNGSW",
@@ -6623,7 +6693,7 @@ window.DADOS = {
    "player_id": "4432194",
    "ok": 0,
    "min": null,
-   "rank": 93
+   "rank": 94
   },
   {
    "id": 3,
@@ -6683,17 +6753,17 @@ window.DADOS = {
    ],
    "sit": "VIVO",
    "state": "in",
-   "desc": "In Progress",
-   "clock": "3:48",
+   "desc": "End of Period",
+   "clock": "0.0",
    "score": [
-    "75",
-    "70"
+    "83",
+    "79"
    ],
    "espn_event": "401910241",
    "player_id": "4433287",
    "ok": 2,
    "min": "23",
-   "rank": 94
+   "rank": 95
   },
   {
    "id": 70,
@@ -6753,7 +6823,7 @@ window.DADOS = {
    "player_id": "4397040",
    "ok": 0,
    "min": null,
-   "rank": 95
+   "rank": 96
   },
   {
    "id": 84,
@@ -6823,7 +6893,7 @@ window.DADOS = {
    "player_id": "5105839",
    "ok": 0,
    "min": null,
-   "rank": 96
+   "rank": 97
   },
   {
    "id": 90,
@@ -6893,20 +6963,20 @@ window.DADOS = {
    "player_id": "5241364",
    "ok": 0,
    "min": null,
-   "rank": 97
+   "rank": 98
   }
  ],
  "nosso": {
-  "n": 427,
+  "n": 428,
   "liquidados": 330,
   "greens": 47,
   "reds": 269,
   "voids": 14,
-  "abertos": 97,
+  "abertos": 98,
   "stake": 157.4,
   "lucro": -21.02,
   "roi": -13.4,
-  "odd_avg": 9.21,
+  "odd_avg": 9.2,
   "ev_avg": 26.8,
   "desde": "2026-12-28",
   "ate": "2027-01-02",
@@ -6999,12 +7069,12 @@ window.DADOS = {
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 97,
+    "pendentes": 98,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.69,
-    "ev_avg": 27.0,
+    "odd_avg": 9.67,
+    "ev_avg": 26.9,
     "cum": -21.02
    }
   ],
@@ -7087,17 +7157,17 @@ window.DADOS = {
    {
     "date": "2027-01-02",
     "datebr": "02/01",
-    "n": 97,
+    "n": 98,
     "liquidados": 0,
     "greens": 0,
     "reds": 0,
     "voids": 0,
-    "pendentes": 97,
+    "pendentes": 98,
     "stake": 0,
     "lucro": 0,
     "roi": null,
-    "odd_avg": 9.69,
-    "ev_avg": 27.0
+    "odd_avg": 9.67,
+    "ev_avg": 26.9
    }
   ],
   "curva": [
@@ -15164,6 +15234,16 @@ window.DADOS = {
     "unidade": 0.41,
     "pg": 3.19,
     "pl": null
+   },
+   {
+    "data": "2027-01-02",
+    "player": "Kelly Oubre Jr.",
+    "odd": 7.64,
+    "ev": 20.5,
+    "res": null,
+    "unidade": 0.41,
+    "pg": 2.72,
+    "pl": null
    }
   ]
  },
@@ -15264,12 +15344,12 @@ window.DADOS = {
     "ev_avg": 29.0,
     "odd_avg": 9.34,
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "period": 3,
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241"
    },
@@ -15970,11 +16050,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "4432158",
@@ -16078,7 +16158,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-27JAN02CLECHA-CLEJHARDEN1-20",
       "player": "James Harden",
       "need": 20,
-      "got": 15,
+      "got": 17,
       "met": false,
       "pm": 45
      },
@@ -16118,16 +16198,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "3992",
     "ok": 2,
-    "min": "26",
+    "min": "27",
     "rank": 9
    },
    {
@@ -16340,11 +16420,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "4576087",
@@ -16596,7 +16676,7 @@ window.DADOS = {
       "ticker": "KXNBAPTS-27JAN02CLECHA-CHAGALLEN8-20",
       "player": "Grayson Allen",
       "need": 20,
-      "got": 9,
+      "got": 16,
       "met": false,
       "pm": 28
      },
@@ -16607,7 +16687,7 @@ window.DADOS = {
       "ticker": "KXNBAREB-27JAN02CLECHA-CHAGALLEN8-4",
       "player": "Grayson Allen",
       "need": 4,
-      "got": 4,
+      "got": 5,
       "met": true,
       "pm": 44
      },
@@ -16629,23 +16709,23 @@ window.DADOS = {
       "ticker": "KXNBA3PT-27JAN02CLECHA-CHAGALLEN8-2",
       "player": "Grayson Allen",
       "need": 2,
-      "got": 1,
-      "met": false,
+      "got": 2,
+      "met": true,
       "pm": 79
      }
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "3135045",
-    "ok": 1,
-    "min": "19",
+    "ok": 2,
+    "min": "23",
     "rank": 16
    },
    {
@@ -17143,16 +17223,16 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "3908809",
     "ok": 0,
-    "min": "23",
+    "min": "27",
     "rank": 23
    },
    {
@@ -18242,11 +18322,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "4066757",
@@ -19234,11 +19314,11 @@ window.DADOS = {
     ],
     "sit": "VIVO",
     "state": "in",
-    "desc": "In Progress",
-    "clock": "3:48",
+    "desc": "End of Period",
+    "clock": "0.0",
     "score": [
-     "75",
-     "70"
+     "83",
+     "79"
     ],
     "espn_event": "401910241",
     "player_id": "4433249",
